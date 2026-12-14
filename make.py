@@ -58,4 +58,26 @@ with open('Skok-kursy.csv','w',encoding='utf-8-sig',newline='') as f:
      theory=l[1]
      if c==1 and j!=4:theory+='\n'+'\n'.join(x+' — '+y for x,y in l[2])
      w.writerow([['Jailbreak','Angielski'][c],title,l[0],theory if k==0 else '',typ]+a)
-open('index.html','w').write(open('ui.html').read().replace('DATA_HERE',json.dumps(data,ensure_ascii=False).replace('∕','/')).replace('EXTRA_HERE',open('extra.js').read()))
+from pathlib import Path
+from base64 import b64encode
+from concurrent.futures import ThreadPoolExecutor
+import subprocess
+sentences=list(dict.fromkeys(q[0] for _,lessons in data[1] for l in lessons[:4] for q in l[2]))
+audio_dir=Path('audio')
+audio_dir.mkdir(exist_ok=True)
+def record(item):
+ number,sentence=item
+ audio=audio_dir/('en-%03d.mp3'%number)
+ if not audio.exists():
+  line=audio.with_suffix('.txt')
+  line.write_text(sentence,encoding='utf-8')
+  try:
+   subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-f','lavfi','-i','flite=textfile='+str(line)+':voice=slt','-ar','24000','-ac','1','-b:a','32k',str(audio)],check=True)
+  finally:line.unlink()
+ return sentence,str(audio)
+with ThreadPoolExecutor(max_workers=6) as pool:
+ files=dict(pool.map(record,enumerate(sentences)))
+template=Path('ui.html').read_text().replace('DATA_HERE',json.dumps(data,ensure_ascii=False).replace('∕','/')).replace('EXTRA_HERE',Path('extra.js').read_text()+Path('features.js').read_text())
+Path('index.html').write_text(template.replace('AUDIO_HERE',json.dumps(files,ensure_ascii=False)))
+inline={sentence:'data:audio/mpeg;base64,'+b64encode(Path(file).read_bytes()).decode() for sentence,file in files.items()}
+Path('Skok-3.0.html').write_text(template.replace('AUDIO_HERE',json.dumps(inline,ensure_ascii=False)))

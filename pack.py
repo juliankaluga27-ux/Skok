@@ -39,13 +39,14 @@ for wide in [False,True]:
  binary=(head+body).ljust(0x4000,b'\0')+code
  binary=binary.ljust(link,b'\0')+end
  Path(arch+'.macho').write_bytes(binary)
- info=dict(CFBundleIdentifier='pl.skok.nauka.'+('modern' if wide else 'legacy'),CFBundleName='Skok',CFBundleDisplayName='Skok',CFBundleExecutable='Skok',CFBundleVersion='2',CFBundleShortVersionString='2.0',CFBundleDevelopmentRegion='pl',CFBundleInfoDictionaryVersion='6.0',CFBundlePackageType='APPL',CFBundleSupportedPlatforms=['iPhoneOS'],LSRequiresIPhoneOS=True,MinimumOSVersion='15.0' if wide else '9.0',UIDeviceFamily=[1,2],UIRequiredDeviceCapabilities=['arm64' if wide else 'armv7'],UIStatusBarHidden=True,UIViewControllerBasedStatusBarAppearance=False,UISupportedInterfaceOrientations=['UIInterfaceOrientationPortrait','UIInterfaceOrientationLandscapeLeft','UIInterfaceOrientationLandscapeRight'],CFBundleIconFiles=['Icon60','Icon76'])
+ info=dict(CFBundleIdentifier='pl.skok.nauka.'+('modern' if wide else 'legacy'),CFBundleName='Skok',CFBundleDisplayName='Skok',CFBundleExecutable='Skok',CFBundleVersion='3',CFBundleShortVersionString='3.0',CFBundleDevelopmentRegion='pl',CFBundleInfoDictionaryVersion='6.0',CFBundlePackageType='APPL',CFBundleSupportedPlatforms=['iPhoneOS'],LSRequiresIPhoneOS=True,MinimumOSVersion='15.0' if wide else '9.0',UIDeviceFamily=[1,2],UIRequiredDeviceCapabilities=['arm64' if wide else 'armv7'],UIStatusBarHidden=True,UIViewControllerBasedStatusBarAppearance=False,UISupportedInterfaceOrientations=['UIInterfaceOrientationPortrait','UIInterfaceOrientationLandscapeLeft','UIInterfaceOrientationLandscapeRight'],CFBundleIconFiles=['Icon60','Icon76'])
  if wide:info['UILaunchScreen']={}
  else:info['UIRequiresFullScreen']=True
- with zipfile.ZipFile('Skok-2.0-'+label+'-unsigned.ipa','w',8) as f:
+ with zipfile.ZipFile('Skok-3.0-'+label+'-unsigned.ipa','w',8) as f:
   def add(name,data,mode=0o644):
    i=zipfile.ZipInfo('Payload/Skok.app/'+name);i.external_attr=(0o100000|mode)<<16;i.compress_type=8;f.writestr(i,data)
   add('Skok',binary,0o755);add('Info.plist',plistlib.dumps(info));add('index.html',Path('index.html').read_bytes())
+  for mp3 in sorted(Path('audio').glob('*.mp3')):add(str(mp3),mp3.read_bytes())
   for name,n in [('60@2x',120),('60@3x',180),('76',76),('76@2x',152),('83.5@2x',167)]:
    add('Icon'+name+'.png',png(Image.open('icon.png').convert('RGB').resize((n,n),Image.Resampling.LANCZOS)))
   if not wide:

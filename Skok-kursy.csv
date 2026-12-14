@@ -383,6 +383,150 @@ Angielski;Rozmowy A2;Sprawdzian · Rozmowy A2;;wybor;Today is colder;Dzisiaj jes
 Angielski;Rozmowy A2;Sprawdzian · Rozmowy A2;;wybor;Did you sleep well?;Czy dobrze spałeś?;Ta gra jest lepsza;Co ona powiedziała?
 Angielski;Rozmowy A2;Sprawdzian · Rozmowy A2;;kolejnosc;On zamierza biegać;He's going to run;;
 Angielski;Rozmowy A2;Sprawdzian · Rozmowy A2;;wpisz;Jest późno ale nie śpię;It's late but I'm awake;;
+Angielski;Opowiedz, co się stało;Dwa zdarzenia;"When mówi kiedy, before wskazuje wcześniejszy moment, after późniejszy. Czas wydarzeń wynika z tych słów, także wtedy, gdy kolejność zdań się zmienia.
+I called when I got home — Zadzwoniłem kiedy wróciłem do domu
+She smiled when she saw us — Uśmiechnęła się kiedy nas zobaczyła
+We ate after we arrived — Zjedliśmy po przyjeździe
+I washed my hands before I ate — Umyłem ręce przed jedzeniem
+He left before we arrived — Wyszedł przed naszym przyjazdem";wybor;I called when I got home;Zadzwoniłem kiedy wróciłem do domu;Uśmiechnęła się kiedy nas zobaczyła;Zjedliśmy po przyjeździe
+Angielski;Opowiedz, co się stało;Dwa zdarzenia;;kolejnosc;Uśmiechnęła się kiedy nas zobaczyła;She smiled when she saw us;;
+Angielski;Opowiedz, co się stało;Dwa zdarzenia;;wpisz;Zjedliśmy po przyjeździe;We ate after we arrived;;
+Angielski;Opowiedz, co się stało;Dwa zdarzenia;;kolejnosc;Umyłem ręce przed jedzeniem;I washed my hands before I ate;;
+Angielski;Opowiedz, co się stało;Dwa zdarzenia;;wybor;He left before we arrived;Wyszedł przed naszym przyjazdem;Zadzwoniłem kiedy wróciłem do domu;Uśmiechnęła się kiedy nas zobaczyła
+Angielski;Opowiedz, co się stało;Tło wydarzeń;"Was lub were i forma z -ing pokazują trwające tło. Krótsze zdarzenie wyrażasz zwykle w Past Simple. Porównaj was cooking i called.
+I was cooking when you called — Gotowałem kiedy zadzwoniłeś
+We were walking when it started to rain — Szliśmy kiedy zaczęło padać
+She was reading at eight — O ósmej czytała
+They were playing when I arrived — Grali kiedy przyszedłem
+He was sleeping when the phone rang — Spał kiedy zadzwonił telefon";wybor;I was cooking when you called;Gotowałem kiedy zadzwoniłeś;Szliśmy kiedy zaczęło padać;O ósmej czytała
+Angielski;Opowiedz, co się stało;Tło wydarzeń;;kolejnosc;Szliśmy kiedy zaczęło padać;We were walking when it started to rain;;
+Angielski;Opowiedz, co się stało;Tło wydarzeń;;wpisz;O ósmej czytała;She was reading at eight;;
+Angielski;Opowiedz, co się stało;Tło wydarzeń;;kolejnosc;Grali kiedy przyszedłem;They were playing when I arrived;;
+Angielski;Opowiedz, co się stało;Tło wydarzeń;;wybor;He was sleeping when the phone rang;Spał kiedy zadzwonił telefon;Gotowałem kiedy zadzwoniłeś;Szliśmy kiedy zaczęło padać
+Angielski;Opowiedz, co się stało;Częstotliwość;"Usually, often, rarely i never zwykle stoją przed głównym czasownikiem. Po czasowniku be występują po nim, np. is always.
+I usually walk to school — Zwykle chodzę pieszo do szkoły
+She is always on time — Ona jest zawsze na czas
+We rarely eat out — Rzadko jemy na mieście
+They never drink coffee — Nigdy nie piją kawy
+He often works late — On często pracuje do późna";wybor;I usually walk to school;Zwykle chodzę pieszo do szkoły;Ona jest zawsze na czas;Rzadko jemy na mieście
+Angielski;Opowiedz, co się stało;Częstotliwość;;kolejnosc;Ona jest zawsze na czas;She is always on time;;
+Angielski;Opowiedz, co się stało;Częstotliwość;;wpisz;Rzadko jemy na mieście;We rarely eat out;;
+Angielski;Opowiedz, co się stało;Częstotliwość;;kolejnosc;Nigdy nie piją kawy;They never drink coffee;;
+Angielski;Opowiedz, co się stało;Częstotliwość;;wybor;He often works late;On często pracuje do późna;Zwykle chodzę pieszo do szkoły;Ona jest zawsze na czas
+Angielski;Opowiedz, co się stało;Za dużo i za mało;"Too stawiasz przed przymiotnikiem, np. too small. Enough stawiasz po przymiotniku lub przed rzeczownikiem, np. hot enough, enough time.
+The room is too small — Pokój jest za mały
+This tea is hot enough — Ta herbata jest wystarczająco gorąca
+We have enough time — Mamy dość czasu
+It is not cold enough — Nie jest wystarczająco zimno
+There is too much noise — Jest za głośno";wybor;The room is too small;Pokój jest za mały;Ta herbata jest wystarczająco gorąca;Mamy dość czasu
+Angielski;Opowiedz, co się stało;Za dużo i za mało;;kolejnosc;Ta herbata jest wystarczająco gorąca;This tea is hot enough;;
+Angielski;Opowiedz, co się stało;Za dużo i za mało;;wpisz;Mamy dość czasu;We have enough time;;
+Angielski;Opowiedz, co się stało;Za dużo i za mało;;kolejnosc;Nie jest wystarczająco zimno;It is not cold enough;;
+Angielski;Opowiedz, co się stało;Za dużo i za mało;;wybor;There is too much noise;Jest za głośno;Pokój jest za mały;Ta herbata jest wystarczająco gorąca
+Angielski;Opowiedz, co się stało;Sprawdzian · Opowiedz, co się stało;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;I washed my hands before I ate;Umyłem ręce przed jedzeniem;Spał kiedy zadzwonił telefon;Zwykle chodzę pieszo do szkoły
+Angielski;Opowiedz, co się stało;Sprawdzian · Opowiedz, co się stało;;kolejnosc;Spał kiedy zadzwonił telefon;He was sleeping when the phone rang;;
+Angielski;Opowiedz, co się stało;Sprawdzian · Opowiedz, co się stało;;wpisz;Zwykle chodzę pieszo do szkoły;I usually walk to school;;
+Angielski;Opowiedz, co się stało;Sprawdzian · Opowiedz, co się stało;;kolejnosc;Ta herbata jest wystarczająco gorąca;This tea is hot enough;;
+Angielski;Opowiedz, co się stało;Sprawdzian · Opowiedz, co się stało;;wybor;I called when I got home;Zadzwoniłem kiedy wróciłem do domu;Umyłem ręce przed jedzeniem;Spał kiedy zadzwonił telefon
+Angielski;Opowiedz, co się stało;Sprawdzian · Opowiedz, co się stało;;wybor;We were walking when it started to rain;Szliśmy kiedy zaczęło padać;Umyłem ręce przed jedzeniem;Spał kiedy zadzwonił telefon
+Angielski;Opowiedz, co się stało;Sprawdzian · Opowiedz, co się stało;;kolejnosc;Rzadko jemy na mieście;We rarely eat out;;
+Angielski;Opowiedz, co się stało;Sprawdzian · Opowiedz, co się stało;;wpisz;Nie jest wystarczająco zimno;It is not cold enough;;
+Angielski;Plany i decyzje;Umówione plany;"Present Continuous opisuje również uzgodniony plan. Słowa on Friday lub tomorrow wskazują przyszły termin.
+We are meeting on Friday — Spotykamy się w piątek
+I am flying to London tomorrow — Jutro lecę do Londynu
+She is staying with friends tonight — Dziś wieczorem nocuje u znajomych
+They are leaving at six — Wyjeżdżają o szóstej
+Are you working on Saturday? — Czy pracujesz w sobotę?";wybor;We are meeting on Friday;Spotykamy się w piątek;Jutro lecę do Londynu;Dziś wieczorem nocuje u znajomych
+Angielski;Plany i decyzje;Umówione plany;;kolejnosc;Jutro lecę do Londynu;I am flying to London tomorrow;;
+Angielski;Plany i decyzje;Umówione plany;;wpisz;Dziś wieczorem nocuje u znajomych;She is staying with friends tonight;;
+Angielski;Plany i decyzje;Umówione plany;;kolejnosc;Wyjeżdżają o szóstej;They are leaving at six;;
+Angielski;Plany i decyzje;Umówione plany;;wybor;Are you working on Saturday?;Czy pracujesz w sobotę?;Spotykamy się w piątek;Jutro lecę do Londynu
+Angielski;Plany i decyzje;Warunki;"W prostym warunku przyszłym po if stosujesz Present Simple. Wynik może zawierać will. Porównaj If it rains i we will stay home.
+If it rains we will stay home — Jeśli będzie padać zostaniemy w domu
+If you hurry you will catch the bus — Jeśli się pospieszysz zdążysz na autobus
+If I see him I will tell him — Jeśli go zobaczę powiem mu
+If we leave now we will be early — Jeśli wyjdziemy teraz będziemy przed czasem
+If she calls I will answer — Jeśli zadzwoni odbiorę";wybor;If it rains we will stay home;Jeśli będzie padać zostaniemy w domu;Jeśli się pospieszysz zdążysz na autobus;Jeśli go zobaczę powiem mu
+Angielski;Plany i decyzje;Warunki;;kolejnosc;Jeśli się pospieszysz zdążysz na autobus;If you hurry you will catch the bus;;
+Angielski;Plany i decyzje;Warunki;;wpisz;Jeśli go zobaczę powiem mu;If I see him I will tell him;;
+Angielski;Plany i decyzje;Warunki;;kolejnosc;Jeśli wyjdziemy teraz będziemy przed czasem;If we leave now we will be early;;
+Angielski;Plany i decyzje;Warunki;;wybor;If she calls I will answer;Jeśli zadzwoni odbiorę;Jeśli będzie padać zostaniemy w domu;Jeśli się pospieszysz zdążysz na autobus
+Angielski;Plany i decyzje;Obowiązki;"Have to i must wyrażają obowiązek. Don’t have to oznacza brak obowiązku, a mustn’t oznacza zakaz.
+I have to leave now — Muszę teraz wyjść
+You must wear a helmet — Musisz mieć kask
+He has to get up early — On musi wcześnie wstać
+We don't have to hurry — Nie musimy się spieszyć
+You mustn't touch that — Nie wolno ci tego dotykać";wybor;I have to leave now;Muszę teraz wyjść;Musisz mieć kask;On musi wcześnie wstać
+Angielski;Plany i decyzje;Obowiązki;;kolejnosc;Musisz mieć kask;You must wear a helmet;;
+Angielski;Plany i decyzje;Obowiązki;;wpisz;On musi wcześnie wstać;He has to get up early;;
+Angielski;Plany i decyzje;Obowiązki;;kolejnosc;Nie musimy się spieszyć;We don't have to hurry;;
+Angielski;Plany i decyzje;Obowiązki;;wybor;You mustn't touch that;Nie wolno ci tego dotykać;Muszę teraz wyjść;Musisz mieć kask
+Angielski;Plany i decyzje;Wyrażanie celu;"To z podstawową formą czasownika odpowiada na pytanie w jakim celu. To buy mówi, po co odkładał pieniądze.
+I went outside to get some air — Wyszedłem na zewnątrz żeby się przewietrzyć
+We came here to study — Przyszliśmy tu żeby się uczyć
+She called to ask a question — Zadzwoniła żeby zadać pytanie
+He saved money to buy a bike — Odkładał pieniądze żeby kupić rower
+I need a pen to write this down — Potrzebuję długopisu żeby to zapisać";wybor;I went outside to get some air;Wyszedłem na zewnątrz żeby się przewietrzyć;Przyszliśmy tu żeby się uczyć;Zadzwoniła żeby zadać pytanie
+Angielski;Plany i decyzje;Wyrażanie celu;;kolejnosc;Przyszliśmy tu żeby się uczyć;We came here to study;;
+Angielski;Plany i decyzje;Wyrażanie celu;;wpisz;Zadzwoniła żeby zadać pytanie;She called to ask a question;;
+Angielski;Plany i decyzje;Wyrażanie celu;;kolejnosc;Odkładał pieniądze żeby kupić rower;He saved money to buy a bike;;
+Angielski;Plany i decyzje;Wyrażanie celu;;wybor;I need a pen to write this down;Potrzebuję długopisu żeby to zapisać;Wyszedłem na zewnątrz żeby się przewietrzyć;Przyszliśmy tu żeby się uczyć
+Angielski;Plany i decyzje;Sprawdzian · Plany i decyzje;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Are you working on Saturday?;Czy pracujesz w sobotę?;Jeśli będzie padać zostaniemy w domu;Musisz mieć kask
+Angielski;Plany i decyzje;Sprawdzian · Plany i decyzje;;kolejnosc;Jeśli będzie padać zostaniemy w domu;If it rains we will stay home;;
+Angielski;Plany i decyzje;Sprawdzian · Plany i decyzje;;wpisz;Musisz mieć kask;You must wear a helmet;;
+Angielski;Plany i decyzje;Sprawdzian · Plany i decyzje;;kolejnosc;Zadzwoniła żeby zadać pytanie;She called to ask a question;;
+Angielski;Plany i decyzje;Sprawdzian · Plany i decyzje;;wybor;I am flying to London tomorrow;Jutro lecę do Londynu;Czy pracujesz w sobotę?;Jeśli będzie padać zostaniemy w domu
+Angielski;Plany i decyzje;Sprawdzian · Plany i decyzje;;wybor;If I see him I will tell him;Jeśli go zobaczę powiem mu;Czy pracujesz w sobotę?;Jeśli będzie padać zostaniemy w domu
+Angielski;Plany i decyzje;Sprawdzian · Plany i decyzje;;kolejnosc;Nie musimy się spieszyć;We don't have to hurry;;
+Angielski;Plany i decyzje;Sprawdzian · Plany i decyzje;;wpisz;Potrzebuję długopisu żeby to zapisać;I need a pen to write this down;;
+Angielski;Rozumienie rozmów;Prośba o wyjaśnienie;"Jeśli nie rozumiesz, możesz poprosić o przykład albo o wolniejsze tempo. Last word oznacza ostatnie słowo, a spell znaczy literować.
+What do you mean? — Co masz na myśli?
+Could you speak more slowly? — Czy możesz mówić wolniej?
+I missed the last word — Nie usłyszałem ostatniego słowa
+How do you spell it? — Jak to się pisze?
+Can you give me an example? — Czy możesz podać przykład?";wybor;What do you mean?;Co masz na myśli?;Czy możesz mówić wolniej?;Nie usłyszałem ostatniego słowa
+Angielski;Rozumienie rozmów;Prośba o wyjaśnienie;;kolejnosc;Czy możesz mówić wolniej?;Could you speak more slowly?;;
+Angielski;Rozumienie rozmów;Prośba o wyjaśnienie;;wpisz;Nie usłyszałem ostatniego słowa;I missed the last word;;
+Angielski;Rozumienie rozmów;Prośba o wyjaśnienie;;kolejnosc;Jak to się pisze?;How do you spell it?;;
+Angielski;Rozumienie rozmów;Prośba o wyjaśnienie;;wybor;Can you give me an example?;Czy możesz podać przykład?;Co masz na myśli?;Czy możesz mówić wolniej?
+Angielski;Rozumienie rozmów;Kłopot w podróży;"Missed oznacza, że nie zdążyłeś. Missing oznacza, że czegoś nie ma na miejscu. In an hour znaczy za godzinę.
+I missed my train — Spóźniłem się na pociąg
+My bag is missing — Nie mogę znaleźć torby
+Where can I get help? — Gdzie mogę uzyskać pomoc?
+Has the bus left yet? — Czy autobus już odjechał?
+The next train leaves in an hour — Następny pociąg odjeżdża za godzinę";wybor;I missed my train;Spóźniłem się na pociąg;Nie mogę znaleźć torby;Gdzie mogę uzyskać pomoc?
+Angielski;Rozumienie rozmów;Kłopot w podróży;;kolejnosc;Nie mogę znaleźć torby;My bag is missing;;
+Angielski;Rozumienie rozmów;Kłopot w podróży;;wpisz;Gdzie mogę uzyskać pomoc?;Where can I get help?;;
+Angielski;Rozumienie rozmów;Kłopot w podróży;;kolejnosc;Czy autobus już odjechał?;Has the bus left yet?;;
+Angielski;Rozumienie rozmów;Kłopot w podróży;;wybor;The next train leaves in an hour;Następny pociąg odjeżdża za godzinę;Spóźniłem się na pociąg;Nie mogę znaleźć torby
+Angielski;Rozumienie rozmów;Doświadczenia;"Have lub has z trzecią formą czasownika tworzą Present Perfect. Ever pomaga zapytać o doświadczenie, already znaczy już, a yet znaczy jeszcze lub już w pytaniu.
+Have you ever been to Spain? — Czy byłeś kiedyś w Hiszpanii?
+I have never tried sushi — Nigdy nie próbowałem sushi
+She has already left — Ona już wyszła
+We haven't finished yet — Jeszcze nie skończyliśmy
+I have just arrived — Właśnie dotarłem";wybor;Have you ever been to Spain?;Czy byłeś kiedyś w Hiszpanii?;Nigdy nie próbowałem sushi;Ona już wyszła
+Angielski;Rozumienie rozmów;Doświadczenia;;kolejnosc;Nigdy nie próbowałem sushi;I have never tried sushi;;
+Angielski;Rozumienie rozmów;Doświadczenia;;wpisz;Ona już wyszła;She has already left;;
+Angielski;Rozumienie rozmów;Doświadczenia;;kolejnosc;Jeszcze nie skończyliśmy;We haven't finished yet;;
+Angielski;Rozumienie rozmów;Doświadczenia;;wybor;I have just arrived;Właśnie dotarłem;Czy byłeś kiedyś w Hiszpanii?;Nigdy nie próbowałem sushi
+Angielski;Rozumienie rozmów;Opinie i propozycje;"Let’s i Why don’t we pozwalają zaproponować wspólne działanie. Po obu wstaw czasownik w formie podstawowej.
+Why don't we play chess? — Może zagramy w szachy?
+I'd rather stay here — Wolałbym zostać tutaj
+That sounds good — Brzmi dobrze
+I think you are right — Myślę że masz rację
+Let's try again — Spróbujmy ponownie";wybor;Why don't we play chess?;Może zagramy w szachy?;Wolałbym zostać tutaj;Brzmi dobrze
+Angielski;Rozumienie rozmów;Opinie i propozycje;;kolejnosc;Wolałbym zostać tutaj;I'd rather stay here;;
+Angielski;Rozumienie rozmów;Opinie i propozycje;;wpisz;Brzmi dobrze;That sounds good;;
+Angielski;Rozumienie rozmów;Opinie i propozycje;;kolejnosc;Myślę że masz rację;I think you are right;;
+Angielski;Rozumienie rozmów;Opinie i propozycje;;wybor;Let's try again;Spróbujmy ponownie;Może zagramy w szachy?;Wolałbym zostać tutaj
+Angielski;Rozumienie rozmów;Sprawdzian · Rozumienie rozmów;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;What do you mean?;Co masz na myśli?;Nie mogę znaleźć torby;Ona już wyszła
+Angielski;Rozumienie rozmów;Sprawdzian · Rozumienie rozmów;;kolejnosc;Nie mogę znaleźć torby;My bag is missing;;
+Angielski;Rozumienie rozmów;Sprawdzian · Rozumienie rozmów;;wpisz;Ona już wyszła;She has already left;;
+Angielski;Rozumienie rozmów;Sprawdzian · Rozumienie rozmów;;kolejnosc;Myślę że masz rację;I think you are right;;
+Angielski;Rozumienie rozmów;Sprawdzian · Rozumienie rozmów;;wybor;I missed the last word;Nie usłyszałem ostatniego słowa;Co masz na myśli?;Nie mogę znaleźć torby
+Angielski;Rozumienie rozmów;Sprawdzian · Rozumienie rozmów;;wybor;Has the bus left yet?;Czy autobus już odjechał?;Co masz na myśli?;Nie mogę znaleźć torby
+Angielski;Rozumienie rozmów;Sprawdzian · Rozumienie rozmów;;kolejnosc;Właśnie dotarłem;I have just arrived;;
+Angielski;Rozumienie rozmów;Sprawdzian · Rozumienie rozmów;;wpisz;Może zagramy w szachy?;Why don't we play chess?;;
 Jailbreak;Poznaj urządzenie;Model i system;Dwa podobne iPady mogą wymagać różnych narzędzi. W Ustawieniach otwórz Ogólne → To urządzenie. Zapisz wersję iOS i sprawdź oznaczenie A na obudowie.;wybor;Gdzie szukać wersji iOS?;To urządzenie;Wi-Fi;Bateria
 Jailbreak;Poznaj urządzenie;Model i system;;wybor;Co oznacza A1432?;Model urządzenia;Wersję iOS;Pojemność
 Jailbreak;Poznaj urządzenie;Model i system;;wybor;Co porównać z tabelą zgodności?;Model i wersję iOS;Tylko kolor;Tylko rozmiar

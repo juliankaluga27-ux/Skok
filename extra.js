@@ -52,7 +52,8 @@ function typed(){var el=document.getElementById('entry');if(el.value.trim())feed
 function textTask(a){
  var q=a[0];answerText=a[1];mode=a[4]||'wybor';
  if(S.c===1){
- mode=['wybor','kolejnosc','luka','kolejnosc','wpisz'][P%5];
+ mode=a[2]||['wybor','kolejnosc','luka','kolejnosc','wpisz'][P%5];
+ if(mode=='sluch'){answerText=a[0];return listeningTask()}
  if(mode!='wybor'){q=a[1];answerText=a[0]}
  if(mode=='luka'){
  var w=a[0].split(' '),at=w.length>2?1:w.length-1;answerText=w[at].replace(/[!?,.]/g,'');w[at]='_____';q+=' · '+w.join(' ')
@@ -73,8 +74,8 @@ function sound(){try{ctx=ctx||new (window.AudioContext||window.webkitAudioContex
 function stopPlay(){clearTimeout(timer);preview=false}
 function play(){
  stopPlay();sound();var b=document.getElementById('listen');if(!ctx){b.textContent='Brak obsługi dźwięku';return}preview=true;var k=0;
- function step(){if(!preview)return;if(k>=Q.length){stopPlay();b.textContent='▷ Posłuchaj';return}
- var n=+Q[k];tone(n);b.textContent='■  '+notes[n]+' · '+(k+1)+' / '+Q.length;
+ function step(){if(!preview)return;if(k>=Q.length){stopPlay();moveStrip(P,false);b.textContent='▷ Posłuchaj';return}
+ moveStrip(k,true);var n=+Q[k];tone(n);b.textContent='■  '+notes[n]+' · '+(k+1)+' / '+Q.length;
  var beats=({'1':1,'2':2,h:.5,d:1.5,q:.5})[L[3][k++]];timer=setTimeout(step,60000/tempo*beats)}
  step()
 }
