@@ -1,0 +1,15 @@
+#Pierwsze rozmowy
+Powitania|Hello=Cześć|Good morning=Dzień dobry rano|Good evening=Dobry wieczór|See you soon=Do zobaczenia wkrótce|Good night=Dobranoc
+O sobie|My name is Alex=Mam na imię Alex|I live in Poland=Mieszkam w Polsce|I am a student=Jestem uczniem|I have a brother=Mam brata|I like music=Lubię muzykę
+Uprzejmość|Thank you=Dziękuję|You're welcome=Nie ma za co|Excuse me=Przepraszam, czy mogę o coś zapytać|I'm sorry=Przykro mi|Can you help me?=Czy możesz mi pomóc?
+Pytania|Where are you from?=Skąd jesteś?|How old are you?=Ile masz lat?|What time is it?=Która godzina?|Who is it?=Kto to?|How are you?=Jak się masz?
+#Na co dzień
+W domu|The keys are on the table=Klucze są na stole|Open the window=Otwórz okno|Close the door=Zamknij drzwi|This is my room=To mój pokój|The cat is under the bed=Kot jest pod łóżkiem
+W szkole|I need a pencil=Potrzebuję ołówka|We have English today=Mamy dziś angielski|Read the book=Przeczytaj książkę|Write your name=Napisz swoje imię|I don't understand=Nie rozumiem
+Na wycieczce|Turn left=Skręć w lewo|Turn right=Skręć w prawo|Go straight ahead=Idź prosto|Where is the station?=Gdzie jest dworzec?|I need a ticket=Potrzebuję biletu
+Nad jeziorem|The lake is deep=Jezioro jest głębokie|I can swim=Umiem pływać|The boat is small=Łódka jest mała|We like fishing=Lubimy łowić ryby|It's windy today=Dzisiaj jest wietrznie
+#Czas i zdania
+Zwyczaje|I play chess=Gram w szachy|She likes apples=Ona lubi jabłka|He goes to school=On chodzi do szkoły|They often read=Oni często czytają|We get up early=Wstajemy wcześnie
+W tej chwili|I am reading now=Teraz czytam|He is sleeping=On teraz śpi|They are running=Oni teraz biegną|We are waiting=Teraz czekamy|She is singing=Ona teraz śpiewa
+Wczoraj|I saw a bird=Widziałem ptaka|We went home=Poszliśmy do domu|It was cold=Było zimno|He ate an apple=On zjadł jabłko|She won the game=Ona wygrała grę
+Plany|I'll call you=Zadzwonię do ciebie|We will see=Zobaczymy|It will rain=Będzie padać|I'll help you=Pomogę ci|She will be here=Ona tu będzie
