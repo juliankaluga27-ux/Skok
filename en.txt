@@ -1,7 +1,7 @@
 #Pierwsze rozmowy
 Powitania|Hello=Cześć|Good morning=Dzień dobry rano|Good evening=Dobry wieczór|See you soon=Do zobaczenia wkrótce|Good night=Dobranoc
 O sobie|My name is Alex=Mam na imię Alex|I live in Poland=Mieszkam w Polsce|I am a student=Jestem uczniem|I have a brother=Mam brata|I like music=Lubię muzykę
-Uprzejmość|Thank you=Dziękuję|You're welcome=Nie ma za co|Excuse me=Przepraszam, czy mogę o coś zapytać|I'm sorry=Przykro mi|Can you help me?=Czy możesz mi pomóc?
+Uprzejmość|Thank you=Dziękuję|You're welcome=Nie ma za co|Excuse me=Przepraszam (zwracam uwagę)|I'm sorry=Przykro mi|Can you help me?=Czy możesz mi pomóc?
 Pytania|Where are you from?=Skąd jesteś?|How old are you?=Ile masz lat?|What time is it?=Która godzina?|Who is it?=Kto to?|How are you?=Jak się masz?
 #Na co dzień
 W domu|The keys are on the table=Klucze są na stole|Open the window=Otwórz okno|Close the door=Zamknij drzwi|This is my room=To mój pokój|The cat is under the bed=Kot jest pod łóżkiem
@@ -13,3 +13,28 @@ Zwyczaje|I play chess=Gram w szachy|She likes apples=Ona lubi jabłka|He goes to
 W tej chwili|I am reading now=Teraz czytam|He is sleeping=On teraz śpi|They are running=Oni teraz biegną|We are waiting=Teraz czekamy|She is singing=Ona teraz śpiewa
 Wczoraj|I saw a bird=Widziałem ptaka|We went home=Poszliśmy do domu|It was cold=Było zimno|He ate an apple=On zjadł jabłko|She won the game=Ona wygrała grę
 Plany|I'll call you=Zadzwonię do ciebie|We will see=Zobaczymy|It will rain=Będzie padać|I'll help you=Pomogę ci|She will be here=Ona tu będzie
+#Ludzie i rzeczy
+Moja rodzina|This is my sister=To moja siostra|His name is Tom=On ma na imię Tom|Her dog is small=Jej pies jest mały|Our house is blue=Nasz dom jest niebieski|Their car is red=Ich samochód jest czerwony
+Kolory i rozmiary|A green bag=Zielona torba|A black bike=Czarny rower|Two white cats=Dwa białe koty|A long road=Długa droga|Three big boxes=Trzy duże pudełka
+Blisko i daleko|This is my bike=To jest mój rower|That is your bus=Tamten autobus jest twój|These are my shoes=To są moje buty|Those are her books=Tamte książki są jej|Is this your pen?=Czy to twój długopis?
+Mam i nie mam|I have a dog=Mam psa|He has a sister=On ma siostrę|We have two bikes=Mamy dwa rowery|I don't have a key=Nie mam klucza|She doesn't have a cat=Ona nie ma kota
+#Miasto i podróże
+W kawiarni|I'd like some tea=Poproszę herbatę|Can I have some water?=Czy mogę prosić o wodę?|Here you are=Proszę bardzo|The bill please=Rachunek proszę|That's all thank you=To wszystko dziękuję
+Zakupy|How much is it?=Ile to kosztuje?|How much are these?=Ile kosztują te rzeczy?|It's too expensive=To jest za drogie|Can I pay by card?=Czy mogę zapłacić kartą?|I'll take it=Wezmę to
+Podróż pociągiem|A single ticket please=Poproszę bilet w jedną stronę|A return ticket please=Poproszę bilet w obie strony|The train is late=Pociąg jest spóźniony|Which platform?=Który peron?|We leave at noon=Odjeżdżamy w południe
+W hotelu|I have a reservation=Mam rezerwację|Is breakfast included?=Czy śniadanie jest w cenie?|I need a towel=Potrzebuję ręcznika|Where is the lift?=Gdzie jest winda?|We leave tomorrow=Wyjeżdżamy jutro
+#Gramatyka w praktyce
+Pytania z do|Do you like tea?=Czy lubisz herbatę?|Does he play chess?=Czy on gra w szachy?|Do they live here?=Czy oni tu mieszkają?|Does she work here?=Czy ona tutaj pracuje?|What do you need?=Czego potrzebujesz?
+Przeczenia|I don't eat meat=Nie jem mięsa|She doesn't sing=Ona nie śpiewa|He doesn't drive=On nie prowadzi samochodu|They don't know=Oni nie wiedzą|We don't agree=Nie zgadzamy się
+Jest czy są|There is a shop=Jest sklep|There are two parks=Są dwa parki|Is there a bank?=Czy jest bank?|There isn't a pool=Nie ma basenu|There are no buses=Nie ma autobusów
+Ile tego jest|How many books?=Ile książek?|How much water?=Ile wody?|A few apples=Kilka jabłek|A little milk=Trochę mleka|A lot of time=Dużo czasu
+#Czas i możliwości
+Godziny|It's one o'clock=Jest pierwsza|It's half past two=Jest wpół do trzeciej|It's quarter past six=Jest kwadrans po szóstej|It's quarter to eight=Jest za kwadrans ósma|See you at five=Do zobaczenia o piątej
+Dni i miesiące|On Monday=W poniedziałek|In July=W lipcu|At night=W nocy|In the morning=Rano|On Friday evening=W piątek wieczorem
+Prośby i pozwolenia|Can I come in?=Czy mogę wejść?|Can you wait?=Czy możesz poczekać?|May I sit here?=Czy mogę tutaj usiąść?|Could you repeat that?=Czy możesz to powtórzyć?|Of course=Oczywiście
+Rady|You should rest=Powinieneś odpocząć|You shouldn't worry=Nie powinieneś się martwić|We should go=Powinniśmy iść|Should I call?=Czy mam zadzwonić?|He should ask=On powinien zapytać
+#Rozmowy A2
+Porównania|My bag is lighter=Moja torba jest lżejsza|The train is faster=Pociąg jest szybszy|This game is better=Ta gra jest lepsza|She is taller than me=Ona jest wyższa ode mnie|Today is colder=Dzisiaj jest zimniej
+Pytania o wczoraj|Did you sleep well?=Czy dobrze spałeś?|Did he call?=Czy on zadzwonił?|Where did you go?=Dokąd poszedłeś?|What did she say?=Co ona powiedziała?|I didn't see it=Nie widziałem tego
+Zamiary|I'm going to read=Zamierzam czytać|He's going to run=On zamierza biegać|We're going to travel=Zamierzamy podróżować|Are you going to cook?=Czy zamierzasz gotować?|She's going to dance=Ona zamierza tańczyć
+Łączenie myśli|I stayed because it rained=Zostałem bo padało|I like tea and coffee=Lubię herbatę i kawę|It's late but I'm awake=Jest późno ale nie śpię|Tea or coffee?=Herbata czy kawa?|I'm tired so I'll rest=Jestem zmęczony więc odpocznę

@@ -1,0 +1,569 @@
+﻿kurs;rozdzial;lekcja;teoria;typ;polecenie;odpowiedz;opcja2;opcja3
+Angielski;Pierwsze rozmowy;Powitania;"Good morning powiedz rano, a good evening wieczorem na powitanie. Good night to pożegnanie przed snem.
+Hello — Cześć
+Good morning — Dzień dobry rano
+Good evening — Dobry wieczór
+See you soon — Do zobaczenia wkrótce
+Good night — Dobranoc";wybor;Hello;Cześć;Dzień dobry rano;Dobry wieczór
+Angielski;Pierwsze rozmowy;Powitania;;kolejnosc;Dzień dobry rano;Good morning;;
+Angielski;Pierwsze rozmowy;Powitania;;wpisz;Dobry wieczór;Good evening;;
+Angielski;Pierwsze rozmowy;Powitania;;kolejnosc;Do zobaczenia wkrótce;See you soon;;
+Angielski;Pierwsze rozmowy;Powitania;;wybor;Good night;Dobranoc;Cześć;Dzień dobry rano
+Angielski;Pierwsze rozmowy;O sobie;"Po I am daj nazwę roli z a lub an. Powiedz I am a student. Przy czynności użyj samego czasownika, np. I live.
+My name is Alex — Mam na imię Alex
+I live in Poland — Mieszkam w Polsce
+I am a student — Jestem uczniem
+I have a brother — Mam brata
+I like music — Lubię muzykę";wybor;My name is Alex;Mam na imię Alex;Mieszkam w Polsce;Jestem uczniem
+Angielski;Pierwsze rozmowy;O sobie;;kolejnosc;Mieszkam w Polsce;I live in Poland;;
+Angielski;Pierwsze rozmowy;O sobie;;wpisz;Jestem uczniem;I am a student;;
+Angielski;Pierwsze rozmowy;O sobie;;kolejnosc;Mam brata;I have a brother;;
+Angielski;Pierwsze rozmowy;O sobie;;wybor;I like music;Lubię muzykę;Mam na imię Alex;Mieszkam w Polsce
+Angielski;Pierwsze rozmowy;Uprzejmość;"Excuse me przyciąga uwagę rozmówcy. Gdy przepraszasz za pomyłkę, powiedz I’m sorry.
+Thank you — Dziękuję
+You're welcome — Nie ma za co
+Excuse me — Przepraszam (zwracam uwagę)
+I'm sorry — Przykro mi
+Can you help me? — Czy możesz mi pomóc?";wybor;Thank you;Dziękuję;Nie ma za co;Przepraszam (zwracam uwagę)
+Angielski;Pierwsze rozmowy;Uprzejmość;;kolejnosc;Nie ma za co;You're welcome;;
+Angielski;Pierwsze rozmowy;Uprzejmość;;wpisz;Przepraszam (zwracam uwagę);Excuse me;;
+Angielski;Pierwsze rozmowy;Uprzejmość;;kolejnosc;Przykro mi;I'm sorry;;
+Angielski;Pierwsze rozmowy;Uprzejmość;;wybor;Can you help me?;Czy możesz mi pomóc?;Dziękuję;Nie ma za co
+Angielski;Pierwsze rozmowy;Pytania;"W pytaniach z be postaw am, is lub are przed osobą. You are from Poland zmienia się w Where are you from?
+Where are you from? — Skąd jesteś?
+How old are you? — Ile masz lat?
+What time is it? — Która godzina?
+Who is it? — Kto to?
+How are you? — Jak się masz?";wybor;Where are you from?;Skąd jesteś?;Ile masz lat?;Która godzina?
+Angielski;Pierwsze rozmowy;Pytania;;kolejnosc;Ile masz lat?;How old are you?;;
+Angielski;Pierwsze rozmowy;Pytania;;wpisz;Która godzina?;What time is it?;;
+Angielski;Pierwsze rozmowy;Pytania;;kolejnosc;Kto to?;Who is it?;;
+Angielski;Pierwsze rozmowy;Pytania;;wybor;How are you?;Jak się masz?;Skąd jesteś?;Ile masz lat?
+Angielski;Pierwsze rozmowy;Sprawdzian · Pierwsze rozmowy;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Hello;Cześć;Mieszkam w Polsce;Przepraszam (zwracam uwagę)
+Angielski;Pierwsze rozmowy;Sprawdzian · Pierwsze rozmowy;;kolejnosc;Mieszkam w Polsce;I live in Poland;;
+Angielski;Pierwsze rozmowy;Sprawdzian · Pierwsze rozmowy;;wpisz;Przepraszam (zwracam uwagę);Excuse me;;
+Angielski;Pierwsze rozmowy;Sprawdzian · Pierwsze rozmowy;;kolejnosc;Kto to?;Who is it?;;
+Angielski;Pierwsze rozmowy;Sprawdzian · Pierwsze rozmowy;;wybor;Good evening;Dobry wieczór;Cześć;Mieszkam w Polsce
+Angielski;Pierwsze rozmowy;Sprawdzian · Pierwsze rozmowy;;wybor;I have a brother;Mam brata;Cześć;Mieszkam w Polsce
+Angielski;Pierwsze rozmowy;Sprawdzian · Pierwsze rozmowy;;kolejnosc;Czy możesz mi pomóc?;Can you help me?;;
+Angielski;Pierwsze rozmowy;Sprawdzian · Pierwsze rozmowy;;wpisz;Skąd jesteś?;Where are you from?;;
+Angielski;Na co dzień;W domu;"In oznacza w środku, on na powierzchni, under pod spodem. W poleceniu zacznij od czasownika, np. Open.
+The keys are on the table — Klucze są na stole
+Open the window — Otwórz okno
+Close the door — Zamknij drzwi
+This is my room — To mój pokój
+The cat is under the bed — Kot jest pod łóżkiem";wybor;The keys are on the table;Klucze są na stole;Otwórz okno;Zamknij drzwi
+Angielski;Na co dzień;W domu;;kolejnosc;Otwórz okno;Open the window;;
+Angielski;Na co dzień;W domu;;wpisz;Zamknij drzwi;Close the door;;
+Angielski;Na co dzień;W domu;;kolejnosc;To mój pokój;This is my room;;
+Angielski;Na co dzień;W domu;;wybor;The cat is under the bed;Kot jest pod łóżkiem;Klucze są na stole;Otwórz okno
+Angielski;Na co dzień;W szkole;"Po need podaj potrzebną rzecz. Przy pojedynczym ołówku użyj a pencil. Przeczenie budujesz przez don’t i czasownik.
+I need a pencil — Potrzebuję ołówka
+We have English today — Mamy dziś angielski
+Read the book — Przeczytaj książkę
+Write your name — Napisz swoje imię
+I don't understand — Nie rozumiem";wybor;I need a pencil;Potrzebuję ołówka;Mamy dziś angielski;Przeczytaj książkę
+Angielski;Na co dzień;W szkole;;kolejnosc;Mamy dziś angielski;We have English today;;
+Angielski;Na co dzień;W szkole;;wpisz;Przeczytaj książkę;Read the book;;
+Angielski;Na co dzień;W szkole;;kolejnosc;Napisz swoje imię;Write your name;;
+Angielski;Na co dzień;W szkole;;wybor;I don't understand;Nie rozumiem;Potrzebuję ołówka;Mamy dziś angielski
+Angielski;Na co dzień;Na wycieczce;"Turn oznacza skręć, go oznacza idź. Po turn wybierz kierunek. W pytaniu o konkretny dworzec użyj the station.
+Turn left — Skręć w lewo
+Turn right — Skręć w prawo
+Go straight ahead — Idź prosto
+Where is the station? — Gdzie jest dworzec?
+I need a ticket — Potrzebuję biletu";wybor;Turn left;Skręć w lewo;Skręć w prawo;Idź prosto
+Angielski;Na co dzień;Na wycieczce;;kolejnosc;Skręć w prawo;Turn right;;
+Angielski;Na co dzień;Na wycieczce;;wpisz;Idź prosto;Go straight ahead;;
+Angielski;Na co dzień;Na wycieczce;;kolejnosc;Gdzie jest dworzec?;Where is the station?;;
+Angielski;Na co dzień;Na wycieczce;;wybor;I need a ticket;Potrzebuję biletu;Skręć w lewo;Skręć w prawo
+Angielski;Na co dzień;Nad jeziorem;"Po can wstaw czasownik bez to. I can swim mówi o umiejętności. Po like możesz użyć formy z końcówką -ing.
+The lake is deep — Jezioro jest głębokie
+I can swim — Umiem pływać
+The boat is small — Łódka jest mała
+We like fishing — Lubimy łowić ryby
+It's windy today — Dzisiaj jest wietrznie";wybor;The lake is deep;Jezioro jest głębokie;Umiem pływać;Łódka jest mała
+Angielski;Na co dzień;Nad jeziorem;;kolejnosc;Umiem pływać;I can swim;;
+Angielski;Na co dzień;Nad jeziorem;;wpisz;Łódka jest mała;The boat is small;;
+Angielski;Na co dzień;Nad jeziorem;;kolejnosc;Lubimy łowić ryby;We like fishing;;
+Angielski;Na co dzień;Nad jeziorem;;wybor;It's windy today;Dzisiaj jest wietrznie;Jezioro jest głębokie;Umiem pływać
+Angielski;Na co dzień;Sprawdzian · Na co dzień;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Open the window;Otwórz okno;Przeczytaj książkę;Gdzie jest dworzec?
+Angielski;Na co dzień;Sprawdzian · Na co dzień;;kolejnosc;Przeczytaj książkę;Read the book;;
+Angielski;Na co dzień;Sprawdzian · Na co dzień;;wpisz;Gdzie jest dworzec?;Where is the station?;;
+Angielski;Na co dzień;Sprawdzian · Na co dzień;;kolejnosc;Dzisiaj jest wietrznie;It's windy today;;
+Angielski;Na co dzień;Sprawdzian · Na co dzień;;wybor;This is my room;To mój pokój;Otwórz okno;Przeczytaj książkę
+Angielski;Na co dzień;Sprawdzian · Na co dzień;;wybor;I don't understand;Nie rozumiem;Otwórz okno;Przeczytaj książkę
+Angielski;Na co dzień;Sprawdzian · Na co dzień;;kolejnosc;Skręć w lewo;Turn left;;
+Angielski;Na co dzień;Sprawdzian · Na co dzień;;wpisz;Umiem pływać;I can swim;;
+Angielski;Czas i zdania;Zwyczaje;"Present Simple opisuje nawyki. Po he, she i it czasownik zwykle dostaje -s lub -es. Porównaj I like oraz she likes.
+I play chess — Gram w szachy
+She likes apples — Ona lubi jabłka
+He goes to school — On chodzi do szkoły
+They often read — Oni często czytają
+We get up early — Wstajemy wcześnie";wybor;I play chess;Gram w szachy;Ona lubi jabłka;On chodzi do szkoły
+Angielski;Czas i zdania;Zwyczaje;;kolejnosc;Ona lubi jabłka;She likes apples;;
+Angielski;Czas i zdania;Zwyczaje;;wpisz;On chodzi do szkoły;He goes to school;;
+Angielski;Czas i zdania;Zwyczaje;;kolejnosc;Oni często czytają;They often read;;
+Angielski;Czas i zdania;Zwyczaje;;wybor;We get up early;Wstajemy wcześnie;Gram w szachy;Ona lubi jabłka
+Angielski;Czas i zdania;W tej chwili;"Present Continuous opisuje to, co trwa teraz. Użyj am, is lub are i czasownika z -ing. W running podwój n.
+I am reading now — Teraz czytam
+He is sleeping — On teraz śpi
+They are running — Oni teraz biegną
+We are waiting — Teraz czekamy
+She is singing — Ona teraz śpiewa";wybor;I am reading now;Teraz czytam;On teraz śpi;Oni teraz biegną
+Angielski;Czas i zdania;W tej chwili;;kolejnosc;On teraz śpi;He is sleeping;;
+Angielski;Czas i zdania;W tej chwili;;wpisz;Oni teraz biegną;They are running;;
+Angielski;Czas i zdania;W tej chwili;;kolejnosc;Teraz czekamy;We are waiting;;
+Angielski;Czas i zdania;W tej chwili;;wybor;She is singing;Ona teraz śpiewa;Teraz czytam;On teraz śpi
+Angielski;Czas i zdania;Wczoraj;"W Past Simple niektóre czasowniki zmieniają formę. See zmienia się w saw, go w went, eat w ate, win w won.
+I saw a bird — Widziałem ptaka
+We went home — Poszliśmy do domu
+It was cold — Było zimno
+He ate an apple — On zjadł jabłko
+She won the game — Ona wygrała grę";wybor;I saw a bird;Widziałem ptaka;Poszliśmy do domu;Było zimno
+Angielski;Czas i zdania;Wczoraj;;kolejnosc;Poszliśmy do domu;We went home;;
+Angielski;Czas i zdania;Wczoraj;;wpisz;Było zimno;It was cold;;
+Angielski;Czas i zdania;Wczoraj;;kolejnosc;On zjadł jabłko;He ate an apple;;
+Angielski;Czas i zdania;Wczoraj;;wybor;She won the game;Ona wygrała grę;Widziałem ptaka;Poszliśmy do domu
+Angielski;Czas i zdania;Plany;"Po will użyj podstawowej formy czasownika. I’ll to skrót od I will. Tak możesz złożyć obietnicę.
+I'll call you — Zadzwonię do ciebie
+We will see — Zobaczymy
+It will rain — Będzie padać
+I'll help you — Pomogę ci
+She will be here — Ona tu będzie";wybor;I'll call you;Zadzwonię do ciebie;Zobaczymy;Będzie padać
+Angielski;Czas i zdania;Plany;;kolejnosc;Zobaczymy;We will see;;
+Angielski;Czas i zdania;Plany;;wpisz;Będzie padać;It will rain;;
+Angielski;Czas i zdania;Plany;;kolejnosc;Pomogę ci;I'll help you;;
+Angielski;Czas i zdania;Plany;;wybor;She will be here;Ona tu będzie;Zadzwonię do ciebie;Zobaczymy
+Angielski;Czas i zdania;Sprawdzian · Czas i zdania;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;He goes to school;On chodzi do szkoły;Teraz czekamy;Ona wygrała grę
+Angielski;Czas i zdania;Sprawdzian · Czas i zdania;;kolejnosc;Teraz czekamy;We are waiting;;
+Angielski;Czas i zdania;Sprawdzian · Czas i zdania;;wpisz;Ona wygrała grę;She won the game;;
+Angielski;Czas i zdania;Sprawdzian · Czas i zdania;;kolejnosc;Zadzwonię do ciebie;I'll call you;;
+Angielski;Czas i zdania;Sprawdzian · Czas i zdania;;wybor;We get up early;Wstajemy wcześnie;On chodzi do szkoły;Teraz czekamy
+Angielski;Czas i zdania;Sprawdzian · Czas i zdania;;wybor;I am reading now;Teraz czytam;On chodzi do szkoły;Teraz czekamy
+Angielski;Czas i zdania;Sprawdzian · Czas i zdania;;kolejnosc;Poszliśmy do domu;We went home;;
+Angielski;Czas i zdania;Sprawdzian · Czas i zdania;;wpisz;Będzie padać;It will rain;;
+Angielski;Ludzie i rzeczy;Moja rodzina;"My, his, her, our i their wskazują właściciela. Wybierz her dla jej i his dla jego, niezależnie od rodzaju przedmiotu.
+This is my sister — To moja siostra
+His name is Tom — On ma na imię Tom
+Her dog is small — Jej pies jest mały
+Our house is blue — Nasz dom jest niebieski
+Their car is red — Ich samochód jest czerwony";wybor;This is my sister;To moja siostra;On ma na imię Tom;Jej pies jest mały
+Angielski;Ludzie i rzeczy;Moja rodzina;;kolejnosc;On ma na imię Tom;His name is Tom;;
+Angielski;Ludzie i rzeczy;Moja rodzina;;wpisz;Jej pies jest mały;Her dog is small;;
+Angielski;Ludzie i rzeczy;Moja rodzina;;kolejnosc;Nasz dom jest niebieski;Our house is blue;;
+Angielski;Ludzie i rzeczy;Moja rodzina;;wybor;Their car is red;Ich samochód jest czerwony;To moja siostra;On ma na imię Tom
+Angielski;Ludzie i rzeczy;Kolory i rozmiary;"Przymiotnik stoi przed rzeczownikiem. Nie dodawaj do niego -s w liczbie mnogiej. Mówimy two white cats.
+A green bag — Zielona torba
+A black bike — Czarny rower
+Two white cats — Dwa białe koty
+A long road — Długa droga
+Three big boxes — Trzy duże pudełka";wybor;A green bag;Zielona torba;Czarny rower;Dwa białe koty
+Angielski;Ludzie i rzeczy;Kolory i rozmiary;;kolejnosc;Czarny rower;A black bike;;
+Angielski;Ludzie i rzeczy;Kolory i rozmiary;;wpisz;Dwa białe koty;Two white cats;;
+Angielski;Ludzie i rzeczy;Kolory i rozmiary;;kolejnosc;Długa droga;A long road;;
+Angielski;Ludzie i rzeczy;Kolory i rozmiary;;wybor;Three big boxes;Trzy duże pudełka;Zielona torba;Czarny rower
+Angielski;Ludzie i rzeczy;Blisko i daleko;"Blisko użyj this dla jednej rzeczy i these dla kilku. Daleko wybierz that lub those. Po these i those użyj are.
+This is my bike — To jest mój rower
+That is your bus — Tamten autobus jest twój
+These are my shoes — To są moje buty
+Those are her books — Tamte książki są jej
+Is this your pen? — Czy to twój długopis?";wybor;This is my bike;To jest mój rower;Tamten autobus jest twój;To są moje buty
+Angielski;Ludzie i rzeczy;Blisko i daleko;;kolejnosc;Tamten autobus jest twój;That is your bus;;
+Angielski;Ludzie i rzeczy;Blisko i daleko;;wpisz;To są moje buty;These are my shoes;;
+Angielski;Ludzie i rzeczy;Blisko i daleko;;kolejnosc;Tamte książki są jej;Those are her books;;
+Angielski;Ludzie i rzeczy;Blisko i daleko;;wybor;Is this your pen?;Czy to twój długopis?;To jest mój rower;Tamten autobus jest twój
+Angielski;Ludzie i rzeczy;Mam i nie mam;"Po he i she użyj has. Po doesn’t wróć do have. Porównaj She has oraz She doesn’t have.
+I have a dog — Mam psa
+He has a sister — On ma siostrę
+We have two bikes — Mamy dwa rowery
+I don't have a key — Nie mam klucza
+She doesn't have a cat — Ona nie ma kota";wybor;I have a dog;Mam psa;On ma siostrę;Mamy dwa rowery
+Angielski;Ludzie i rzeczy;Mam i nie mam;;kolejnosc;On ma siostrę;He has a sister;;
+Angielski;Ludzie i rzeczy;Mam i nie mam;;wpisz;Mamy dwa rowery;We have two bikes;;
+Angielski;Ludzie i rzeczy;Mam i nie mam;;kolejnosc;Nie mam klucza;I don't have a key;;
+Angielski;Ludzie i rzeczy;Mam i nie mam;;wybor;She doesn't have a cat;Ona nie ma kota;Mam psa;On ma siostrę
+Angielski;Ludzie i rzeczy;Sprawdzian · Ludzie i rzeczy;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Our house is blue;Nasz dom jest niebieski;Trzy duże pudełka;To jest mój rower
+Angielski;Ludzie i rzeczy;Sprawdzian · Ludzie i rzeczy;;kolejnosc;Trzy duże pudełka;Three big boxes;;
+Angielski;Ludzie i rzeczy;Sprawdzian · Ludzie i rzeczy;;wpisz;To jest mój rower;This is my bike;;
+Angielski;Ludzie i rzeczy;Sprawdzian · Ludzie i rzeczy;;kolejnosc;On ma siostrę;He has a sister;;
+Angielski;Ludzie i rzeczy;Sprawdzian · Ludzie i rzeczy;;wybor;This is my sister;To moja siostra;Nasz dom jest niebieski;Trzy duże pudełka
+Angielski;Ludzie i rzeczy;Sprawdzian · Ludzie i rzeczy;;wybor;A black bike;Czarny rower;Nasz dom jest niebieski;Trzy duże pudełka
+Angielski;Ludzie i rzeczy;Sprawdzian · Ludzie i rzeczy;;kolejnosc;To są moje buty;These are my shoes;;
+Angielski;Ludzie i rzeczy;Sprawdzian · Ludzie i rzeczy;;wpisz;Nie mam klucza;I don't have a key;;
+Angielski;Miasto i podróże;W kawiarni;"I’d like to uprzejmy początek zamówienia. I’d oznacza I would. Przed niepoliczalnym napojem możesz dodać some.
+I'd like some tea — Poproszę herbatę
+Can I have some water? — Czy mogę prosić o wodę?
+Here you are — Proszę bardzo
+The bill please — Rachunek proszę
+That's all thank you — To wszystko dziękuję";wybor;I'd like some tea;Poproszę herbatę;Czy mogę prosić o wodę?;Proszę bardzo
+Angielski;Miasto i podróże;W kawiarni;;kolejnosc;Czy mogę prosić o wodę?;Can I have some water?;;
+Angielski;Miasto i podróże;W kawiarni;;wpisz;Proszę bardzo;Here you are;;
+Angielski;Miasto i podróże;W kawiarni;;kolejnosc;Rachunek proszę;The bill please;;
+Angielski;Miasto i podróże;W kawiarni;;wybor;That's all thank you;To wszystko dziękuję;Poproszę herbatę;Czy mogę prosić o wodę?
+Angielski;Miasto i podróże;Zakupy;"Pytając o cenę jednej rzeczy, użyj is. Przy kilku wybierz are. Too przed przymiotnikiem oznacza za bardzo.
+How much is it? — Ile to kosztuje?
+How much are these? — Ile kosztują te rzeczy?
+It's too expensive — To jest za drogie
+Can I pay by card? — Czy mogę zapłacić kartą?
+I'll take it — Wezmę to";wybor;How much is it?;Ile to kosztuje?;Ile kosztują te rzeczy?;To jest za drogie
+Angielski;Miasto i podróże;Zakupy;;kolejnosc;Ile kosztują te rzeczy?;How much are these?;;
+Angielski;Miasto i podróże;Zakupy;;wpisz;To jest za drogie;It's too expensive;;
+Angielski;Miasto i podróże;Zakupy;;kolejnosc;Czy mogę zapłacić kartą?;Can I pay by card?;;
+Angielski;Miasto i podróże;Zakupy;;wybor;I'll take it;Wezmę to;Ile to kosztuje?;Ile kosztują te rzeczy?
+Angielski;Miasto i podróże;Podróż pociągiem;"W brytyjskim angielskim single oznacza podróż w jedną stronę, return obejmuje powrót. Platform to peron.
+A single ticket please — Poproszę bilet w jedną stronę
+A return ticket please — Poproszę bilet w obie strony
+The train is late — Pociąg jest spóźniony
+Which platform? — Który peron?
+We leave at noon — Odjeżdżamy w południe";wybor;A single ticket please;Poproszę bilet w jedną stronę;Poproszę bilet w obie strony;Pociąg jest spóźniony
+Angielski;Miasto i podróże;Podróż pociągiem;;kolejnosc;Poproszę bilet w obie strony;A return ticket please;;
+Angielski;Miasto i podróże;Podróż pociągiem;;wpisz;Pociąg jest spóźniony;The train is late;;
+Angielski;Miasto i podróże;Podróż pociągiem;;kolejnosc;Który peron?;Which platform?;;
+Angielski;Miasto i podróże;Podróż pociągiem;;wybor;We leave at noon;Odjeżdżamy w południe;Poproszę bilet w jedną stronę;Poproszę bilet w obie strony
+Angielski;Miasto i podróże;W hotelu;"Included oznacza wliczony w cenę. Żeby zapytać o śniadanie, przesuń is na początek zdania.
+I have a reservation — Mam rezerwację
+Is breakfast included? — Czy śniadanie jest w cenie?
+I need a towel — Potrzebuję ręcznika
+Where is the lift? — Gdzie jest winda?
+We leave tomorrow — Wyjeżdżamy jutro";wybor;I have a reservation;Mam rezerwację;Czy śniadanie jest w cenie?;Potrzebuję ręcznika
+Angielski;Miasto i podróże;W hotelu;;kolejnosc;Czy śniadanie jest w cenie?;Is breakfast included?;;
+Angielski;Miasto i podróże;W hotelu;;wpisz;Potrzebuję ręcznika;I need a towel;;
+Angielski;Miasto i podróże;W hotelu;;kolejnosc;Gdzie jest winda?;Where is the lift?;;
+Angielski;Miasto i podróże;W hotelu;;wybor;We leave tomorrow;Wyjeżdżamy jutro;Mam rezerwację;Czy śniadanie jest w cenie?
+Angielski;Miasto i podróże;Sprawdzian · Miasto i podróże;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;That's all thank you;To wszystko dziękuję;Ile to kosztuje?;Poproszę bilet w obie strony
+Angielski;Miasto i podróże;Sprawdzian · Miasto i podróże;;kolejnosc;Ile to kosztuje?;How much is it?;;
+Angielski;Miasto i podróże;Sprawdzian · Miasto i podróże;;wpisz;Poproszę bilet w obie strony;A return ticket please;;
+Angielski;Miasto i podróże;Sprawdzian · Miasto i podróże;;kolejnosc;Potrzebuję ręcznika;I need a towel;;
+Angielski;Miasto i podróże;Sprawdzian · Miasto i podróże;;wybor;Can I have some water?;Czy mogę prosić o wodę?;To wszystko dziękuję;Ile to kosztuje?
+Angielski;Miasto i podróże;Sprawdzian · Miasto i podróże;;wybor;It's too expensive;To jest za drogie;To wszystko dziękuję;Ile to kosztuje?
+Angielski;Miasto i podróże;Sprawdzian · Miasto i podróże;;kolejnosc;Który peron?;Which platform?;;
+Angielski;Miasto i podróże;Sprawdzian · Miasto i podróże;;wpisz;Wyjeżdżamy jutro;We leave tomorrow;;
+Angielski;Gramatyka w praktyce;Pytania z do;"W pytaniu Present Simple wybierz does dla he, she i it. Po does usuń końcówkę -s z czasownika.
+Do you like tea? — Czy lubisz herbatę?
+Does he play chess? — Czy on gra w szachy?
+Do they live here? — Czy oni tu mieszkają?
+Does she work here? — Czy ona tutaj pracuje?
+What do you need? — Czego potrzebujesz?";wybor;Do you like tea?;Czy lubisz herbatę?;Czy on gra w szachy?;Czy oni tu mieszkają?
+Angielski;Gramatyka w praktyce;Pytania z do;;kolejnosc;Czy on gra w szachy?;Does he play chess?;;
+Angielski;Gramatyka w praktyce;Pytania z do;;wpisz;Czy oni tu mieszkają?;Do they live here?;;
+Angielski;Gramatyka w praktyce;Pytania z do;;kolejnosc;Czy ona tutaj pracuje?;Does she work here?;;
+Angielski;Gramatyka w praktyce;Pytania z do;;wybor;What do you need?;Czego potrzebujesz?;Czy lubisz herbatę?;Czy on gra w szachy?
+Angielski;Gramatyka w praktyce;Przeczenia;"Don’t to skrót do not. Dla she, he i it wybierz doesn’t. Dalej użyj podstawowej formy czasownika.
+I don't eat meat — Nie jem mięsa
+She doesn't sing — Ona nie śpiewa
+He doesn't drive — On nie prowadzi samochodu
+They don't know — Oni nie wiedzą
+We don't agree — Nie zgadzamy się";wybor;I don't eat meat;Nie jem mięsa;Ona nie śpiewa;On nie prowadzi samochodu
+Angielski;Gramatyka w praktyce;Przeczenia;;kolejnosc;Ona nie śpiewa;She doesn't sing;;
+Angielski;Gramatyka w praktyce;Przeczenia;;wpisz;On nie prowadzi samochodu;He doesn't drive;;
+Angielski;Gramatyka w praktyce;Przeczenia;;kolejnosc;Oni nie wiedzą;They don't know;;
+Angielski;Gramatyka w praktyce;Przeczenia;;wybor;We don't agree;Nie zgadzamy się;Nie jem mięsa;Ona nie śpiewa
+Angielski;Gramatyka w praktyce;Jest czy są;"Gdy informujesz o istnieniu jednej rzeczy, użyj there is. Dla kilku użyj there are. W pytaniach odwróć kolejność.
+There is a shop — Jest sklep
+There are two parks — Są dwa parki
+Is there a bank? — Czy jest bank?
+There isn't a pool — Nie ma basenu
+There are no buses — Nie ma autobusów";wybor;There is a shop;Jest sklep;Są dwa parki;Czy jest bank?
+Angielski;Gramatyka w praktyce;Jest czy są;;kolejnosc;Są dwa parki;There are two parks;;
+Angielski;Gramatyka w praktyce;Jest czy są;;wpisz;Czy jest bank?;Is there a bank?;;
+Angielski;Gramatyka w praktyce;Jest czy są;;kolejnosc;Nie ma basenu;There isn't a pool;;
+Angielski;Gramatyka w praktyce;Jest czy są;;wybor;There are no buses;Nie ma autobusów;Jest sklep;Są dwa parki
+Angielski;Gramatyka w praktyce;Ile tego jest;"Many i a few pasują do rzeczy, które liczysz na sztuki. Much i a little pasują do ilości np. wody.
+How many books? — Ile książek?
+How much water? — Ile wody?
+A few apples — Kilka jabłek
+A little milk — Trochę mleka
+A lot of time — Dużo czasu";wybor;How many books?;Ile książek?;Ile wody?;Kilka jabłek
+Angielski;Gramatyka w praktyce;Ile tego jest;;kolejnosc;Ile wody?;How much water?;;
+Angielski;Gramatyka w praktyce;Ile tego jest;;wpisz;Kilka jabłek;A few apples;;
+Angielski;Gramatyka w praktyce;Ile tego jest;;kolejnosc;Trochę mleka;A little milk;;
+Angielski;Gramatyka w praktyce;Ile tego jest;;wybor;A lot of time;Dużo czasu;Ile książek?;Ile wody?
+Angielski;Gramatyka w praktyce;Sprawdzian · Gramatyka w praktyce;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Do you like tea?;Czy lubisz herbatę?;Ona nie śpiewa;Czy jest bank?
+Angielski;Gramatyka w praktyce;Sprawdzian · Gramatyka w praktyce;;kolejnosc;Ona nie śpiewa;She doesn't sing;;
+Angielski;Gramatyka w praktyce;Sprawdzian · Gramatyka w praktyce;;wpisz;Czy jest bank?;Is there a bank?;;
+Angielski;Gramatyka w praktyce;Sprawdzian · Gramatyka w praktyce;;kolejnosc;Trochę mleka;A little milk;;
+Angielski;Gramatyka w praktyce;Sprawdzian · Gramatyka w praktyce;;wybor;Do they live here?;Czy oni tu mieszkają?;Czy lubisz herbatę?;Ona nie śpiewa
+Angielski;Gramatyka w praktyce;Sprawdzian · Gramatyka w praktyce;;wybor;They don't know;Oni nie wiedzą;Czy lubisz herbatę?;Ona nie śpiewa
+Angielski;Gramatyka w praktyce;Sprawdzian · Gramatyka w praktyce;;kolejnosc;Nie ma autobusów;There are no buses;;
+Angielski;Gramatyka w praktyce;Sprawdzian · Gramatyka w praktyce;;wpisz;Ile książek?;How many books?;;
+Angielski;Czas i możliwości;Godziny;"Past oznacza po, a to wskazuje, ile brakuje do następnej godziny. Half past two to 2.30.
+It's one o'clock — Jest pierwsza
+It's half past two — Jest wpół do trzeciej
+It's quarter past six — Jest kwadrans po szóstej
+It's quarter to eight — Jest za kwadrans ósma
+See you at five — Do zobaczenia o piątej";wybor;It's one o'clock;Jest pierwsza;Jest wpół do trzeciej;Jest kwadrans po szóstej
+Angielski;Czas i możliwości;Godziny;;kolejnosc;Jest wpół do trzeciej;It's half past two;;
+Angielski;Czas i możliwości;Godziny;;wpisz;Jest kwadrans po szóstej;It's quarter past six;;
+Angielski;Czas i możliwości;Godziny;;kolejnosc;Jest za kwadrans ósma;It's quarter to eight;;
+Angielski;Czas i możliwości;Godziny;;wybor;See you at five;Do zobaczenia o piątej;Jest pierwsza;Jest wpół do trzeciej
+Angielski;Czas i możliwości;Dni i miesiące;"On łączy się z dniem tygodnia, in z miesiącem. Zapamiętaj wyjątek at night. Nazwy dni pisz wielką literą.
+On Monday — W poniedziałek
+In July — W lipcu
+At night — W nocy
+In the morning — Rano
+On Friday evening — W piątek wieczorem";wybor;On Monday;W poniedziałek;W lipcu;W nocy
+Angielski;Czas i możliwości;Dni i miesiące;;kolejnosc;W lipcu;In July;;
+Angielski;Czas i możliwości;Dni i miesiące;;wpisz;W nocy;At night;;
+Angielski;Czas i możliwości;Dni i miesiące;;kolejnosc;Rano;In the morning;;
+Angielski;Czas i możliwości;Dni i miesiące;;wybor;On Friday evening;W piątek wieczorem;W poniedziałek;W lipcu
+Angielski;Czas i możliwości;Prośby i pozwolenia;"Can I pyta o pozwolenie, Can you o pomoc. Could you wyraża uprzejmą prośbę. Dalej wystarczy czasownik bez to.
+Can I come in? — Czy mogę wejść?
+Can you wait? — Czy możesz poczekać?
+May I sit here? — Czy mogę tutaj usiąść?
+Could you repeat that? — Czy możesz to powtórzyć?
+Of course — Oczywiście";wybor;Can I come in?;Czy mogę wejść?;Czy możesz poczekać?;Czy mogę tutaj usiąść?
+Angielski;Czas i możliwości;Prośby i pozwolenia;;kolejnosc;Czy możesz poczekać?;Can you wait?;;
+Angielski;Czas i możliwości;Prośby i pozwolenia;;wpisz;Czy mogę tutaj usiąść?;May I sit here?;;
+Angielski;Czas i możliwości;Prośby i pozwolenia;;kolejnosc;Czy możesz to powtórzyć?;Could you repeat that?;;
+Angielski;Czas i możliwości;Prośby i pozwolenia;;wybor;Of course;Oczywiście;Czy mogę wejść?;Czy możesz poczekać?
+Angielski;Czas i możliwości;Rady;"Should służy do udzielania rad. W przeczeniu użyj shouldn’t, a w pytaniu postaw should na początku.
+You should rest — Powinieneś odpocząć
+You shouldn't worry — Nie powinieneś się martwić
+We should go — Powinniśmy iść
+Should I call? — Czy mam zadzwonić?
+He should ask — On powinien zapytać";wybor;You should rest;Powinieneś odpocząć;Nie powinieneś się martwić;Powinniśmy iść
+Angielski;Czas i możliwości;Rady;;kolejnosc;Nie powinieneś się martwić;You shouldn't worry;;
+Angielski;Czas i możliwości;Rady;;wpisz;Powinniśmy iść;We should go;;
+Angielski;Czas i możliwości;Rady;;kolejnosc;Czy mam zadzwonić?;Should I call?;;
+Angielski;Czas i możliwości;Rady;;wybor;He should ask;On powinien zapytać;Powinieneś odpocząć;Nie powinieneś się martwić
+Angielski;Czas i możliwości;Sprawdzian · Czas i możliwości;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;It's half past two;Jest wpół do trzeciej;W nocy;Czy możesz to powtórzyć?
+Angielski;Czas i możliwości;Sprawdzian · Czas i możliwości;;kolejnosc;W nocy;At night;;
+Angielski;Czas i możliwości;Sprawdzian · Czas i możliwości;;wpisz;Czy możesz to powtórzyć?;Could you repeat that?;;
+Angielski;Czas i możliwości;Sprawdzian · Czas i możliwości;;kolejnosc;On powinien zapytać;He should ask;;
+Angielski;Czas i możliwości;Sprawdzian · Czas i możliwości;;wybor;It's quarter to eight;Jest za kwadrans ósma;Jest wpół do trzeciej;W nocy
+Angielski;Czas i możliwości;Sprawdzian · Czas i możliwości;;wybor;On Friday evening;W piątek wieczorem;Jest wpół do trzeciej;W nocy
+Angielski;Czas i możliwości;Sprawdzian · Czas i możliwości;;kolejnosc;Czy mogę wejść?;Can I come in?;;
+Angielski;Czas i możliwości;Sprawdzian · Czas i możliwości;;wpisz;Nie powinieneś się martwić;You shouldn't worry;;
+Angielski;Rozmowy A2;Porównania;"Do krótkiego przymiotnika zwykle dodaj -er. Porównując dwie rzeczy, użyj than. Wyjątkiem jest good → better.
+My bag is lighter — Moja torba jest lżejsza
+The train is faster — Pociąg jest szybszy
+This game is better — Ta gra jest lepsza
+She is taller than me — Ona jest wyższa ode mnie
+Today is colder — Dzisiaj jest zimniej";wybor;My bag is lighter;Moja torba jest lżejsza;Pociąg jest szybszy;Ta gra jest lepsza
+Angielski;Rozmowy A2;Porównania;;kolejnosc;Pociąg jest szybszy;The train is faster;;
+Angielski;Rozmowy A2;Porównania;;wpisz;Ta gra jest lepsza;This game is better;;
+Angielski;Rozmowy A2;Porównania;;kolejnosc;Ona jest wyższa ode mnie;She is taller than me;;
+Angielski;Rozmowy A2;Porównania;;wybor;Today is colder;Dzisiaj jest zimniej;Moja torba jest lżejsza;Pociąg jest szybszy
+Angielski;Rozmowy A2;Pytania o wczoraj;"Pytając o przeszłość, użyj did i podstawowej formy. Zamiast went po did wybierz go. W przeczeniu użyj didn’t.
+Did you sleep well? — Czy dobrze spałeś?
+Did he call? — Czy on zadzwonił?
+Where did you go? — Dokąd poszedłeś?
+What did she say? — Co ona powiedziała?
+I didn't see it — Nie widziałem tego";wybor;Did you sleep well?;Czy dobrze spałeś?;Czy on zadzwonił?;Dokąd poszedłeś?
+Angielski;Rozmowy A2;Pytania o wczoraj;;kolejnosc;Czy on zadzwonił?;Did he call?;;
+Angielski;Rozmowy A2;Pytania o wczoraj;;wpisz;Dokąd poszedłeś?;Where did you go?;;
+Angielski;Rozmowy A2;Pytania o wczoraj;;kolejnosc;Co ona powiedziała?;What did she say?;;
+Angielski;Rozmowy A2;Pytania o wczoraj;;wybor;I didn't see it;Nie widziałem tego;Czy dobrze spałeś?;Czy on zadzwonił?
+Angielski;Rozmowy A2;Zamiary;"Plan możesz opisać przez am, is lub are oraz going to i czasownik. W pytaniu przesuń are przed you.
+I'm going to read — Zamierzam czytać
+He's going to run — On zamierza biegać
+We're going to travel — Zamierzamy podróżować
+Are you going to cook? — Czy zamierzasz gotować?
+She's going to dance — Ona zamierza tańczyć";wybor;I'm going to read;Zamierzam czytać;On zamierza biegać;Zamierzamy podróżować
+Angielski;Rozmowy A2;Zamiary;;kolejnosc;On zamierza biegać;He's going to run;;
+Angielski;Rozmowy A2;Zamiary;;wpisz;Zamierzamy podróżować;We're going to travel;;
+Angielski;Rozmowy A2;Zamiary;;kolejnosc;Czy zamierzasz gotować?;Are you going to cook?;;
+Angielski;Rozmowy A2;Zamiary;;wybor;She's going to dance;Ona zamierza tańczyć;Zamierzam czytać;On zamierza biegać
+Angielski;Rozmowy A2;Łączenie myśli;"Because podaje powód, so skutek. And dodaje informację, but pokazuje różnicę, a or daje wybór.
+I stayed because it rained — Zostałem bo padało
+I like tea and coffee — Lubię herbatę i kawę
+It's late but I'm awake — Jest późno ale nie śpię
+Tea or coffee? — Herbata czy kawa?
+I'm tired so I'll rest — Jestem zmęczony więc odpocznę";wybor;I stayed because it rained;Zostałem bo padało;Lubię herbatę i kawę;Jest późno ale nie śpię
+Angielski;Rozmowy A2;Łączenie myśli;;kolejnosc;Lubię herbatę i kawę;I like tea and coffee;;
+Angielski;Rozmowy A2;Łączenie myśli;;wpisz;Jest późno ale nie śpię;It's late but I'm awake;;
+Angielski;Rozmowy A2;Łączenie myśli;;kolejnosc;Herbata czy kawa?;Tea or coffee?;;
+Angielski;Rozmowy A2;Łączenie myśli;;wybor;I'm tired so I'll rest;Jestem zmęczony więc odpocznę;Zostałem bo padało;Lubię herbatę i kawę
+Angielski;Rozmowy A2;Sprawdzian · Rozmowy A2;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;This game is better;Ta gra jest lepsza;Co ona powiedziała?;Ona zamierza tańczyć
+Angielski;Rozmowy A2;Sprawdzian · Rozmowy A2;;kolejnosc;Co ona powiedziała?;What did she say?;;
+Angielski;Rozmowy A2;Sprawdzian · Rozmowy A2;;wpisz;Ona zamierza tańczyć;She's going to dance;;
+Angielski;Rozmowy A2;Sprawdzian · Rozmowy A2;;kolejnosc;Zostałem bo padało;I stayed because it rained;;
+Angielski;Rozmowy A2;Sprawdzian · Rozmowy A2;;wybor;Today is colder;Dzisiaj jest zimniej;Ta gra jest lepsza;Co ona powiedziała?
+Angielski;Rozmowy A2;Sprawdzian · Rozmowy A2;;wybor;Did you sleep well?;Czy dobrze spałeś?;Ta gra jest lepsza;Co ona powiedziała?
+Angielski;Rozmowy A2;Sprawdzian · Rozmowy A2;;kolejnosc;On zamierza biegać;He's going to run;;
+Angielski;Rozmowy A2;Sprawdzian · Rozmowy A2;;wpisz;Jest późno ale nie śpię;It's late but I'm awake;;
+Jailbreak;Poznaj urządzenie;Model i system;Dwa podobne iPady mogą wymagać różnych narzędzi. W Ustawieniach otwórz Ogólne → To urządzenie. Zapisz wersję iOS i sprawdź oznaczenie A na obudowie.;wybor;Gdzie szukać wersji iOS?;To urządzenie;Wi-Fi;Bateria
+Jailbreak;Poznaj urządzenie;Model i system;;wybor;Co oznacza A1432?;Model urządzenia;Wersję iOS;Pojemność
+Jailbreak;Poznaj urządzenie;Model i system;;wybor;Co porównać z tabelą zgodności?;Model i wersję iOS;Tylko kolor;Tylko rozmiar
+Jailbreak;Poznaj urządzenie;32 czy 64 bity?;iPad mini 1 ma układ A5 i korzysta z ARMv7. Program zawierający tylko kod ARM64 nie ruszy na nim nawet po jailbreaku.;wybor;Jakiego kodu potrzebuje mini 1?;ARMv7;ARM64;x86
+Jailbreak;Poznaj urządzenie;32 czy 64 bity?;;wybor;Jaki układ ma mini 1?;A5;A12;M1
+Jailbreak;Poznaj urządzenie;32 czy 64 bity?;;wybor;Aplikacja tylko ARM64. Co pomoże?;Wydanie 32-bitowe;Respring;Nowy podpis tej samej wersji
+Jailbreak;Poznaj urządzenie;Trzy warunki;Przy instalacji sprawdź architekturę, minimalny system i podpis. Aplikacja ARMv7 wymagająca iOS 10 nie jest zgodna z iOS 9.;wybor;ARMv7, minimum iOS 10. Co blokuje start na iOS 9?;Wersja systemu;Procesor;Ekran
+Jailbreak;Poznaj urządzenie;Trzy warunki;;wybor;Co określa minimum systemu?;MinimumOSVersion;Nazwa IPA;Numer modelu
+Jailbreak;Poznaj urządzenie;Trzy warunki;;wybor;Czy podpis zmienia architekturę?;Nie;Tak;Zawsze na iPadzie
+Jailbreak;Poznaj urządzenie;Przed eksperymentem;Na sprzęcie do nauki unikaj poufnych danych. Wykonaj kopię i sprawdź jej datę. Kopia danych nie gwarantuje powrotu do tej samej wersji iOS.;wybor;Co zrobić przed zmianą?;Sprawdzić kopię;Wyczyścić zdjęcia;Usunąć ustawienia
+Jailbreak;Poznaj urządzenie;Przed eksperymentem;;wybor;Co potwierdza data kopii?;Kiedy ją wykonano;Obsługę ARMv7;Wersję pakietu
+Jailbreak;Poznaj urządzenie;Przed eksperymentem;;wybor;Co jest ryzykowne?;Testy na jedynej kopii danych;Zapisanie wersji;Spisanie modelu
+Jailbreak;Poznaj urządzenie;Sprawdzian · Poznaj urządzenie;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Gdzie szukać wersji iOS?;To urządzenie;Wi-Fi;Bateria
+Jailbreak;Poznaj urządzenie;Sprawdzian · Poznaj urządzenie;;wybor;Jakiego kodu potrzebuje mini 1?;ARMv7;ARM64;x86
+Jailbreak;Poznaj urządzenie;Sprawdzian · Poznaj urządzenie;;wybor;ARMv7, minimum iOS 10. Co blokuje start na iOS 9?;Wersja systemu;Procesor;Ekran
+Jailbreak;Poznaj urządzenie;Sprawdzian · Poznaj urządzenie;;wybor;Co zrobić przed zmianą?;Sprawdzić kopię;Wyczyścić zdjęcia;Usunąć ustawienia
+Jailbreak;Poznaj urządzenie;Sprawdzian · Poznaj urządzenie;;wybor;Co porównać z tabelą zgodności?;Model i wersję iOS;Tylko kolor;Tylko rozmiar
+Jailbreak;Poznaj urządzenie;Sprawdzian · Poznaj urządzenie;;wybor;Aplikacja tylko ARM64. Co pomoże?;Wydanie 32-bitowe;Respring;Nowy podpis tej samej wersji
+Jailbreak;Poznaj urządzenie;Sprawdzian · Poznaj urządzenie;;wybor;Czy podpis zmienia architekturę?;Nie;Tak;Zawsze na iPadzie
+Jailbreak;Poznaj urządzenie;Sprawdzian · Poznaj urządzenie;;wybor;Co jest ryzykowne?;Testy na jedynej kopii danych;Zapisanie wersji;Spisanie modelu
+Jailbreak;Poznaj urządzenie;Praktyka · Karta urządzenia;Masz iPada mini 1 z iOS 9.3.5. Zapisz model, sprawdź wersję iOS, a potem porównaj wymagania aplikacji. Mini 1 potrzebuje kodu ARMv7.;kolejnosc;Ułóż plan sprawdzenia zgodności;Ustal model → sprawdź iOS → porównaj wymagania;;
+Jailbreak;Poznaj urządzenie;Praktyka · Karta urządzenia;;wpisz;Podaj nazwę architektury mini 1;ARMv7;;
+Jailbreak;Poznaj urządzenie;Praktyka · Karta urządzenia;;wpisz;Aplikacja wymaga iOS 10. Wpisz minimalny numer główny systemu;10;;
+Jailbreak;Jak działa jailbreak;Uprawnienia;iOS ogranicza dostęp programów do systemu. Jailbreak omija część tych ograniczeń, co może zwiększyć ryzyko utraty danych i awarii.;wybor;Co zmienia jailbreak?;Ograniczenia systemu;Ilość RAM;Model procesora
+Jailbreak;Jak działa jailbreak;Uprawnienia;;wybor;Co może się pogorszyć?;Stabilność;Rozdzielczość fizyczna;Liczba rdzeni
+Jailbreak;Jak działa jailbreak;Uprawnienia;;wybor;Czy odblokuje więcej fizycznej pamięci?;Nie;Tak;Po restarcie
+Jailbreak;Jak działa jailbreak;Piaskownica;Sandbox oddziela dane aplikacji. Program zwykle pracuje w swoim kontenerze. Szersze uprawnienia zwiększają skutki błędów.;wybor;Co oddziela dane aplikacji?;Sandbox;SpringBoard;Plik ZIP
+Jailbreak;Jak działa jailbreak;Piaskownica;;wybor;Gdzie aplikacja trzyma swoje dokumenty?;W swoim kontenerze;W jądrze;W ikonie
+Jailbreak;Jak działa jailbreak;Piaskownica;;wybor;Jakie uprawnienia wybierać?;Tylko potrzebne;Zawsze pełne;Wszystkie dostępne
+Jailbreak;Jak działa jailbreak;Jądro i interfejs;Jądro zarządza zasobami urządzenia. SpringBoard odpowiada m.in. za ekran początkowy. Tweak zmienia zachowanie wybranego procesu.;wybor;Kto zarządza zasobami?;Jądro;Cydia;Motyw
+Jailbreak;Jak działa jailbreak;Jądro i interfejs;;wybor;Kto wyświetla ekran początkowy?;SpringBoard;APT;ZIP
+Jailbreak;Jak działa jailbreak;Jądro i interfejs;;wybor;Co może zmienić wygląd ikon?;Tweak interfejsu;Kopia danych;Kabel
+Jailbreak;Jak działa jailbreak;Dwa rodzaje blokad;Jailbreak i odblokowanie sieci komórkowej to osobne sprawy. Blokada aktywacji wiąże sprzęt z kontem właściciela. Przy zakupie używanego sprzętu poproś właściciela o usunięcie go z konta.;wybor;Kto może odłączyć sprzęt od swojego konta?;Właściciel;Autor motywu;Repozytorium
+Jailbreak;Jak działa jailbreak;Dwa rodzaje blokad;;wybor;Czego nie gwarantuje jailbreak?;Zdjęcia blokady operatora;Możliwości zmian systemu;Dostępu do modyfikacji
+Jailbreak;Jak działa jailbreak;Dwa rodzaje blokad;;wybor;Z czym wiąże się blokada aktywacji?;Z kontem;Z tapetą;Z rozmiarem IPA
+Jailbreak;Jak działa jailbreak;Sprawdzian · Jak działa jailbreak;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Co zmienia jailbreak?;Ograniczenia systemu;Ilość RAM;Model procesora
+Jailbreak;Jak działa jailbreak;Sprawdzian · Jak działa jailbreak;;wybor;Co oddziela dane aplikacji?;Sandbox;SpringBoard;Plik ZIP
+Jailbreak;Jak działa jailbreak;Sprawdzian · Jak działa jailbreak;;wybor;Kto zarządza zasobami?;Jądro;Cydia;Motyw
+Jailbreak;Jak działa jailbreak;Sprawdzian · Jak działa jailbreak;;wybor;Kto może odłączyć sprzęt od swojego konta?;Właściciel;Autor motywu;Repozytorium
+Jailbreak;Jak działa jailbreak;Sprawdzian · Jak działa jailbreak;;wybor;Czy odblokuje więcej fizycznej pamięci?;Nie;Tak;Po restarcie
+Jailbreak;Jak działa jailbreak;Sprawdzian · Jak działa jailbreak;;wybor;Jakie uprawnienia wybierać?;Tylko potrzebne;Zawsze pełne;Wszystkie dostępne
+Jailbreak;Jak działa jailbreak;Sprawdzian · Jak działa jailbreak;;wybor;Co może zmienić wygląd ikon?;Tweak interfejsu;Kopia danych;Kabel
+Jailbreak;Jak działa jailbreak;Sprawdzian · Jak działa jailbreak;;wybor;Z czym wiąże się blokada aktywacji?;Z kontem;Z tapetą;Z rozmiarem IPA
+Jailbreak;Jak działa jailbreak;Praktyka · Mapa systemu;Przypisz zadania do warstw. Jądro zarządza zasobami, SpringBoard wyświetla ekran początkowy, a sandbox izoluje dane programów.;kolejnosc;Ułóż zdanie o izolacji danych;Sandbox oddziela dane aplikacji;;
+Jailbreak;Jak działa jailbreak;Praktyka · Mapa systemu;;wpisz;Jaki proces odpowiada za ekran początkowy?;SpringBoard;;
+Jailbreak;Jak działa jailbreak;Praktyka · Mapa systemu;;wpisz;Co zarządza zasobami systemu?;jądro;;
+Jailbreak;Co się dzieje po restarcie;Respring;Respring ponownie uruchamia SpringBoard. Reboot oznacza pełny rozruch urządzenia. Po zmianie motywu często wystarczy respring.;wybor;Co uruchamia się ponownie przy respringu?;SpringBoard;Całe urządzenie;Router
+Jailbreak;Co się dzieje po restarcie;Respring;;wybor;Co oznacza reboot?;Pełny restart;Odświeżenie listy;Zamknięcie sklepu
+Jailbreak;Co się dzieje po restarcie;Respring;;wybor;Co często wystarcza po zmianie motywu?;Respring;Odtworzenie iOS;Formatowanie
+Jailbreak;Co się dzieje po restarcie;Semi-untethered;Po pełnym restarcie system może działać bez modyfikacji. Do ponownego włączenia jailbreaku służy zgodna aplikacja na urządzeniu. Musi się uruchamiać.;wybor;Co ponownie aktywuje modyfikacje?;Aplikacja na urządzeniu;Nowa tapeta;Aktualizacja listy
+Jailbreak;Co się dzieje po restarcie;Semi-untethered;;wybor;Czy system może wstać bez modyfikacji?;Tak;Nigdy;Tylko z monitorem
+Jailbreak;Co się dzieje po restarcie;Semi-untethered;;wybor;Aplikacja wygasła. Co sprawdzić?;Ważność podpisu;Poziom jasności;Język
+Jailbreak;Co się dzieje po restarcie;Semi-tethered;Urządzenie uruchamia zwykły system samodzielnie. Aby wrócić do stanu z jailbreakiem po restarcie, potrzebuje pomocy komputera.;wybor;Czego wymaga ponowna aktywacja?;Komputera;Tylko ikony;Motywu
+Jailbreak;Co się dzieje po restarcie;Semi-tethered;;wybor;Bez komputera po reboocie działa…;Zwykły system;Pełny jailbreak;Tylko aparat
+Jailbreak;Co się dzieje po restarcie;Semi-tethered;;wybor;Który typ używa aplikacji zamiast komputera do reaktywacji?;Semi-untethered;Semi-tethered;Tethered
+Jailbreak;Co się dzieje po restarcie;Skrajne przypadki;Tethered wymaga pomocy zewnętrznej przy samym rozruchu. Untethered automatycznie powraca do stanu z jailbreakiem. Te określenia dotyczą rozruchu, a nie lokalizacji plików.;wybor;Komputer potrzebny do samego startu?;Tethered;Untethered;Semi-untethered
+Jailbreak;Co się dzieje po restarcie;Skrajne przypadki;;wybor;Automatyczny powrót modyfikacji?;Untethered;Tethered;Semi-tethered
+Jailbreak;Co się dzieje po restarcie;Skrajne przypadki;;wybor;Czego dotyczy ten podział?;Rozruchu;Jakości ekranu;Katalogu pakietów
+Jailbreak;Co się dzieje po restarcie;Sprawdzian · Co się dzieje po restarcie;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Co uruchamia się ponownie przy respringu?;SpringBoard;Całe urządzenie;Router
+Jailbreak;Co się dzieje po restarcie;Sprawdzian · Co się dzieje po restarcie;;wybor;Co ponownie aktywuje modyfikacje?;Aplikacja na urządzeniu;Nowa tapeta;Aktualizacja listy
+Jailbreak;Co się dzieje po restarcie;Sprawdzian · Co się dzieje po restarcie;;wybor;Czego wymaga ponowna aktywacja?;Komputera;Tylko ikony;Motywu
+Jailbreak;Co się dzieje po restarcie;Sprawdzian · Co się dzieje po restarcie;;wybor;Komputer potrzebny do samego startu?;Tethered;Untethered;Semi-untethered
+Jailbreak;Co się dzieje po restarcie;Sprawdzian · Co się dzieje po restarcie;;wybor;Co często wystarcza po zmianie motywu?;Respring;Odtworzenie iOS;Formatowanie
+Jailbreak;Co się dzieje po restarcie;Sprawdzian · Co się dzieje po restarcie;;wybor;Aplikacja wygasła. Co sprawdzić?;Ważność podpisu;Poziom jasności;Język
+Jailbreak;Co się dzieje po restarcie;Sprawdzian · Co się dzieje po restarcie;;wybor;Który typ używa aplikacji zamiast komputera do reaktywacji?;Semi-untethered;Semi-tethered;Tethered
+Jailbreak;Co się dzieje po restarcie;Sprawdzian · Co się dzieje po restarcie;;wybor;Czego dotyczy ten podział?;Rozruchu;Jakości ekranu;Katalogu pakietów
+Jailbreak;Co się dzieje po restarcie;Praktyka · Rozpoznaj restart;Po restarcie iPad działa, ale bez dodatków. Gdy do ponownej aktywacji wystarcza aplikacja, to semi-untethered. Gdy potrzebny jest komputer, to semi-tethered.;kolejnosc;Ułóż pytanie, które rozróżnia oba przypadki;Czy po restarcie potrzebuję komputera?;;
+Jailbreak;Co się dzieje po restarcie;Praktyka · Rozpoznaj restart;;wpisz;Wpisz typ, który reaktywujesz aplikacją;semi-untethered;;
+Jailbreak;Co się dzieje po restarcie;Praktyka · Rozpoznaj restart;;wpisz;Jak nazywa się restart samego SpringBoard?;respring;;
+Jailbreak;Cydia i źródła;Menedżer pakietów;Cydia pozwala przeglądać, instalować i usuwać pakiety. Sileo to inny menedżer. To, który działa, zależy od środowiska.;wybor;Czym jest Cydia?;Menedżerem pakietów;Wersją iOS;Procesorem
+Jailbreak;Cydia i źródła;Menedżer pakietów;;wybor;Inny menedżer to…;Sileo;ARMv7;USB
+Jailbreak;Cydia i źródła;Menedżer pakietów;;wybor;Czy każda wersja Sileo działa na iOS 9?;Nie;Tak;Zawsze po respringu
+Jailbreak;Cydia i źródła;Repozytorium;Repozytorium udostępnia indeks i pakiety. Odświeżenie źródeł pobiera informacje o wersjach. Samo odświeżenie nie instaluje wszystkich aktualizacji.;wybor;Co opisuje dostępne pakiety?;Indeks;Ikona;Kopia zdjęć
+Jailbreak;Cydia i źródła;Repozytorium;;wybor;Gdzie szukać adresów repozytoriów?;Źródła;Bateria;Dźwięki
+Jailbreak;Cydia i źródła;Repozytorium;;wybor;Co daje odświeżenie?;Aktualny wykaz;Nowy iOS;Pełną instalację
+Jailbreak;Cydia i źródła;Czytanie karty;Sprawdź autora, identyfikator, wersję i obsługiwane systemy. Podobna nazwa może dotyczyć innego pakietu. Porównaj adres z podanym przez autora.;wybor;Dwie identyczne nazwy. Co porównać?;Identyfikator i autora;Kolor ikony;Długość opisu
+Jailbreak;Cydia i źródła;Czytanie karty;;wybor;Kto podaje oficjalne źródło?;Twórca;Losowy komentarz;Nazwa pliku
+Jailbreak;Cydia i źródła;Czytanie karty;;wybor;Gdzie sprawdzić zgodność?;W opisie wersji;W tapecie;W historii połączeń
+Jailbreak;Cydia i źródła;Kolejka instalacji;Menedżer przedstawia plan zmian. Instalacja dodatku może wymagać usunięcia innego pakietu. Jeśli plan zawiera nieoczekiwane usunięcia, anuluj i sprawdź konflikt.;wybor;Kiedy przejrzeć kolejkę?;Przed zatwierdzeniem;Po awarii;Za tydzień
+Jailbreak;Cydia i źródła;Kolejka instalacji;;wybor;Plan usuwa ważny składnik. Co zrobić?;Anulować;Potwierdzić w ciemno;Usunąć więcej
+Jailbreak;Cydia i źródła;Kolejka instalacji;;wybor;Co oprócz instalacji może zawierać plan?;Usunięcia;Wymianę procesora;Nowy ekran
+Jailbreak;Cydia i źródła;Sprawdzian · Cydia i źródła;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Czym jest Cydia?;Menedżerem pakietów;Wersją iOS;Procesorem
+Jailbreak;Cydia i źródła;Sprawdzian · Cydia i źródła;;wybor;Co opisuje dostępne pakiety?;Indeks;Ikona;Kopia zdjęć
+Jailbreak;Cydia i źródła;Sprawdzian · Cydia i źródła;;wybor;Dwie identyczne nazwy. Co porównać?;Identyfikator i autora;Kolor ikony;Długość opisu
+Jailbreak;Cydia i źródła;Sprawdzian · Cydia i źródła;;wybor;Kiedy przejrzeć kolejkę?;Przed zatwierdzeniem;Po awarii;Za tydzień
+Jailbreak;Cydia i źródła;Sprawdzian · Cydia i źródła;;wybor;Czy każda wersja Sileo działa na iOS 9?;Nie;Tak;Zawsze po respringu
+Jailbreak;Cydia i źródła;Sprawdzian · Cydia i źródła;;wybor;Co daje odświeżenie?;Aktualny wykaz;Nowy iOS;Pełną instalację
+Jailbreak;Cydia i źródła;Sprawdzian · Cydia i źródła;;wybor;Gdzie sprawdzić zgodność?;W opisie wersji;W tapecie;W historii połączeń
+Jailbreak;Cydia i źródła;Sprawdzian · Cydia i źródła;;wybor;Co oprócz instalacji może zawierać plan?;Usunięcia;Wymianę procesora;Nowy ekran
+Jailbreak;Cydia i źródła;Praktyka · Oceń pakiet;Sprawdź autora i jego adres repozytorium. Dopiero wtedy oceń zgodność wersji i plan zmian. Jeśli plan niespodziewanie usuwa ważny składnik, wybierz Anuluj.;kolejnosc;Ułóż kolejność kontroli;Sprawdź autora → oceń zgodność → przejrzyj kolejkę;;
+Jailbreak;Cydia i źródła;Praktyka · Oceń pakiet;;wpisz;Jaką decyzję podejmiesz przy niespodziewanym usunięciu? Wpisz nazwę przycisku.;Anuluj;;
+Jailbreak;Cydia i źródła;Praktyka · Oceń pakiet;;wpisz;Jak nazywa się zakładka z adresami repozytoriów po polsku?;Źródła;;
+Jailbreak;Pakiety od środka;DEB i IPA;DEB to archiwum pakietu Debiana. Może zawierać bibliotekę, narzędzie lub motyw. IPA to archiwum aplikacji iOS z katalogiem Payload.;wybor;W czym szukać Payload?;IPA;DEB;PNG
+Jailbreak;Pakiety od środka;DEB i IPA;;wybor;Typowy pakiet dla Cydii?;DEB;MP3;JPEG
+Jailbreak;Pakiety od środka;DEB i IPA;;wybor;Czy zmiana rozszerzenia konwertuje plik?;Nie;Tak;Tylko w Safari
+Jailbreak;Pakiety od środka;Zależności;Pole Depends wymienia wymagane pakiety. Jeśli A wymaga B w wersji co najmniej 2, zainstalowana wersja 1 nie wystarczy.;wybor;Które pole opisuje wymagania?;Depends;Author;Name
+Jailbreak;Pakiety od środka;Zależności;;wybor;Minimum 2. Która wersja wystarczy?;2.1;1.9;1.0
+Jailbreak;Pakiety od środka;Zależności;;wybor;Brakuje wymaganej biblioteki. Co sprawdzić?;Dostępność zgodnej wersji;Kolor ikony;Datę zdjęcia
+Jailbreak;Pakiety od środka;Konflikty;Conflicts wskazuje pakiety, które nie powinny być zainstalowane razem. Dwa dodatki ingerujące w ten sam element mogą kolidować nawet bez deklaracji.;wybor;Jakie pole ostrzega o kolizji?;Conflicts;Version;Description
+Jailbreak;Pakiety od środka;Konflikty;;wybor;Dwa dodatki zmieniają tę samą belkę. Co grozi?;Konflikt;Nowa architektura;Usunięcie ekranu
+Jailbreak;Pakiety od środka;Konflikty;;wybor;Jak ułatwić diagnozę?;Zmieniać jedną rzecz naraz;Instalować po dziesięć;Ukrywać ostrzeżenia
+Jailbreak;Pakiety od środka;APT i dpkg;APT rozwiązuje zależności i korzysta z indeksów. dpkg obsługuje lokalne pakiety DEB i rejestruje ich stan. Interfejs graficzny upraszcza te zadania.;wybor;Co rozwiązuje zależności?;APT;PNG;WKWebView
+Jailbreak;Pakiety od środka;APT i dpkg;;wybor;Co rejestruje stan pakietu?;dpkg;Safari;FaceTime
+Jailbreak;Pakiety od środka;APT i dpkg;;wybor;Skąd APT zna dostępne wersje?;Z indeksów;Z nazwy urządzenia;Z ekranu blokady
+Jailbreak;Pakiety od środka;Sprawdzian · Pakiety od środka;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;W czym szukać Payload?;IPA;DEB;PNG
+Jailbreak;Pakiety od środka;Sprawdzian · Pakiety od środka;;wybor;Które pole opisuje wymagania?;Depends;Author;Name
+Jailbreak;Pakiety od środka;Sprawdzian · Pakiety od środka;;wybor;Jakie pole ostrzega o kolizji?;Conflicts;Version;Description
+Jailbreak;Pakiety od środka;Sprawdzian · Pakiety od środka;;wybor;Co rozwiązuje zależności?;APT;PNG;WKWebView
+Jailbreak;Pakiety od środka;Sprawdzian · Pakiety od środka;;wybor;Czy zmiana rozszerzenia konwertuje plik?;Nie;Tak;Tylko w Safari
+Jailbreak;Pakiety od środka;Sprawdzian · Pakiety od środka;;wybor;Brakuje wymaganej biblioteki. Co sprawdzić?;Dostępność zgodnej wersji;Kolor ikony;Datę zdjęcia
+Jailbreak;Pakiety od środka;Sprawdzian · Pakiety od środka;;wybor;Jak ułatwić diagnozę?;Zmieniać jedną rzecz naraz;Instalować po dziesięć;Ukrywać ostrzeżenia
+Jailbreak;Pakiety od środka;Sprawdzian · Pakiety od środka;;wybor;Skąd APT zna dostępne wersje?;Z indeksów;Z nazwy urządzenia;Z ekranu blokady
+Jailbreak;Pakiety od środka;Praktyka · Zależność w praktyce;Pakiet Alfa wymaga biblioteki Beta w wersji 3 lub wyższej. Masz wersję 2. Warunek zapisano w Depends, a niezgodności w Conflicts.;kolejnosc;Ułóż regułę;Najpierw sprawdź wymagania pakietu;;
+Jailbreak;Pakiety od środka;Praktyka · Zależność w praktyce;;wpisz;Wpisz najniższą zgodną wersję Bety;3;;
+Jailbreak;Pakiety od środka;Praktyka · Zależność w praktyce;;wpisz;Które pole zawiera to wymaganie?;Depends;;
+Jailbreak;Środowiska i dodatki;Rootful;Klasyczne środowiska rootful pozwalają modyfikować główny system plików. Jest to osobna cecha od zachowania po restarcie.;wybor;Co opisuje rootful?;Dostęp do systemu plików;Typ restartu;Wersję ekranu
+Jailbreak;Środowiska i dodatki;Rootful;;wybor;Czy rootful przesądza o untethered?;Nie;Tak;Tylko na iPhonie
+Jailbreak;Środowiska i dodatki;Rootful;;wybor;Co opisuje powrót po restarcie?;Typ tethered lub untethered;Nazwa DEB;Kolor ikony
+Jailbreak;Środowiska i dodatki;Rootless;W wielu środowiskach rootless pliki dodatków są dostępne przez /var/jb. Dodatki muszą obsługiwać ten układ. Rootless może nadal pozwalać na uprawnienia administratora.;wybor;Typowa ścieżka rootless?;∕var∕jb;∕Photos;∕Music
+Jailbreak;Środowiska i dodatki;Rootless;;wybor;Co sprawdzić przed instalacją?;Wariant pakietu;Jasność;Orientację
+Jailbreak;Środowiska i dodatki;Rootless;;wybor;Czy rootless wyklucza uprawnienia administratora?;Nie;Tak;Zawsze na tablecie
+Jailbreak;Środowiska i dodatki;Wstrzykiwanie dodatków;Mechanizm ładowania tweaków do procesów pozwala zmieniać ich zachowanie. Filtr określa, w których procesach dodatek ma się załadować.;wybor;Co ogranicza zasięg dodatku?;Filtr procesów;Kolor ikony;Kabel
+Jailbreak;Środowiska i dodatki;Wstrzykiwanie dodatków;;wybor;Tweak działa tylko w jednej aplikacji. Co sprawdzić?;Proces docelowy;Poziom głośności;Rozmiar zdjęć
+Jailbreak;Środowiska i dodatki;Wstrzykiwanie dodatków;;wybor;Co może zmienić tweak?;Zachowanie procesu;Liczbę rdzeni;Szerokość obudowy
+Jailbreak;Środowiska i dodatki;Gdzie jest ikona?;Biblioteki zwykle nie mają ikon. Panel ustawień może wymagać PreferenceLoader. Osobna aplikacja, panel i biblioteka to trzy różne formy pakietu.;wybor;Co często nie ma ikony?;Biblioteka;Aplikacja kalkulatora;Aplikacja aparatu
+Jailbreak;Środowiska i dodatki;Gdzie jest ikona?;;wybor;Gdzie szukać panelu?;W Ustawieniach;W Zdjęciach;W Kontaktach
+Jailbreak;Środowiska i dodatki;Gdzie jest ikona?;;wybor;Co może być potrzebne dla panelu?;PreferenceLoader;Nowa karta SIM;Zewnętrzny ekran
+Jailbreak;Środowiska i dodatki;Sprawdzian · Środowiska i dodatki;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Co opisuje rootful?;Dostęp do systemu plików;Typ restartu;Wersję ekranu
+Jailbreak;Środowiska i dodatki;Sprawdzian · Środowiska i dodatki;;wybor;Typowa ścieżka rootless?;∕var∕jb;∕Photos;∕Music
+Jailbreak;Środowiska i dodatki;Sprawdzian · Środowiska i dodatki;;wybor;Co ogranicza zasięg dodatku?;Filtr procesów;Kolor ikony;Kabel
+Jailbreak;Środowiska i dodatki;Sprawdzian · Środowiska i dodatki;;wybor;Co często nie ma ikony?;Biblioteka;Aplikacja kalkulatora;Aplikacja aparatu
+Jailbreak;Środowiska i dodatki;Sprawdzian · Środowiska i dodatki;;wybor;Co opisuje powrót po restarcie?;Typ tethered lub untethered;Nazwa DEB;Kolor ikony
+Jailbreak;Środowiska i dodatki;Sprawdzian · Środowiska i dodatki;;wybor;Czy rootless wyklucza uprawnienia administratora?;Nie;Tak;Zawsze na tablecie
+Jailbreak;Środowiska i dodatki;Sprawdzian · Środowiska i dodatki;;wybor;Co może zmienić tweak?;Zachowanie procesu;Liczbę rdzeni;Szerokość obudowy
+Jailbreak;Środowiska i dodatki;Sprawdzian · Środowiska i dodatki;;wybor;Co może być potrzebne dla panelu?;PreferenceLoader;Nowa karta SIM;Zewnętrzny ekran
+Jailbreak;Środowiska i dodatki;Praktyka · Brak ikony;Pakiet jest panelem preferencji, więc szukaj go w Ustawieniach. Sprawdź jego wymagania, np. PreferenceLoader, oraz wariant rootless dla układu z /var/jb.;kolejnosc;Ułóż wskazówkę;Poszukaj panelu w Ustawieniach;;
+Jailbreak;Środowiska i dodatki;Praktyka · Brak ikony;;wpisz;Jak nazywa się wspomniany dodatek do obsługi paneli?;PreferenceLoader;;
+Jailbreak;Środowiska i dodatki;Praktyka · Brak ikony;;wpisz;Podaj typ środowiska z katalogiem /var/jb;rootless;;
+Jailbreak;Laboratorium awarii;Tryb awaryjny;Niektóre środowiska po awarii SpringBoard wyłączają dodatki w trybie Safe Mode. Zapisz ostatnią zmianę i sprawdź działanie bez podejrzanego dodatku.;wybor;Co może wyłączyć Safe Mode?;Tweaki;Ekran na stałe;Konto właściciela
+Jailbreak;Laboratorium awarii;Tryb awaryjny;;wybor;Od czego zacząć diagnozę?;Ostatniej zmiany;Losowego pakietu;Kasowania zdjęć
+Jailbreak;Laboratorium awarii;Tryb awaryjny;;wybor;Co sprawdzić po wyłączeniu dodatku?;Czy problem wraca;Kolor kabla;Datę zakupu
+Jailbreak;Laboratorium awarii;Raport awarii;W raporcie znajdź nazwę procesu, czas i rodzaj wyjątku. Sama obecność biblioteki na liście wczytanych obrazów nie dowodzi winy.;wybor;Co porównać z momentem awarii?;Czas raportu;Model ładowarki;Rozmiar ikony
+Jailbreak;Laboratorium awarii;Raport awarii;;wybor;Który wpis wskazuje program?;Process;Color;Wallpaper
+Jailbreak;Laboratorium awarii;Raport awarii;;wybor;Biblioteka jest na liście. Czy to dowód winy?;Nie;Tak;Zawsze po aktualizacji
+Jailbreak;Laboratorium awarii;Presja pamięci;RAM służy uruchomionym programom. Pamięć masowa przechowuje pliki. Raport JetsamEvent może wskazać usunięcie procesu z pamięci pod presją zasobów.;wybor;Co zajmuje otwarta gra?;RAM;Nowy procesor;Kartę SIM
+Jailbreak;Laboratorium awarii;Presja pamięci;;wybor;Co sprawdzić przy JetsamEvent?;Zużycie pamięci;Adres repo;Kolor panelu
+Jailbreak;Laboratorium awarii;Presja pamięci;;wybor;Czy usunięcie zdjęć zwiększa fizyczny RAM?;Nie;Tak;Po restarcie
+Jailbreak;Laboratorium awarii;Pętla startowa;Powtarzające się logo podczas startu może oznaczać bootloop. Odróżnij go od awarii jednej aplikacji. Odtworzenie systemu może usunąć dane.;wybor;Co sugeruje cykliczne logo przy rozruchu?;Bootloop;Błąd pisowni;Brak tapety
+Jailbreak;Laboratorium awarii;Pętla startowa;;wybor;Zamyka się jedna gra, pulpit działa. Co badać?;Aplikację;Pełny rozruch;Ekran
+Jailbreak;Laboratorium awarii;Pętla startowa;;wybor;Co może usunąć dane?;Odtworzenie systemu;Odczyt raportu;Sprawdzenie modelu
+Jailbreak;Laboratorium awarii;Sprawdzian · Laboratorium awarii;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Co może wyłączyć Safe Mode?;Tweaki;Ekran na stałe;Konto właściciela
+Jailbreak;Laboratorium awarii;Sprawdzian · Laboratorium awarii;;wybor;Co porównać z momentem awarii?;Czas raportu;Model ładowarki;Rozmiar ikony
+Jailbreak;Laboratorium awarii;Sprawdzian · Laboratorium awarii;;wybor;Co zajmuje otwarta gra?;RAM;Nowy procesor;Kartę SIM
+Jailbreak;Laboratorium awarii;Sprawdzian · Laboratorium awarii;;wybor;Co sugeruje cykliczne logo przy rozruchu?;Bootloop;Błąd pisowni;Brak tapety
+Jailbreak;Laboratorium awarii;Sprawdzian · Laboratorium awarii;;wybor;Co sprawdzić po wyłączeniu dodatku?;Czy problem wraca;Kolor kabla;Datę zakupu
+Jailbreak;Laboratorium awarii;Sprawdzian · Laboratorium awarii;;wybor;Biblioteka jest na liście. Czy to dowód winy?;Nie;Tak;Zawsze po aktualizacji
+Jailbreak;Laboratorium awarii;Sprawdzian · Laboratorium awarii;;wybor;Czy usunięcie zdjęć zwiększa fizyczny RAM?;Nie;Tak;Po restarcie
+Jailbreak;Laboratorium awarii;Sprawdzian · Laboratorium awarii;;wybor;Co może usunąć dane?;Odtworzenie systemu;Odczyt raportu;Sprawdzenie modelu
+Jailbreak;Laboratorium awarii;Praktyka · Analiza raportu;Zapisz czas awarii. Dopasuj raport, a następnie odczytaj pole Process. W tym przykładzie widnieje w nim SpringBoard. Przy presji pamięci szukaj też JetsamEvent.;kolejnosc;Ułóż plan analizy;Zapisz czas → znajdź raport → odczytaj proces;;
+Jailbreak;Laboratorium awarii;Praktyka · Analiza raportu;;wpisz;Wpisz nazwę procesu z przykładu;SpringBoard;;
+Jailbreak;Laboratorium awarii;Praktyka · Analiza raportu;;wpisz;Podaj nazwę raportu związanego z presją pamięci;JetsamEvent;;
+Jailbreak;Sieć i stare aplikacje;Błąd 404;Serwer odpowiedział, ale wskazany zasób jest niedostępny pod tym adresem. Stary klient może pytać o wycofaną ścieżkę logowania.;wybor;Co wskazuje 404?;Brak zasobu pod adresem;Zły procesor;Pełny RAM
+Jailbreak;Sieć i stare aplikacje;Błąd 404;;wybor;Co mogło zniknąć?;Stary adres API;Procesor;Pamięć fizyczna
+Jailbreak;Sieć i stare aplikacje;Błąd 404;;wybor;Czy ponowna instalacja przywróci usunięty serwer?;Nie;Tak;Po respringu
+Jailbreak;Sieć i stare aplikacje;TLS i data;Certyfikat ma okres ważności. Sprawdź datę i godzinę urządzenia. Stary system może też nie obsługiwać wymagań serwera. Nie ignoruj ostrzeżeń o certyfikacie.;wybor;Co sprawdzić najpierw?;Datę i czas;Wielkość czcionki;Ikonę
+Jailbreak;Sieć i stare aplikacje;TLS i data;;wybor;O czym ostrzega błąd certyfikatu?;Problemie z zaufaniem;Zbyt dużym ekranie;Złym motywie
+Jailbreak;Sieć i stare aplikacje;TLS i data;;wybor;Co zrobić z logowaniem przy ostrzeżeniu?;Przerwać;Wpisać hasło;Zignorować
+Jailbreak;Sieć i stare aplikacje;DNS i połączenie;DNS tłumaczy nazwę hosta na adres. Jeśli zawodzą wszystkie strony, sprawdź połączenie. Jeśli tylko jedna, porównaj jej działanie na innym sprzęcie.;wybor;Co tłumaczy nazwę hosta?;DNS;IPA;DEB
+Jailbreak;Sieć i stare aplikacje;DNS i połączenie;;wybor;Nic się nie otwiera. Co sprawdzić?;Sieć;Motyw;Typ procesora
+Jailbreak;Sieć i stare aplikacje;DNS i połączenie;;wybor;Jedna strona nie działa. Jaki test wykonać?;Otworzyć ją na innym urządzeniu;Usunąć wszystkie źródła;Skasować konto
+Jailbreak;Sieć i stare aplikacje;Nauka offline;Klient sieciowy zależy od serwera. Lekcje dołączone do aplikacji mogą działać bez sieci. Lokalny zapis postępów może zniknąć po usunięciu programu.;wybor;Co działa bez serwera?;Wbudowane lekcje;Nowa synchronizacja;Logowanie online
+Jailbreak;Sieć i stare aplikacje;Nauka offline;;wybor;Co grozi przy usunięciu aplikacji?;Utrata lokalnego postępu;Wymiana CPU;Uszkodzenie kabla
+Jailbreak;Sieć i stare aplikacje;Nauka offline;;wybor;Jak sprawdzić niezależność od sieci?;Wyłączyć Wi-Fi i dane;Zmienić język;Włączyć Bluetooth
+Jailbreak;Sieć i stare aplikacje;Sprawdzian · Sieć i stare aplikacje;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Co wskazuje 404?;Brak zasobu pod adresem;Zły procesor;Pełny RAM
+Jailbreak;Sieć i stare aplikacje;Sprawdzian · Sieć i stare aplikacje;;wybor;Co sprawdzić najpierw?;Datę i czas;Wielkość czcionki;Ikonę
+Jailbreak;Sieć i stare aplikacje;Sprawdzian · Sieć i stare aplikacje;;wybor;Co tłumaczy nazwę hosta?;DNS;IPA;DEB
+Jailbreak;Sieć i stare aplikacje;Sprawdzian · Sieć i stare aplikacje;;wybor;Co działa bez serwera?;Wbudowane lekcje;Nowa synchronizacja;Logowanie online
+Jailbreak;Sieć i stare aplikacje;Sprawdzian · Sieć i stare aplikacje;;wybor;Czy ponowna instalacja przywróci usunięty serwer?;Nie;Tak;Po respringu
+Jailbreak;Sieć i stare aplikacje;Sprawdzian · Sieć i stare aplikacje;;wybor;Co zrobić z logowaniem przy ostrzeżeniu?;Przerwać;Wpisać hasło;Zignorować
+Jailbreak;Sieć i stare aplikacje;Sprawdzian · Sieć i stare aplikacje;;wybor;Jedna strona nie działa. Jaki test wykonać?;Otworzyć ją na innym urządzeniu;Usunąć wszystkie źródła;Skasować konto
+Jailbreak;Sieć i stare aplikacje;Sprawdzian · Sieć i stare aplikacje;;wybor;Jak sprawdzić niezależność od sieci?;Wyłączyć Wi-Fi i dane;Zmienić język;Włączyć Bluetooth
+Jailbreak;Sieć i stare aplikacje;Praktyka · Stary klient;Logowanie zwraca HTTP 404. Serwer odpowiedział, ale pod danym adresem nie udostępnia zasobu. Zanotuj kod, porównaj wynik na nowym kliencie i sprawdź wsparcie starej wersji. Nazwy hostów tłumaczy DNS.;kolejnosc;Ułóż plan sprawdzenia;Zapisz kod → porównaj klientów → sprawdź wsparcie;;
+Jailbreak;Sieć i stare aplikacje;Praktyka · Stary klient;;wpisz;Jaki kod zwrócił serwer?;404;;
+Jailbreak;Sieć i stare aplikacje;Praktyka · Stary klient;;wpisz;Która usługa tłumaczy nazwę hosta na adres?;DNS;;

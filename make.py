@@ -16,4 +16,46 @@ music=[['Poznaj klawisze',[['Pierwsze trzy','C, D i E to trzy kolejne białe kla
 ['Trenuj słuch',[[t,'Dotknij „Posłuchaj” i znajdź ten sam dźwięk. Możesz powtarzać odsłuch. Zacznij przy małej głośności.',s] for t,s in [('Dwa dźwięki','04044'),('Trzy dźwięki','20402'),('Pięć dźwięków','31042'),('Pełna oktawa','54607213')]]],
 ['Zagraj utwór',[[t,'L. van Beethoven, IX Symfonia, op. 125, finał. Temat „Ody do radości” z wydania Schott (1826), uproszczony i przeniesiony do C-dur. Graj we własnym tempie.',s] for t,s in [('Pierwsza fraza','22344321'),('Dokończ temat','0012211'),('Inne zakończenie','0012100'),('Cały fragment','223443210012211223443210012100')]]]]
 data=[sections('kurs.txt'),sections('en.txt',True),music]
-open('index.html','w').write(open('ui.html').read().replace('DATA_HERE',json.dumps(data,ensure_ascii=False).replace('∕','/')))
+tips=open('tips.txt').read().splitlines()
+for i,unit in enumerate(data[1]):
+ for j,l in enumerate(unit[1]):l[1]=tips[i*4+j]
+for c in [0,1]:
+ for i,(name,ls) in enumerate(data[c]):
+  qs=[l[2][k] for k in (0,2) for l in ls]
+  if c==1:qs=[l[2][(i+j+k)%5] for k in (0,2) for j,l in enumerate(ls)]
+  ls.append(['Sprawdzian · '+name,'Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.',qs])
+songs=[
+ ('Panie Janie','Tradycyjny kanon Frère Jacques, J. B. Weckerlin, Chansons et rondes enfantines, XIX w. Jednogłosowa wersja w C-dur. W zakończeniu używamy wyższego G.', [('01200120','11111111'),('234234','112112'),('454320454320','hhhh11hhhh11'),('040040','112112')]),
+ None]
+songs[1]=('Mrugaj, gwiazdko','Francuska melodia Ah, vous dirai-je, maman, temat wariacji Mozarta KV 265, wydanie Breitkopf i Härtel, 1878. Uproszczona linia melodii w C-dur.',[('0044554','1111112'),('3322110','1111112'),('44332214433221','11111121111112'),('00445543322110','11111121111112')])
+for title,src,parts in songs:
+ songs_ls=[]
+ for j,(s,dur) in enumerate(parts):
+  songs_ls.append([['Początek','Druga fraza','Środek','Zakończenie'][j],src,s,dur])
+ s=''.join(a for a,b in parts);dur=''.join(b for a,b in parts)
+ songs_ls.extend([['Cała piosenka',src,s,dur],['Z pamięci',src+' Zagraj bez widocznych nazw kolejnych nut. W razie potrzeby odsłuchaj melodię.',s,dur]])
+ music.append([title,songs_ls])
+for l,d in zip(music[3][1],['11111111','1111dq2','1111dq2','111111111111dq2111111111111dq2']):l.append(d)
+for u in music[3:]:
+ for l in u[1]:assert len(l[2])==len(l[3])
+for unit,row in zip(data[0],open('labs.txt')):
+ title,intro,q,a,q2,a2,q3,a3=row.strip().split('|')
+ unit[1].append(['Praktyka · '+title,intro,[[q,a,'','','kolejnosc'],[q2,a2,'','','wpisz'],[q3,a3,'','','wpisz']]])
+import csv
+header=['kurs','rozdzial','lekcja','teoria','typ','polecenie','odpowiedz','opcja2','opcja3']
+with open('Skok-kursy.csv','w',encoding='utf-8-sig',newline='') as f:
+ w=csv.writer(f,delimiter=';');w.writerow(header)
+ for c in [1,0]:
+  for title,ls in data[c]:
+   for j,l in enumerate(ls):
+    for k,q in enumerate(l[2]):
+     if c==1:
+      typ=['wybor','kolejnosc','wpisz','kolejnosc','wybor'][k%5]
+      if typ=='wybor':a=[q[0],q[1]]+[p[1] for p in l[2] if p[1]!=q[1]][:2]
+      else:a=[q[1],q[0],'','']
+     elif len(q)==5:typ=q[4];a=q[:4]
+     else:typ='wybor';a=q
+     theory=l[1]
+     if c==1 and j!=4:theory+='\n'+'\n'.join(x+' — '+y for x,y in l[2])
+     w.writerow([['Jailbreak','Angielski'][c],title,l[0],theory if k==0 else '',typ]+a)
+open('index.html','w').write(open('ui.html').read().replace('DATA_HERE',json.dumps(data,ensure_ascii=False).replace('∕','/')).replace('EXTRA_HERE',open('extra.js').read()))
