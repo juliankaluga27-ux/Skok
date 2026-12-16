@@ -77,7 +77,7 @@ def record(item):
  return sentence,str(audio)
 with ThreadPoolExecutor(max_workers=6) as pool:
  files=dict(pool.map(record,enumerate(sentences)))
-template=Path('ui.html').read_text().replace('DATA_HERE',json.dumps(data,ensure_ascii=False).replace('∕','/')).replace('EXTRA_HERE',Path('extra.js').read_text()+Path('features.js').read_text())
+template=Path('ui.html').read_text().replace('Skok 3.0','Skok '+open('VERSION').read().strip()).replace('DATA_HERE',json.dumps(data,ensure_ascii=False).replace('∕','/')).replace('EXTRA_HERE',Path('extra.js').read_text()+Path('features.js').read_text())
 Path('index.html').write_text(template.replace('AUDIO_HERE',json.dumps(files,ensure_ascii=False)))
 inline={sentence:'data:audio/mpeg;base64,'+b64encode(Path(file).read_bytes()).decode() for sentence,file in files.items()}
-Path('Skok-3.0.html').write_text(template.replace('AUDIO_HERE',json.dumps(inline,ensure_ascii=False)))
+Path('Skok-'+open('VERSION').read().strip()+'.html').write_text(template.replace('AUDIO_HERE',json.dumps(inline,ensure_ascii=False)))

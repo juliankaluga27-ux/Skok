@@ -24,21 +24,36 @@ jobs:
       - run: python -m pip install unicorn==2.1.4 ziglang==0.13.0 lief==0.17.6 Pillow==11.3.0 playwright==1.58.0
       - run: python -m playwright install --with-deps chromium
       - run: bash build.sh
+      - name: Sign and package DEB (rootful, rootless, roothide) and TrollStore .tipa
+        run: python package.py
+      - name: Build Cydia/Sileo/Zebra repo and KSign/ESign/AltStore source
+        run: python make_repo.py
       - run: python verify.py
-      - name: Build and verify Cydia package
-        run: |
-          ipas=(Skok-*-Legacy-ARMv7-unsigned.ipa)
-          deb="${ipas[0]%-unsigned.ipa}.deb"
-          python package_cydia.py "${ipas[0]}" "$deb"
-          dpkg-deb --info "$deb"
       - run: CHROME="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')" python check.py
       - uses: actions/upload-artifact@v4
         with:
           name: Skok-packages
           path: |
             Skok-*.ipa
+            Skok-*.tipa
             Skok-*.deb
           if-no-files-found: error
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  pages:
+    needs: build
+    if: (github.event_name == 'push' && github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[cydia-release]')) || (github.event_name == 'push' && startsWith(github.ref, 'refs/tags/')) || (github.event_name == 'workflow_dispatch' && inputs.release && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
   release:
     needs: build
     if: (github.event_name == 'push' && github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[cydia-release]')) || (github.event_name == 'push' && startsWith(github.ref, 'refs/tags/')) || (github.event_name == 'workflow_dispatch' && inputs.release && github.ref == 'refs/heads/main')
@@ -62,12 +77,22 @@ jobs:
           [[ "$version" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]
           tag="v$version-beta"
           [[ "$REF_TYPE" != tag || "$REF_NAME" == "$tag" ]]
-          deb="Skok-$version-Legacy-ARMv7.deb"
+          assets=(Skok-"$version"-*.ipa Skok-"$version"-*.tipa Skok-"$version"-*.deb)
           if gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json assets > release.json; then
-            if ! jq -e --arg name "$deb" '.assets[] | select(.name == $name)' release.json >/dev/null; then
-              gh release upload "$tag" "$deb" --repo "$GITHUB_REPOSITORY"
-            fi
+            for asset in "${assets[@]}"; do
+              if ! jq -e --arg name "$asset" '.assets[] | select(.name == $name)' release.json >/dev/null; then
+                gh release upload "$tag" "$asset" --repo "$GITHUB_REPOSITORY"
+              fi
+            done
           else
-            gh release create "$tag" Skok-*.ipa "$deb" --repo "$GITHUB_REPOSITORY" --target "$BUILD_SHA" \
-              --prerelease --title "Skok $version beta" --notes "Rootful ARMv7 DEB for iOS 9 and unsigned ARMv7 and ARM64 IPA. Physical device testing remains pending."
+            printf '%s\n' \
+              'Legacy-ARMv7.deb: iOS 9-10 rootful (Phoenix, h3lix, Pangu, doubleH3lix, Meridian).' \
+              'Modern-rootful.deb: iOS 11+ rootful (unc0ver, checkra1n, Odyssey, Taurine, palera1n -f).' \
+              'Modern-rootless.deb: iOS 15+ rootless /var/jb (Dopamine, palera1n).' \
+              'Modern-roothide.deb: iOS 15+ roothide (Dopamine RootHide, Bootstrap).' \
+              'TrollStore.tipa: TrollStore 2. Modern-ARM64-unsigned.ipa: KSign, ESign, Feather, AltStore, SideStore.' \
+              "Repo and app source: https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/" \
+              'Physical device testing remains pending.' > notes.txt
+            gh release create "$tag" "${assets[@]}" --repo "$GITHUB_REPOSITORY" --target "$BUILD_SHA" \
+              --prerelease --title "Skok $version beta" --notes-file notes.txt
           fi

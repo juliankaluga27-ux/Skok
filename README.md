@@ -1,5 +1,5 @@
-# Skok 3.0 beta
-131 lekcji razem ze sprawdzianami i zadaniami praktycznymi. Angielski ma 55 lekcji i sprawdzianów w 11 rozdziałach. Domyślnie jest to jedyny widoczny kurs. Postęp jest lokalny. Aktualizacja z takim samym identyfikatorem i podpisem może zachować wcześniejsze dane. Odinstalowanie może usunąć postęp i importy.
+# Skok 3.1 beta
+137 lekcji razem ze sprawdzianami i zadaniami praktycznymi. Angielski ma 55 lekcji i sprawdzianów w 11 rozdziałach. Domyślnie jest to jedyny widoczny kurs. Postęp jest lokalny. Aktualizacja z takim samym identyfikatorem i podpisem może zachować wcześniejsze dane. Odinstalowanie może usunąć postęp i importy.
 
 ## Dodawanie materiałów
 Otwórz Moje kursy CSV. Wybierz plik lub wklej tekst wraz z pierwszym wierszem. Kliknij Importuj kursy. W systemie iOS 9 dostępność wyboru pliku zależy od urządzenia. Jeśli okno się nie pojawi, użyj pola tekstowego. Import tworzy osobny kurs i zachowuje wcześniejsze wersje. Skok-przyklad.csv dodaje dwie lekcje hiszpańskiego. Skok-kursy.csv to edytowalna wersja tekstowa angielskiego i jailbreaku. Import tych dwóch kursów jest opcjonalny. Nie zawiera odtwarzacza muzyki ani automatycznego treningu par.
@@ -21,9 +21,47 @@ Wybierz Muzyka i Zagraj piosenkę. Pasek nut przewija się podczas odsłuchu ora
 - Ah, vous dirai-je, maman, temat KV 265 Mozarta, Breitkopf i Härtel 1878.
 - Oda do radości, fragment finału IX Symfonii Beethovena, Schott 1826.
 
-## Pakiety
-Obie paczki są niepodpisane. Do instalacji na zwykłym urządzeniu potrzebny jest odpowiedni podpis i profil. Nie testowano z fizycznym iOS. Wersję HTML można uruchomić na komputerze w przeglądarce z JavaScript.
-Na Linuksie z Pythonem 3 zainstaluj ziglang==0.13.0 i Pillow. Do ponownego wygenerowania nagrań potrzebujesz FFmpeg z filtrem flite. Uruchom sh build.sh. Test verify.py wymaga lief i unicorn. Emuluje sekwencję startową z zastępczymi wywołaniami UIKit. Test check.py wymaga playwright i ścieżki do Chromium w zmiennej CHROME.
+## Instalacja
+Strona z przyciskami do wszystkich menedżerów: https://juliankaluga27-ux.github.io/Skok/
+
+- Cydia, Sileo, Zebra, Installer: dodaj źródło `https://juliankaluga27-ux.github.io/Skok/` i zainstaluj pakiet Skok. Menedżer sam wybierze wariant dla architektury.
+- KSign, ESign, Feather, AltStore, SideStore: dodaj źródło aplikacji `https://juliankaluga27-ux.github.io/Skok/apps.json`. Scarlet: `https://juliankaluga27-ux.github.io/Skok/scarlet.json`.
+- TrollStore: otwórz `Skok-3.1-TrollStore.tipa` z wydania lub ze strony.
+- Komputer: pobierz IPA z zakładki Releases i podpisz go np. w Sideloadly albo AltServer.
+
+## Zgodność
+| System i urządzenie | Jailbreak lub narzędzie | Typ | Plik |
+|---|---|---|---|
+| iOS 9.0–10.3.4, 32 bity (A5–A6) | Phœnix, Home Depot, h3lix, p0laris, openpwnage, Pangu 9 | rootful | Legacy-ARMv7.deb |
+| iOS 9.0–10.3.3, 64 bity (A7–A10) | Pangu 9, Pangu 9.3, Yalu102, doubleH3lix, Meridian | rootful | Legacy-ARMv7.deb |
+| iOS 11.0–14.8.1 (A7–A14) | Electra, unc0ver, checkra1n, Chimera, Odyssey, Taurine | rootful | Modern-rootful.deb |
+| iOS 15–16, palera1n z opcją -f | palera1n rootful (A8–A11) | rootful | Modern-rootful.deb |
+| iOS 15–18 rootless | Dopamine, palera1n, XinaA15, NathanLR, Serotonin | rootless, /var/jb | Modern-rootless.deb |
+| iOS 15–17 roothide | Dopamine RootHide, Bootstrap | roothide | Modern-roothide.deb |
+| iOS 14.0–16.6.1, 16.7 RC, 17.0 | TrollStore 2 | bez jailbreaku | TrollStore.tipa |
+| iOS 11 i nowsze | KSign, ESign, Feather, Scarlet, AltStore, SideStore | bez jailbreaku | Modern-ARM64-unsigned.ipa |
+
+Wariant Legacy to ARMv7 z minimalnym iOS 9.0. Od iOS 11 system nie uruchamia kodu 32-bitowego, więc pakiet Legacy ma zależność `firmware (<< 11.0)`. Wariant Modern to ARM64 z minimalnym iOS 11.0. Działa też na układach arm64e (A12 i nowsze). Na iOS 11–13 ekran startowy pochodzi z UILaunchImages, a od iOS 14 z UILaunchScreen.
+
+| Plik | Architecture | Ścieżka |
+|---|---|---|
+| Legacy-ARMv7.deb | iphoneos-arm | /Applications |
+| Modern-rootful.deb | iphoneos-arm | /Applications |
+| Modern-rootless.deb | iphoneos-arm64 | /var/jb/Applications |
+| Modern-roothide.deb | iphoneos-arm64e | /Applications w jbroot |
+
+Pliki DEB i .tipa mają podpis ad hoc: ARMv7 SHA-1 (CodeDirectory 0x20200), ARM64 SHA-256 (0x20400, exec segment). Jailbreak dopisuje go do trust cache. Pliki IPA są niepodpisane. KSign, ESign, AltStore i inne narzędzia podpisują je własnym certyfikatem. Nie testowano z fizycznym iOS. Wersję HTML można uruchomić na komputerze w przeglądarce z JavaScript.
+
+## Budowanie
+Na Linuksie z Pythonem 3 zainstaluj ziglang==0.13.0 i Pillow. Do ponownego wygenerowania nagrań potrzebujesz FFmpeg z filtrem flite. Uruchom kolejno:
+- `sh build.sh` tworzy IPA i wersję HTML,
+- `python package.py` podpisuje i tworzy cztery DEB oraz .tipa,
+- `python make_repo.py` tworzy w katalogu site repo APT, źródło aplikacji i stronę,
+- `python verify.py` (lief i unicorn) emuluje start aplikacji z zastępczymi wywołaniami UIKit, sprawdza podpisy, ścieżki i sumy kontrolne repo,
+- `python check.py` (playwright, ścieżka do Chromium w zmiennej CHROME) testuje interfejs.
+
+Commit na main z `[cydia-release]` w opisie, tag `v*` albo ręczne uruchomienie z opcją release publikuje wydanie i stronę. Przed pierwszą publikacją włącz Pages: Settings → Pages → Source: GitHub Actions.
+
 Materiały edukacyjne o jailbreaku nie wykonują operacji systemowych.
 - https://ios.cfw.guide/types-of-jailbreak/
 - https://ios.cfw.guide/get-started/select-ipad-mini/

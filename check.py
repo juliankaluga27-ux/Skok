@@ -67,7 +67,7 @@ with sync_playwright() as pw:
  page.wait_for_function("document.getElementById('paste').value.length>0")
  page.get_by_role('button',name='Importuj kursy',exact=True).click()
  assert 'Hiszpański' in page.locator('main').inner_text()
- page.goto(Path('Skok-3.0.html').resolve().as_uri())
+ page.goto(Path('Skok-'+open('VERSION').read().strip()+'.html').resolve().as_uri())
  page.evaluate("course(1);start(0,0);begin();P=5;ask()")
  page.get_by_text('Odtwórz',exact=False).click()
  page.wait_for_function('dictation.currentTime>0.02')

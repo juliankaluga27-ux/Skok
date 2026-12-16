@@ -1,0 +1,11 @@
+*.o
+*.bin
+*.macho
+audio/
+index.html
+Skok-*.html
+Skok-*.ipa
+Skok-*.tipa
+Skok-*.deb
+site/
+__pycache__/

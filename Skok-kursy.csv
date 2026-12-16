@@ -711,3 +711,26 @@ Jailbreak;Sieć i stare aplikacje;Sprawdzian · Sieć i stare aplikacje;;wybor;J
 Jailbreak;Sieć i stare aplikacje;Praktyka · Stary klient;Logowanie zwraca HTTP 404. Serwer odpowiedział, ale pod danym adresem nie udostępnia zasobu. Zanotuj kod, porównaj wynik na nowym kliencie i sprawdź wsparcie starej wersji. Nazwy hostów tłumaczy DNS.;kolejnosc;Ułóż plan sprawdzenia;Zapisz kod → porównaj klientów → sprawdź wsparcie;;
 Jailbreak;Sieć i stare aplikacje;Praktyka · Stary klient;;wpisz;Jaki kod zwrócił serwer?;404;;
 Jailbreak;Sieć i stare aplikacje;Praktyka · Stary klient;;wpisz;Która usługa tłumaczy nazwę hosta na adres?;DNS;;
+Jailbreak;Nowe iOS i instalacja;Rootless i roothide;Od iOS 15 jailbreaki zwykle nie zmieniają partycji systemowej. Rootless instaluje pakiety w ∕var∕jb i używa architektury iphoneos-arm64. Roothide ukrywa ten katalog pod losową nazwą i używa architektury iphoneos-arm64e.;wybor;Architektura pakietów rootless?;iphoneos-arm64;iphoneos-arm;i386
+Jailbreak;Nowe iOS i instalacja;Rootless i roothide;;wybor;Gdzie rootless trzyma pakiety?;∕var∕jb;∕System;∕Photos
+Jailbreak;Nowe iOS i instalacja;Rootless i roothide;;wybor;Który typ ukrywa katalog pod losową nazwą?;Roothide;Rootful;Untethered
+Jailbreak;Nowe iOS i instalacja;TrollStore;TrollStore wykorzystuje błąd w CoreTrust i instaluje aplikacje na stałe bez jailbreaku, a ich podpis nie wygasa. Działa tylko na wybranych wersjach, m.in. iOS 14.0–16.6.1 i 17.0. Przyjmuje pliki .tipa i .ipa.;wybor;Czy TrollStore wymaga jailbreaku?;Nie;Tak;Tylko na iPadzie
+Jailbreak;Nowe iOS i instalacja;TrollStore;;wybor;Typowe rozszerzenie dla TrollStore?;.tipa;.deb;.zip
+Jailbreak;Nowe iOS i instalacja;TrollStore;;wybor;Co wykorzystuje TrollStore?;Błąd w CoreTrust;Kabel USB;Kartę SIM
+Jailbreak;Nowe iOS i instalacja;Podpisywanie aplikacji;Bez jailbreaku plik IPA musi mieć ważny podpis. KSign, ESign i Feather podpisują go na urządzeniu certyfikatem użytkownika. AltStore i SideStore używają darmowego Apple ID, a taki podpis wygasa po 7 dniach.;wybor;Po ilu dniach wygasa podpis z darmowego Apple ID?;7;30;365
+Jailbreak;Nowe iOS i instalacja;Podpisywanie aplikacji;;wybor;Co podpisuje IPA na urządzeniu?;KSign;Cydia;dpkg
+Jailbreak;Nowe iOS i instalacja;Podpisywanie aplikacji;;wybor;Czego potrzebuje AltStore?;Apple ID;Jailbreaku;Wariantu rootless
+Jailbreak;Nowe iOS i instalacja;Dwa rodzaje źródeł;Cydia, Sileo i Zebra czytają repozytorium APT z plikami Packages i Release. KSign, ESign i AltStore czytają źródło JSON z listą aplikacji i adresami IPA. Oba nazywa się repo, ale formaty są różne.;wybor;Co czyta Sileo?;Plik Packages;Źródło JSON aplikacji;Kopię iCloud
+Jailbreak;Nowe iOS i instalacja;Dwa rodzaje źródeł;;wybor;Co czyta KSign?;Źródło JSON;Plik Packages;Raport awarii
+Jailbreak;Nowe iOS i instalacja;Dwa rodzaje źródeł;;wybor;Które pole wskazuje plik IPA?;downloadURL;Depends;Conflicts
+Jailbreak;Nowe iOS i instalacja;Sprawdzian · Nowe iOS i instalacja;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Architektura pakietów rootless?;iphoneos-arm64;iphoneos-arm;i386
+Jailbreak;Nowe iOS i instalacja;Sprawdzian · Nowe iOS i instalacja;;wybor;Czy TrollStore wymaga jailbreaku?;Nie;Tak;Tylko na iPadzie
+Jailbreak;Nowe iOS i instalacja;Sprawdzian · Nowe iOS i instalacja;;wybor;Po ilu dniach wygasa podpis z darmowego Apple ID?;7;30;365
+Jailbreak;Nowe iOS i instalacja;Sprawdzian · Nowe iOS i instalacja;;wybor;Co czyta Sileo?;Plik Packages;Źródło JSON aplikacji;Kopię iCloud
+Jailbreak;Nowe iOS i instalacja;Sprawdzian · Nowe iOS i instalacja;;wybor;Który typ ukrywa katalog pod losową nazwą?;Roothide;Rootful;Untethered
+Jailbreak;Nowe iOS i instalacja;Sprawdzian · Nowe iOS i instalacja;;wybor;Co wykorzystuje TrollStore?;Błąd w CoreTrust;Kabel USB;Kartę SIM
+Jailbreak;Nowe iOS i instalacja;Sprawdzian · Nowe iOS i instalacja;;wybor;Czego potrzebuje AltStore?;Apple ID;Jailbreaku;Wariantu rootless
+Jailbreak;Nowe iOS i instalacja;Sprawdzian · Nowe iOS i instalacja;;wybor;Które pole wskazuje plik IPA?;downloadURL;Depends;Conflicts
+Jailbreak;Nowe iOS i instalacja;Praktyka · Wybierz wariant;Masz iPhone'a XR z iOS 16.5 i Dopamine. To jailbreak rootless, więc szukasz pakietu z architekturą iphoneos-arm64, który instaluje się w ∕var∕jb. Na iPadzie z TrollStore wybrałbyś plik .tipa.;kolejnosc;Ułóż regułę wyboru;Najpierw sprawdź typ jailbreaku;;
+Jailbreak;Nowe iOS i instalacja;Praktyka · Wybierz wariant;;wpisz;Wpisz architekturę pakietu dla Dopamine;iphoneos-arm64;;
+Jailbreak;Nowe iOS i instalacja;Praktyka · Wybierz wariant;;wpisz;Wpisz rozszerzenie pliku dla TrollStore bez kropki;tipa;;

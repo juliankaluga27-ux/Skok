@@ -23,3 +23,44 @@ for ipa in glob.glob('Skok-*.ipa'):
  vm.reg_write(lr,0x140000);vm.emu_start(methods['application:didFinishLaunchingWithOptions:'],0x140000,count=10000)
  assert calls[-1]=='loadFileURL:allowingReadAccessToURL:'
  print(ipa,calls)
+
+# Signed packages: every DEB and the .tipa carry a valid ad hoc signature of the right kind,
+# sit at the path their jailbreak type expects and declare the matching architecture.
+import subprocess,tempfile,hashlib,plistlib,gzip,json,sign
+from pathlib import Path
+V=Path('VERSION').read_text().strip()
+layout={'Legacy-ARMv7':('iphoneos-arm','Applications',False,'9.0'),'Modern-rootful':('iphoneos-arm','Applications',True,'11.0'),
+ 'Modern-rootless':('iphoneos-arm64','var/jb/Applications',True,'11.0'),'Modern-roothide':('iphoneos-arm64e','Applications',True,'11.0')}
+for label,(arch,root,wide,minos) in layout.items():
+ deb='Skok-%s-%s.deb'%(V,label)
+ field=lambda k:subprocess.run(['dpkg-deb','-f',deb,k],capture_output=True,text=True,check=True).stdout.strip()
+ assert field('Architecture')==arch and field('Version')==V+'~beta1',deb
+ with tempfile.TemporaryDirectory() as t:
+  subprocess.run(['dpkg-deb','-x',deb,t],check=True)
+  app=Path(t,root,'Skok.app');exe=(app/'Skok').read_bytes();info=(app/'Info.plist').read_bytes()
+  assert sign.layout(exe)[0]==wide and plistlib.loads(info)['MinimumOSVersion']==minos
+  assert (app/'Skok').stat().st_mode&0o111
+  assert lief.MachO.check_layout(lief.parse(exe))[0]
+  print(deb,arch,'/'+root,'CDHash',sign.check(exe,info))
+with zipfile.ZipFile('Skok-%s-TrollStore.tipa'%V) as f:
+ print('TrollStore.tipa CDHash',sign.check(f.read('Payload/Skok.app/Skok'),f.read('Payload/Skok.app/Info.plist')))
+
+# Repo for Cydia/Sileo/Zebra and the app source for KSign/ESign/AltStore
+site=Path('site')
+if site.exists():
+ packages=(site/'Packages').read_bytes();assert gzip.decompress((site/'Packages.gz').read_bytes())==packages
+ release=(site/'Release').read_text()
+ assert hashlib.sha256(packages).hexdigest() in release
+ for stanza in packages.decode().strip().split('\n\n'):
+  s=dict(l.split(': ',1) for l in stanza.splitlines())
+  data=(site/s['Filename']).read_bytes()
+  assert len(data)==int(s['Size']) and hashlib.sha256(data).hexdigest()==s['SHA256'],s['Filename']
+  assert (site/'depictions'/(s['Package']+'.json')).exists()
+ source=json.loads((site/'apps.json').read_text())
+ for app in source['apps']:
+  for v in app['versions']:
+   ipa=site/v['downloadURL'].split('/',3)[3].split('/',1)[1]
+   assert ipa.stat().st_size==v['size']==app['size']
+   with zipfile.ZipFile(ipa) as f:info=plistlib.loads(f.read('Payload/Skok.app/Info.plist'))
+   assert (info['CFBundleIdentifier'],info['CFBundleShortVersionString'],info['CFBundleVersion'],info['MinimumOSVersion'])==(app['bundleIdentifier'],v['version'],v['buildVersion'],v['minOSVersion'])
+ print('Repo:',len(packages.decode().strip().split('\n\n')),'paczek, zrodlo aplikacji:',len(source['apps']))
