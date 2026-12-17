@@ -1,5 +1,6 @@
 # Historia wersji Skok
 
+- 3.4 beta – angielski w trzech modułach po 25 lekcji z trzema nowymi rozdziałami (zdrowie, praca i technologia, przyroda i pogoda). Przeskok zalicza też wcześniejsze rozdziały, a jedna literówka w odpowiedzi jest uznawana. W muzyce tryb W rytmie z paskiem nut, metronomem i procentem poprawności zastępuje granie z pamięci.
 - 3.3 beta – postęp zapisuje się w pliku skok-postep.json i zostaje po aktualizacji. Dodano kopię postępu w Ustawieniach. Muzyka jest w becie: ma próbki pianina, dźwięk mimo wyciszenia, wolną grę i trzy nowe piosenki. Aplikacja obsługuje pion i poziom (na iPadzie wszystkie orientacje), a wersję w przeglądarce można zainstalować i używać offline.
 - 3.2 beta – realistyczne nagrania z neuronowym głosem Kokoro (dwóch lektorów zamiast syntezatora flite), nowe zadania „Wybierz brakujące słowo” i „Posłuchaj i wybierz znaczenie” oraz rozdział Zakupy i jedzenie.
 - 3.1 beta – osobne paczki dla jailbreaków rootful, rootless i roothide, plik .tipa dla TrollStore, repozytorium dla Cydii, Sileo i Zebry oraz źródło aplikacji dla KSign, ESign, Feather, AltStore i SideStore. Wersja ARM64 działa od iOS 11. Nowy rozdział kursu: Nowe iOS i instalacja.

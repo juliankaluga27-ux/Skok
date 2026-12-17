@@ -14,7 +14,7 @@ select{width:42%}main{overflow-wrap:break-word;word-wrap:break-word}.card{white-
 .track{position:absolute;top:4px;left:48px;white-space:nowrap;text-align:left}
 .beat{width:48px;display:inline-block;text-align:center;color:#5342af;font-weight:800}
 .beat svg{display:block}
-@media (orientation:landscape) and (max-height:500px){main{padding:4px 16px 90px}header{margin-bottom:8px}.hero{margin:8px 0 14px;padding:14px}main>p>label{display:none}.center>p{margin:2px 0}h2{margin:4px 0;font-size:19px}.center h2{font-size:17px}.keys{margin:6px 0}.keys button{height:86px;padding-top:52px}.melody{height:74px;margin:5px 0}.beat svg{height:54px;width:48px}.beat span{font-size:12px}#listen,select{padding:7px 10px}.big{font-size:26px;margin:0}}@media (min-width:900px){main{max-width:760px}}</style>
+@media (orientation:landscape) and (max-height:500px){main{padding:4px 16px 90px}header{margin-bottom:8px}.hero{margin:8px 0 14px;padding:14px}main>p>label{display:none}.center>p{margin:2px 0}h2{margin:4px 0;font-size:19px}.center h2{font-size:17px}.keys{margin:6px 0}.keys button{height:86px;padding-top:52px}.melody{height:74px;margin:5px 0}.beat svg{height:54px;width:48px}.beat span{font-size:12px}#listen,select{padding:7px 10px}.big{font-size:26px;margin:0}}@media (min-width:900px){main{max-width:760px}}.module{background:#30286b;color:#fff;border-radius:20px;padding:14px 16px;margin:26px 0 6px}.module small{color:#8cf6db}.module h3{margin:4px 0}.module p{margin:2px 0 8px;color:#d9d5ff}.module .bar{background:#534b89;margin:4px 0 0}.rlane{position:relative;height:112px;overflow:hidden;border:1px solid #e1dcf4;border-radius:16px;background:#fbfaff;margin:10px 0}.rline{position:absolute;left:56px;top:0;bottom:0;width:4px;margin-left:-2px;background:#23ad8e;z-index:2}.rtrack{position:absolute;left:56px;top:0;bottom:0;width:1px}.rnote{position:absolute;height:20px;border-radius:10px;background:#5342af;color:#fff;font-size:12px;font-weight:800;line-height:20px;padding-left:7px;white-space:nowrap;box-sizing:border-box}.rnote.good{background:#20c5a6}.rnote.bad{background:#e0566b}.rscore{font-weight:800;color:#5342af}</style>
 <main id="app"></main><script>
 var D=DATA_HERE,names=['Jailbreak','Angielski','Muzyka'],app=document.getElementById('app'),S={c:1,x:0,d:{},days:{},errors:{}},saved=true;
 try{S=JSON.parse(localStorage.getItem('skok1'))||S}catch(e){saved=false}
@@ -40,7 +40,7 @@ function home(k){stopPlay();placement=false;
  if(k===0&&c===2)h+=btn('♫  Zagraj piosenkę  →','playlist()','primary')+btn('♪  Wolna gra','freePlay()','choice');
  D[c].forEach(function(u,i){var group='';u[1].forEach(function(l,j){var key=id(i,j),done=S.d[key],skip=isSkipped(i,j),blocked=c===1&&!skip&&!done&&(!unlocked(i)||j===4&&!chapterReady(i)),now=!done&&!skip&&!blocked&&!next;m++;if(done)n++;if(skip)skips++;if(now)next=i+','+j;if(c===1&&i===S.resume&&!done&&!skip&&!blocked&&!resume)resume=i+','+j;if(k==1&&!S.errors[key])return;
  group+=btn('<span class="node">'+(done?'✓':skip?'↪':blocked?'·':now?'▶︎':m)+'</span><b>'+l[0]+(skip?' <small> · Pominięta</small>':'')+'</b><span>›</span>','goLesson('+i+','+j+')','row lesson '+(done?'done':now?'active':j==4&&c<2?'check':''))});
- if(group)list+='<div class="unit"><label>Rozdział '+(i+1)+'</label><h3>'+u[0]+'</h3></div>'+(k===0&&c===1&&!S.passed[i]&&!S.d[id(i,4)]?btn('Przeskocz rozdział · test','jumpIntro('+i+')','choice jump'):'')+group});
+ if(group&&k===0&&c<2&&i%5===0)list+=moduleCard(c,i/5);if(group)list+='<div class="unit"><label>Rozdział '+(i+1)+'</label><h3>'+u[0]+'</h3></div>'+(k===0&&c===1&&!S.passed[i]&&!S.d[id(i,4)]?btn('Przeskocz rozdział · test','jumpIntro('+i+')','choice jump'):'')+group});
  if(resume)next=resume;
  if(k===0)h+='<div class="hero">'+art+'<small>Twój kurs</small><h1>'+names[c]+'</h1><p>'+n+' z '+m+' lekcji'+(skips?' · '+skips+' pominięto':'')+'</p>'+bar(n+skips,m)+btn(!next?'Powtórz od początku':n?'Kontynuuj  →':'Zacznij naukę  →','start('+(next||'0,0')+')','primary')+'</div>'+list;
  if(k===1)h+='<h2 style="margin-top:26px">Do powtórki</h2><p>Przejdź lekcję bez pomyłki, aby usunąć ją z tej listy.</p>'+(list||'<div class="card">Tu pojawią się lekcje z błędami. Na razie lista jest pusta.</div>');
@@ -52,7 +52,7 @@ function mix(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+
 function start(i,j){placement=false;stopPlay();if(S.c===1){S.resume=i;save()}miss={};I=i;J=j;L=D[S.c][i][1][j];P=0;fails=0;Q=L[2];if(S.c===1){Q=Q.slice();Q.push(Q[1].concat(['sluch']),Q[2].concat(['rozumienie']),Q[3].concat(['sluch']))}var h='<div class="row">'+btn('×','home(0)','bare')+'<label>'+names[S.c]+' · '+(i+1)+'.'+(j+1)+'</label></div><h2>'+L[0]+'</h2><div class="card">'+L[1];
  if(S.c==1&&J!=4)Q.slice(0,5).forEach(function(p){h+='<div class="pair"><b>'+p[0]+'</b>'+p[1]+'</div>'});
  var song=S.c==2&&I>=3;
- if(song)h+='<p>Posłuchaj, potem odtwórz kolejne nuty we własnym tempie. Możesz powtarzać odsłuch.</p>'+player();
+ if(song)h+=(L[4]==='rytm'?'<p>Wybierz tempo. Po odliczaniu graj w rytm metronomu.</p>':'<p>Posłuchaj, potem odtwórz kolejne nuty we własnym tempie. Możesz powtarzać odsłuch.</p>')+player();
  if(S.c==2&&I<3)h+='<p>Wypróbuj klawisze przed zadaniem.</p><div class="keys">'+notes.map(function(x,b){return btn(x,'sound();tone('+b+')')}).join('')+'</div>';
  if(J==4&&S.c===1)h=h.replace('osiem zadań','dziesięć zadań, w tym dwa ze słuchu');
  if(J==4&&S.c<2)h+=D[S.c][I][1].slice(0,4).map(function(l,i){return btn('Powtórz · '+l[0],'start(I,'+i+')','choice')}).join('');
@@ -64,15 +64,15 @@ function tone(n,v){if(!ctx||v===0)return;var t=ctx.currentTime,g=ctx.createGain(
  [[1,.55,'triangle'],[2,.2,'sine'],[3,.08,'sine']].forEach(function(p){var o=ctx.createOscillator(),og=ctx.createGain();o.type=p[2];o.frequency.value=FREQ[n]*p[0];og.gain.value=p[1];o.connect(og);og.connect(g);(o.start?o.start(t):o.noteOn(t));(o.stop?o.stop(t+1.3):o.noteOff(t+1.3))});
  g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(.35,t+.008);g.gain.exponentialRampToValueAtTime(.0001,t+1.2)}
 function staff(n){var y=84-7*n;return '<svg viewBox="0 0 260 110" width="100%" height="125"><path stroke="#656486" d="M5 14H255M5 28H255M5 42H255M5 56H255M5 70H255'+(n===0?'M114 84H146':'')+'"/><text x="12" y="61" font-size="32" fill="#5544bc">G</text><ellipse cx="130" cy="'+y+'" rx="10" ry="7" fill="#604be4"/><path stroke="#604be4" stroke-width="3" d="M139 '+y+'v-38"/></svg>'}
-function ask(){locked=false;var a=Q[P],h='<div class="row">'+btn('×','home(0)','bare')+bar(P,Q.length)+'<b>'+(P+1)+'/'+Q.length+'</b></div><p><label>'+L[0]+'</label></p>';
+function ask(){locked=false;if(S.c===2&&L[4]==='rytm'){rhythmTask();return}var a=Q[P],h='<div class="row">'+btn('×','home(0)','bare')+bar(P,Q.length)+'<b>'+(P+1)+'/'+Q.length+'</b></div><p><label>'+L[0]+'</label></p>';
  if(S.c===2){var n=+a;h+='<div class="center">';
  if(I===0)h+='<h2>Zagraj wskazany dźwięk</h2><div class="big">'+(J==1?['do','re','mi','fa','sol'][n]:notes[n])+'</div>';
  if(I===1)h+='<h2>Zagraj nutę</h2>'+staff(n);
  if(I===2)h+='<h2>Co słyszysz?</h2>'+btn('▷ Posłuchaj','tone('+n+')','hint')+(!ctx?'<p>Dźwięk niedostępny. Zagraj '+notes[n]+'</p>':'');
- if(I>=3)h+='<h2>'+(I==3?'Oda do radości':D[2][I][0])+'</h2>'+player()+(J==5?'<p>Graj z pamięci</p>':melodyStrip());
- h+='<div class="keys">';notes.forEach(function(x,b){h+=btn(I===0&&J===3?'·':x,'key('+b+',this)',I>=3&&J!=5&&b===n?'lit':'')});[1,2,4,5,6].forEach(function(x){h+='<i class="black" style="left:'+(12.5*x-3.5)+'%"></i>'});h+='</div></div>'
+ if(I>=3)h+='<h2>'+(I==3?'Oda do radości':D[2][I][0])+'</h2>'+player()+melodyStrip();
+ h+='<div class="keys">';notes.forEach(function(x,b){h+=btn(I===0&&J===3?'·':x,'key('+b+',this)',I>=3&&b===n?'lit':'')});[1,2,4,5,6].forEach(function(x){h+='<i class="black" style="left:'+(12.5*x-3.5)+'%"></i>'});h+='</div></div>'
  }else h+=textTask(a)
- show(h+'<div id="info"></div>');if(S.c!=2&&mode=='kolejnosc')drawWords();if(S.c===2&&I>=3&&J!=5)moveStrip(P,false)}
+ show(h+'<div id="info"></div>');if(S.c!=2&&mode=='kolejnosc')drawWords();if(S.c===2&&I>=3)moveStrip(P,false)}
 function drawWords(){var h='<div class="word">';chosen.forEach(function(i,b){h+=btn(escapeText(words[i]),'removeWord('+b+')','chip hint')});h+='</div>';words.forEach(function(x,b){if(chosen.indexOf(b)<0)h+=btn(escapeText(x),'addWord('+b+')','chip')});document.getElementById('words').innerHTML=h+(chosen.length===words.length?btn('Sprawdź','checkWords()','primary'):'')}
 function addWord(i){if(!locked){chosen.push(i);drawWords()}}function removeWord(i){if(!locked){chosen.splice(i,1);drawWords()}}
 function checkWords(){feedback(chosen.map(function(i){return words[i]}).join(' ')==answerText,escapeText(answerText))}
@@ -85,7 +85,7 @@ function key(i,e){
  if(+Q[P]===i){
   P++;
   if(P===Q.length){finish();return}
-  if(I>=3&&J!==5&&e){
+  if(I>=3&&e){
    moveStrip(P,true);
    var keys=document.querySelectorAll('.keys button'),count=app.querySelector('.row b');
    if(count)count.textContent=(P+1)+'/'+Q.length;
@@ -98,17 +98,17 @@ function key(i,e){
  }else{
   miss[P]=true;fails++;S.errors[id(I,J)]=1;save();
   if(e)e.className='bad';
-  document.getElementById('info').innerHTML='<div class="card bad">Spróbuj ponownie.'+(J===5?'':' Szukasz '+notes[+Q[P]]+'.')+'</div>';
+  document.getElementById('info').innerHTML='<div class="card bad">Spróbuj ponownie. Szukasz '+notes[+Q[P]]+'.</div>';
  }
 }
-function feedback(ok,correct,e){if(locked)return;locked=true;
+function feedback(ok,correct,e){if(locked)return;locked=true;var wasTypo=typo;typo=false;
  if(placement){
   if(!ok)fails++;
   document.getElementById('info').innerHTML=btn(P+1===Q.length?'Pokaż wynik':'Dalej','advance()','primary');
   document.getElementById('info').scrollIntoView(false);
   return;
  }
-if(!ok){miss[P]=true;fails++;S.errors[id(I,J)]=1;save()}if(e)e.className+=' '+(ok?'good':'bad');var el=document.getElementById('info');el.innerHTML='<div class="answer '+(ok?'good':'bad')+'"><b>'+(ok?'Brawo!':'Poprawnie: '+correct)+'</b>'+(S.c===0&&!ok?'<p>'+L[1]+'</p>':'')+btn(ok?'Dalej':'Spróbuj ponownie',ok?'advance()':'ask()','primary')+'</div>';el.scrollIntoView(false)}
+if(!ok){miss[P]=true;fails++;S.errors[id(I,J)]=1;save()}if(e)e.className+=' '+(ok?'good':'bad');var el=document.getElementById('info');el.innerHTML='<div class="answer '+(ok?'good':'bad')+'"><b>'+(ok?(wasTypo?'Dobrze, ale jest literówka':'Brawo!'):'Poprawnie: '+correct)+'</b>'+(ok&&wasTypo?'<p>Poprawnie: '+correct+'</p>':'')+(S.c===0&&!ok?'<p>'+L[1]+'</p>':'')+btn(ok?'Dalej':'Spróbuj ponownie',ok?'advance()':'ask()','primary')+'</div>';el.scrollIntoView(false)}
 function advance(){P++;if(P===Q.length)finish();else ask()}
 function finish(){stopPlay();if(placement){finishJump();return}locked=true;var k=id(I,J),x=fails?10:15;S.d[k]=1;if(!fails)delete S.errors[k];S.x+=x;S.days[day(0)]=(S.days[day(0)]||0)+x;save();show('<div class="hero">'+art+'<small>Ukończono</small><h1>+'+x+' XP</h1><p>Za pierwszym razem<br>'+(Q.length-Object.keys(miss).length)+' z '+Q.length+'</p></div><h2>'+L[0]+'</h2><p>'+(fails?'Lekcja czeka też w powtórkach.':'Wszystko poprawnie za pierwszym razem!')+'</p>'+btn('Dalej  →','nextLesson()','primary')+btn('Wróć do kursu','home(0)','choice')+btn('Powtórz lekcję','start('+I+','+J+')','choice'))}
 EXTRA_HERE

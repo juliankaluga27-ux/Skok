@@ -38,7 +38,7 @@ with sync_playwright() as pw:
  page.fill('#entry','good morning')
  page.get_by_text('Sprawdź',exact=True).click()
  assert page.get_by_text('Brawo!').is_visible()
- assert page.evaluate('Object.keys(audioFiles).length')==240
+ assert page.evaluate('Object.keys(audioFiles).length')==300
  page.evaluate('home(0);goLesson(6,0)')
  assert page.get_by_text('Test na przeskoczenie',exact=True).is_visible()
  page.get_by_text('Zacznij test').click()
@@ -84,6 +84,39 @@ with sync_playwright() as pw:
  page.evaluate("course(1);start(0,0);begin();P=5;ask()")
  page.get_by_text('Odtwórz',exact=False).click()
  page.wait_for_function('dictation.currentTime>0.02')
+ # Jedna literówka jest akceptowana, dwie już nie
+ page.goto(Path('index.html').resolve().as_uri())
+ page.evaluate("course(1);start(0,1);begin();P=4;ask()")
+ assert page.evaluate('mode')=='wpisz'
+ page.fill('#entry',page.evaluate('answerText').replace('a','e',1) if 'a' in page.evaluate('answerText') else page.evaluate('answerText')+'x')
+ page.get_by_text('Sprawdź',exact=True).click()
+ assert page.get_by_text('Dobrze, ale jest literówka').is_visible()
+ page.evaluate('ask()');page.fill('#entry','zupelnie co innego')
+ page.get_by_text('Sprawdź',exact=True).click()
+ assert page.get_by_text('Poprawnie:',exact=False).first.is_visible() and not page.get_by_text('literówka').is_visible()
+ # Moduły po 25 lekcji i przeskok, który zalicza też wcześniejsze rozdziały
+ page.evaluate("localStorage.clear();S={c:1,x:0,d:{},days:{},errors:{},passed:{}};save();home(0)")
+ assert page.locator('.module').count()==3 and 'moduł 3' in page.locator('main').inner_text().lower()
+ assert page.locator('.module').first.inner_text().count('0 z 25')==1
+ page.evaluate('beginJump(7)')
+ for n in range(10):page.evaluate('(' + solve + ')(true)')
+ assert page.evaluate('S.passed[0]&&S.passed[3]&&S.passed[6]&&S.passed[7]&&!S.passed[8]')
+ page.evaluate('home(0)')
+ assert '25 z 25' in page.locator('.module').first.inner_text()
+ # Muzyka: tryb W rytmie z procentem poprawności
+ page.evaluate("S.alpha=true;S.c=2;save();start(4,5);begin()")
+ assert page.locator('.rnote').count()==page.evaluate('Q.length') and page.locator('.rline').count()==1
+ page.evaluate('rStart()')
+ page.evaluate("""(function(){var n=R.items.length;for(var k=0;k<n;k++){R.start=nowT()-R.items[k].at*R.spb;rkey(k%2?R.items[k].n:(R.items[k].n+1)%8)}R.start=nowT()-(R.total+2)*R.spb})()""")
+ page.wait_for_selector('.hero h1')
+ pct=page.evaluate('Math.round(100*Math.floor(Q.length/2)/Q.length)')
+ assert page.locator('.hero h1').inner_text()==str(pct)+'%',(page.locator('.hero h1').inner_text(),pct)
+ page.evaluate("start(4,5);begin();rStart()")
+ page.evaluate("""(function(){for(var k=0;k<R.items.length;k++){R.start=nowT()-R.items[k].at*R.spb;rkey(R.items[k].n)}R.start=nowT()-(R.total+2)*R.spb})()""")
+ page.wait_for_selector('.hero h1')
+ assert page.locator('.hero h1').inner_text()=='100%' and page.evaluate("S.d['2-4-5']===1&&S.best['2-4-5']===100")
+ page.evaluate('playlist()')
+ assert 'Najlepszy wynik w rytmie: 100%' in page.locator('main').inner_text() and 'z pamięci' not in page.locator('main').inner_text().lower()
  # Muzyka beta: pianino z próbek, nowe piosenki i wolna gra
  page.goto(Path('index.html').resolve().as_uri())
  page.evaluate('S.alpha=true;save();course(2)')
@@ -123,5 +156,5 @@ with sync_playwright() as pw:
  p2.get_by_role('button',name='Wczytaj',exact=True).click()
  p2.wait_for_load_state()
  assert p2.evaluate('S.x')==777 or p2.evaluate('localStorage.skok1').find('777')>=0
- print('Zapis w pliku, kopia, pianino, wolna gra, poziom, audio, nowe zadania, ustawienia, test 7/10 i 8/10, zapis postępu, muzyka i CSV: OK')
+ print('Literówka, moduły, przeskok wstecz, rytm i procent, zapis w pliku, kopia, pianino, wolna gra, poziom, audio, nowe zadania, ustawienia, test 7/10 i 8/10, zapis postępu, muzyka i CSV: OK')
  assert not errors,errors

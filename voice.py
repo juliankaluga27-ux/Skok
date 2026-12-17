@@ -55,7 +55,7 @@ def main(model_dir):
                             '-ar', '24000', '-ac', '1', '-b:a', '40k', str(target)], check=True)
         print(target, VOICES[k % 2], sentence)
     keep = {filename(s) for s in wanted}
-    for old in AUDIO.glob('*.mp3'):
+    for old in AUDIO.glob('en-*.mp3'):
         if old not in keep:
             old.unlink()
 

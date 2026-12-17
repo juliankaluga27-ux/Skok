@@ -24,6 +24,7 @@ for c in [0,1]:
   qs=[l[2][k] for k in (0,2) for l in ls]
   if c==1:qs=[l[2][(i+j+k)%5] for k in (0,2) for j,l in enumerate(ls)]
   ls.append(['Sprawdzian · '+name,'Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.',qs])
+RYTM='Paski nut przesuwają się do zielonej linii. Dotknij klawisza, gdy pasek jej dotknie. Na końcu zobaczysz procent poprawności.'
 songs=[
  ('Panie Janie','Tradycyjny kanon Frère Jacques, J. B. Weckerlin, Chansons et rondes enfantines, XIX w. Jednogłosowa wersja w C-dur. W zakończeniu używamy wyższego G.', [('01200120','11111111'),('234234','112112'),('454320454320','hhhh11hhhh11'),('040040','112112')]),
  None]
@@ -37,9 +38,10 @@ for title,src,parts in songs:
  for j,(s,dur) in enumerate(parts):
   songs_ls.append([['Początek','Druga fraza','Środek','Zakończenie'][j],src,s,dur])
  s=''.join(a for a,b in parts);dur=''.join(b for a,b in parts)
- songs_ls.extend([['Cała piosenka',src,s,dur],['Z pamięci',src+' Zagraj bez widocznych nazw kolejnych nut. W razie potrzeby odsłuchaj melodię.',s,dur]])
+ songs_ls.extend([['Cała piosenka',src,s,dur],['W rytmie',src+' '+RYTM,s,dur,'rytm']])
  music.append([title,songs_ls])
 for l,d in zip(music[3][1],['11111111','1111dq2','1111dq2','111111111111dq2111111111111dq2']):l.append(d)
+music[3][1].append(['W rytmie',music[3][1][3][1]+' '+RYTM,music[3][1][3][2],music[3][1][3][3],'rytm'])
 for u in music[3:]:
  for l in u[1]:assert len(l[2])==len(l[3])
 for unit,row in zip(data[0],open('labs.txt')):
@@ -49,7 +51,7 @@ import csv
 header=['kurs','rozdzial','lekcja','teoria','typ','polecenie','odpowiedz','opcja2','opcja3']
 with open('Skok-kursy.csv','w',encoding='utf-8-sig',newline='') as f:
  w=csv.writer(f,delimiter=';');w.writerow(header)
- for c in [1,0]:
+ for c in [1]:
   for title,ls in data[c]:
    for j,l in enumerate(ls):
     for k,q in enumerate(l[2]):

@@ -575,210 +575,147 @@ Angielski;Zakupy i jedzenie;Sprawdzian · Zakupy i jedzenie;;wybor;Can I try it 
 Angielski;Zakupy i jedzenie;Sprawdzian · Zakupy i jedzenie;;wybor;Could we have the bill?;Czy możemy prosić o rachunek?;Tylko się rozglądam;Mam alergię na orzechy
 Angielski;Zakupy i jedzenie;Sprawdzian · Zakupy i jedzenie;;kolejnosc;Pokrój cebulę;Cut the onion;;
 Angielski;Zakupy i jedzenie;Sprawdzian · Zakupy i jedzenie;;wpisz;Nie ma mleka;There isn't any milk;;
-Jailbreak;Poznaj urządzenie;Model i system;Dwa podobne iPady mogą wymagać różnych narzędzi. W Ustawieniach otwórz Ogólne → To urządzenie. Zapisz wersję iOS i sprawdź oznaczenie A na obudowie.;wybor;Gdzie szukać wersji iOS?;To urządzenie;Wi-Fi;Bateria
-Jailbreak;Poznaj urządzenie;Model i system;;wybor;Co oznacza A1432?;Model urządzenia;Wersję iOS;Pojemność
-Jailbreak;Poznaj urządzenie;Model i system;;wybor;Co porównać z tabelą zgodności?;Model i wersję iOS;Tylko kolor;Tylko rozmiar
-Jailbreak;Poznaj urządzenie;32 czy 64 bity?;iPad mini 1 ma układ A5 i korzysta z ARMv7. Program zawierający tylko kod ARM64 nie ruszy na nim nawet po jailbreaku.;wybor;Jakiego kodu potrzebuje mini 1?;ARMv7;ARM64;x86
-Jailbreak;Poznaj urządzenie;32 czy 64 bity?;;wybor;Jaki układ ma mini 1?;A5;A12;M1
-Jailbreak;Poznaj urządzenie;32 czy 64 bity?;;wybor;Aplikacja tylko ARM64. Co pomoże?;Wydanie 32-bitowe;Respring;Nowy podpis tej samej wersji
-Jailbreak;Poznaj urządzenie;Trzy warunki;Przy instalacji sprawdź architekturę, minimalny system i podpis. Aplikacja ARMv7 wymagająca iOS 10 nie jest zgodna z iOS 9.;wybor;ARMv7, minimum iOS 10. Co blokuje start na iOS 9?;Wersja systemu;Procesor;Ekran
-Jailbreak;Poznaj urządzenie;Trzy warunki;;wybor;Co określa minimum systemu?;MinimumOSVersion;Nazwa IPA;Numer modelu
-Jailbreak;Poznaj urządzenie;Trzy warunki;;wybor;Czy podpis zmienia architekturę?;Nie;Tak;Zawsze na iPadzie
-Jailbreak;Poznaj urządzenie;Przed eksperymentem;Na sprzęcie do nauki unikaj poufnych danych. Wykonaj kopię i sprawdź jej datę. Kopia danych nie gwarantuje powrotu do tej samej wersji iOS.;wybor;Co zrobić przed zmianą?;Sprawdzić kopię;Wyczyścić zdjęcia;Usunąć ustawienia
-Jailbreak;Poznaj urządzenie;Przed eksperymentem;;wybor;Co potwierdza data kopii?;Kiedy ją wykonano;Obsługę ARMv7;Wersję pakietu
-Jailbreak;Poznaj urządzenie;Przed eksperymentem;;wybor;Co jest ryzykowne?;Testy na jedynej kopii danych;Zapisanie wersji;Spisanie modelu
-Jailbreak;Poznaj urządzenie;Sprawdzian · Poznaj urządzenie;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Gdzie szukać wersji iOS?;To urządzenie;Wi-Fi;Bateria
-Jailbreak;Poznaj urządzenie;Sprawdzian · Poznaj urządzenie;;wybor;Jakiego kodu potrzebuje mini 1?;ARMv7;ARM64;x86
-Jailbreak;Poznaj urządzenie;Sprawdzian · Poznaj urządzenie;;wybor;ARMv7, minimum iOS 10. Co blokuje start na iOS 9?;Wersja systemu;Procesor;Ekran
-Jailbreak;Poznaj urządzenie;Sprawdzian · Poznaj urządzenie;;wybor;Co zrobić przed zmianą?;Sprawdzić kopię;Wyczyścić zdjęcia;Usunąć ustawienia
-Jailbreak;Poznaj urządzenie;Sprawdzian · Poznaj urządzenie;;wybor;Co porównać z tabelą zgodności?;Model i wersję iOS;Tylko kolor;Tylko rozmiar
-Jailbreak;Poznaj urządzenie;Sprawdzian · Poznaj urządzenie;;wybor;Aplikacja tylko ARM64. Co pomoże?;Wydanie 32-bitowe;Respring;Nowy podpis tej samej wersji
-Jailbreak;Poznaj urządzenie;Sprawdzian · Poznaj urządzenie;;wybor;Czy podpis zmienia architekturę?;Nie;Tak;Zawsze na iPadzie
-Jailbreak;Poznaj urządzenie;Sprawdzian · Poznaj urządzenie;;wybor;Co jest ryzykowne?;Testy na jedynej kopii danych;Zapisanie wersji;Spisanie modelu
-Jailbreak;Poznaj urządzenie;Praktyka · Karta urządzenia;Masz iPada mini 1 z iOS 9.3.5. Zapisz model, sprawdź wersję iOS, a potem porównaj wymagania aplikacji. Mini 1 potrzebuje kodu ARMv7.;kolejnosc;Ułóż plan sprawdzenia zgodności;Ustal model → sprawdź iOS → porównaj wymagania;;
-Jailbreak;Poznaj urządzenie;Praktyka · Karta urządzenia;;wpisz;Podaj nazwę architektury mini 1;ARMv7;;
-Jailbreak;Poznaj urządzenie;Praktyka · Karta urządzenia;;wpisz;Aplikacja wymaga iOS 10. Wpisz minimalny numer główny systemu;10;;
-Jailbreak;Jak działa jailbreak;Uprawnienia;iOS ogranicza dostęp programów do systemu. Jailbreak omija część tych ograniczeń, co może zwiększyć ryzyko utraty danych i awarii.;wybor;Co zmienia jailbreak?;Ograniczenia systemu;Ilość RAM;Model procesora
-Jailbreak;Jak działa jailbreak;Uprawnienia;;wybor;Co może się pogorszyć?;Stabilność;Rozdzielczość fizyczna;Liczba rdzeni
-Jailbreak;Jak działa jailbreak;Uprawnienia;;wybor;Czy odblokuje więcej fizycznej pamięci?;Nie;Tak;Po restarcie
-Jailbreak;Jak działa jailbreak;Piaskownica;Sandbox oddziela dane aplikacji. Program zwykle pracuje w swoim kontenerze. Szersze uprawnienia zwiększają skutki błędów.;wybor;Co oddziela dane aplikacji?;Sandbox;SpringBoard;Plik ZIP
-Jailbreak;Jak działa jailbreak;Piaskownica;;wybor;Gdzie aplikacja trzyma swoje dokumenty?;W swoim kontenerze;W jądrze;W ikonie
-Jailbreak;Jak działa jailbreak;Piaskownica;;wybor;Jakie uprawnienia wybierać?;Tylko potrzebne;Zawsze pełne;Wszystkie dostępne
-Jailbreak;Jak działa jailbreak;Jądro i interfejs;Jądro zarządza zasobami urządzenia. SpringBoard odpowiada m.in. za ekran początkowy. Tweak zmienia zachowanie wybranego procesu.;wybor;Kto zarządza zasobami?;Jądro;Cydia;Motyw
-Jailbreak;Jak działa jailbreak;Jądro i interfejs;;wybor;Kto wyświetla ekran początkowy?;SpringBoard;APT;ZIP
-Jailbreak;Jak działa jailbreak;Jądro i interfejs;;wybor;Co może zmienić wygląd ikon?;Tweak interfejsu;Kopia danych;Kabel
-Jailbreak;Jak działa jailbreak;Dwa rodzaje blokad;Jailbreak i odblokowanie sieci komórkowej to osobne sprawy. Blokada aktywacji wiąże sprzęt z kontem właściciela. Przy zakupie używanego sprzętu poproś właściciela o usunięcie go z konta.;wybor;Kto może odłączyć sprzęt od swojego konta?;Właściciel;Autor motywu;Repozytorium
-Jailbreak;Jak działa jailbreak;Dwa rodzaje blokad;;wybor;Czego nie gwarantuje jailbreak?;Zdjęcia blokady operatora;Możliwości zmian systemu;Dostępu do modyfikacji
-Jailbreak;Jak działa jailbreak;Dwa rodzaje blokad;;wybor;Z czym wiąże się blokada aktywacji?;Z kontem;Z tapetą;Z rozmiarem IPA
-Jailbreak;Jak działa jailbreak;Sprawdzian · Jak działa jailbreak;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Co zmienia jailbreak?;Ograniczenia systemu;Ilość RAM;Model procesora
-Jailbreak;Jak działa jailbreak;Sprawdzian · Jak działa jailbreak;;wybor;Co oddziela dane aplikacji?;Sandbox;SpringBoard;Plik ZIP
-Jailbreak;Jak działa jailbreak;Sprawdzian · Jak działa jailbreak;;wybor;Kto zarządza zasobami?;Jądro;Cydia;Motyw
-Jailbreak;Jak działa jailbreak;Sprawdzian · Jak działa jailbreak;;wybor;Kto może odłączyć sprzęt od swojego konta?;Właściciel;Autor motywu;Repozytorium
-Jailbreak;Jak działa jailbreak;Sprawdzian · Jak działa jailbreak;;wybor;Czy odblokuje więcej fizycznej pamięci?;Nie;Tak;Po restarcie
-Jailbreak;Jak działa jailbreak;Sprawdzian · Jak działa jailbreak;;wybor;Jakie uprawnienia wybierać?;Tylko potrzebne;Zawsze pełne;Wszystkie dostępne
-Jailbreak;Jak działa jailbreak;Sprawdzian · Jak działa jailbreak;;wybor;Co może zmienić wygląd ikon?;Tweak interfejsu;Kopia danych;Kabel
-Jailbreak;Jak działa jailbreak;Sprawdzian · Jak działa jailbreak;;wybor;Z czym wiąże się blokada aktywacji?;Z kontem;Z tapetą;Z rozmiarem IPA
-Jailbreak;Jak działa jailbreak;Praktyka · Mapa systemu;Przypisz zadania do warstw. Jądro zarządza zasobami, SpringBoard wyświetla ekran początkowy, a sandbox izoluje dane programów.;kolejnosc;Ułóż zdanie o izolacji danych;Sandbox oddziela dane aplikacji;;
-Jailbreak;Jak działa jailbreak;Praktyka · Mapa systemu;;wpisz;Jaki proces odpowiada za ekran początkowy?;SpringBoard;;
-Jailbreak;Jak działa jailbreak;Praktyka · Mapa systemu;;wpisz;Co zarządza zasobami systemu?;jądro;;
-Jailbreak;Co się dzieje po restarcie;Respring;Respring ponownie uruchamia SpringBoard. Reboot oznacza pełny rozruch urządzenia. Po zmianie motywu często wystarczy respring.;wybor;Co uruchamia się ponownie przy respringu?;SpringBoard;Całe urządzenie;Router
-Jailbreak;Co się dzieje po restarcie;Respring;;wybor;Co oznacza reboot?;Pełny restart;Odświeżenie listy;Zamknięcie sklepu
-Jailbreak;Co się dzieje po restarcie;Respring;;wybor;Co często wystarcza po zmianie motywu?;Respring;Odtworzenie iOS;Formatowanie
-Jailbreak;Co się dzieje po restarcie;Semi-untethered;Po pełnym restarcie system może działać bez modyfikacji. Do ponownego włączenia jailbreaku służy zgodna aplikacja na urządzeniu. Musi się uruchamiać.;wybor;Co ponownie aktywuje modyfikacje?;Aplikacja na urządzeniu;Nowa tapeta;Aktualizacja listy
-Jailbreak;Co się dzieje po restarcie;Semi-untethered;;wybor;Czy system może wstać bez modyfikacji?;Tak;Nigdy;Tylko z monitorem
-Jailbreak;Co się dzieje po restarcie;Semi-untethered;;wybor;Aplikacja wygasła. Co sprawdzić?;Ważność podpisu;Poziom jasności;Język
-Jailbreak;Co się dzieje po restarcie;Semi-tethered;Urządzenie uruchamia zwykły system samodzielnie. Aby wrócić do stanu z jailbreakiem po restarcie, potrzebuje pomocy komputera.;wybor;Czego wymaga ponowna aktywacja?;Komputera;Tylko ikony;Motywu
-Jailbreak;Co się dzieje po restarcie;Semi-tethered;;wybor;Bez komputera po reboocie działa…;Zwykły system;Pełny jailbreak;Tylko aparat
-Jailbreak;Co się dzieje po restarcie;Semi-tethered;;wybor;Który typ używa aplikacji zamiast komputera do reaktywacji?;Semi-untethered;Semi-tethered;Tethered
-Jailbreak;Co się dzieje po restarcie;Skrajne przypadki;Tethered wymaga pomocy zewnętrznej przy samym rozruchu. Untethered automatycznie powraca do stanu z jailbreakiem. Te określenia dotyczą rozruchu, a nie lokalizacji plików.;wybor;Komputer potrzebny do samego startu?;Tethered;Untethered;Semi-untethered
-Jailbreak;Co się dzieje po restarcie;Skrajne przypadki;;wybor;Automatyczny powrót modyfikacji?;Untethered;Tethered;Semi-tethered
-Jailbreak;Co się dzieje po restarcie;Skrajne przypadki;;wybor;Czego dotyczy ten podział?;Rozruchu;Jakości ekranu;Katalogu pakietów
-Jailbreak;Co się dzieje po restarcie;Sprawdzian · Co się dzieje po restarcie;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Co uruchamia się ponownie przy respringu?;SpringBoard;Całe urządzenie;Router
-Jailbreak;Co się dzieje po restarcie;Sprawdzian · Co się dzieje po restarcie;;wybor;Co ponownie aktywuje modyfikacje?;Aplikacja na urządzeniu;Nowa tapeta;Aktualizacja listy
-Jailbreak;Co się dzieje po restarcie;Sprawdzian · Co się dzieje po restarcie;;wybor;Czego wymaga ponowna aktywacja?;Komputera;Tylko ikony;Motywu
-Jailbreak;Co się dzieje po restarcie;Sprawdzian · Co się dzieje po restarcie;;wybor;Komputer potrzebny do samego startu?;Tethered;Untethered;Semi-untethered
-Jailbreak;Co się dzieje po restarcie;Sprawdzian · Co się dzieje po restarcie;;wybor;Co często wystarcza po zmianie motywu?;Respring;Odtworzenie iOS;Formatowanie
-Jailbreak;Co się dzieje po restarcie;Sprawdzian · Co się dzieje po restarcie;;wybor;Aplikacja wygasła. Co sprawdzić?;Ważność podpisu;Poziom jasności;Język
-Jailbreak;Co się dzieje po restarcie;Sprawdzian · Co się dzieje po restarcie;;wybor;Który typ używa aplikacji zamiast komputera do reaktywacji?;Semi-untethered;Semi-tethered;Tethered
-Jailbreak;Co się dzieje po restarcie;Sprawdzian · Co się dzieje po restarcie;;wybor;Czego dotyczy ten podział?;Rozruchu;Jakości ekranu;Katalogu pakietów
-Jailbreak;Co się dzieje po restarcie;Praktyka · Rozpoznaj restart;Po restarcie iPad działa, ale bez dodatków. Gdy do ponownej aktywacji wystarcza aplikacja, to semi-untethered. Gdy potrzebny jest komputer, to semi-tethered.;kolejnosc;Ułóż pytanie, które rozróżnia oba przypadki;Czy po restarcie potrzebuję komputera?;;
-Jailbreak;Co się dzieje po restarcie;Praktyka · Rozpoznaj restart;;wpisz;Wpisz typ, który reaktywujesz aplikacją;semi-untethered;;
-Jailbreak;Co się dzieje po restarcie;Praktyka · Rozpoznaj restart;;wpisz;Jak nazywa się restart samego SpringBoard?;respring;;
-Jailbreak;Cydia i źródła;Menedżer pakietów;Cydia pozwala przeglądać, instalować i usuwać pakiety. Sileo to inny menedżer. To, który działa, zależy od środowiska.;wybor;Czym jest Cydia?;Menedżerem pakietów;Wersją iOS;Procesorem
-Jailbreak;Cydia i źródła;Menedżer pakietów;;wybor;Inny menedżer to…;Sileo;ARMv7;USB
-Jailbreak;Cydia i źródła;Menedżer pakietów;;wybor;Czy każda wersja Sileo działa na iOS 9?;Nie;Tak;Zawsze po respringu
-Jailbreak;Cydia i źródła;Repozytorium;Repozytorium udostępnia indeks i pakiety. Odświeżenie źródeł pobiera informacje o wersjach. Samo odświeżenie nie instaluje wszystkich aktualizacji.;wybor;Co opisuje dostępne pakiety?;Indeks;Ikona;Kopia zdjęć
-Jailbreak;Cydia i źródła;Repozytorium;;wybor;Gdzie szukać adresów repozytoriów?;Źródła;Bateria;Dźwięki
-Jailbreak;Cydia i źródła;Repozytorium;;wybor;Co daje odświeżenie?;Aktualny wykaz;Nowy iOS;Pełną instalację
-Jailbreak;Cydia i źródła;Czytanie karty;Sprawdź autora, identyfikator, wersję i obsługiwane systemy. Podobna nazwa może dotyczyć innego pakietu. Porównaj adres z podanym przez autora.;wybor;Dwie identyczne nazwy. Co porównać?;Identyfikator i autora;Kolor ikony;Długość opisu
-Jailbreak;Cydia i źródła;Czytanie karty;;wybor;Kto podaje oficjalne źródło?;Twórca;Losowy komentarz;Nazwa pliku
-Jailbreak;Cydia i źródła;Czytanie karty;;wybor;Gdzie sprawdzić zgodność?;W opisie wersji;W tapecie;W historii połączeń
-Jailbreak;Cydia i źródła;Kolejka instalacji;Menedżer przedstawia plan zmian. Instalacja dodatku może wymagać usunięcia innego pakietu. Jeśli plan zawiera nieoczekiwane usunięcia, anuluj i sprawdź konflikt.;wybor;Kiedy przejrzeć kolejkę?;Przed zatwierdzeniem;Po awarii;Za tydzień
-Jailbreak;Cydia i źródła;Kolejka instalacji;;wybor;Plan usuwa ważny składnik. Co zrobić?;Anulować;Potwierdzić w ciemno;Usunąć więcej
-Jailbreak;Cydia i źródła;Kolejka instalacji;;wybor;Co oprócz instalacji może zawierać plan?;Usunięcia;Wymianę procesora;Nowy ekran
-Jailbreak;Cydia i źródła;Sprawdzian · Cydia i źródła;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Czym jest Cydia?;Menedżerem pakietów;Wersją iOS;Procesorem
-Jailbreak;Cydia i źródła;Sprawdzian · Cydia i źródła;;wybor;Co opisuje dostępne pakiety?;Indeks;Ikona;Kopia zdjęć
-Jailbreak;Cydia i źródła;Sprawdzian · Cydia i źródła;;wybor;Dwie identyczne nazwy. Co porównać?;Identyfikator i autora;Kolor ikony;Długość opisu
-Jailbreak;Cydia i źródła;Sprawdzian · Cydia i źródła;;wybor;Kiedy przejrzeć kolejkę?;Przed zatwierdzeniem;Po awarii;Za tydzień
-Jailbreak;Cydia i źródła;Sprawdzian · Cydia i źródła;;wybor;Czy każda wersja Sileo działa na iOS 9?;Nie;Tak;Zawsze po respringu
-Jailbreak;Cydia i źródła;Sprawdzian · Cydia i źródła;;wybor;Co daje odświeżenie?;Aktualny wykaz;Nowy iOS;Pełną instalację
-Jailbreak;Cydia i źródła;Sprawdzian · Cydia i źródła;;wybor;Gdzie sprawdzić zgodność?;W opisie wersji;W tapecie;W historii połączeń
-Jailbreak;Cydia i źródła;Sprawdzian · Cydia i źródła;;wybor;Co oprócz instalacji może zawierać plan?;Usunięcia;Wymianę procesora;Nowy ekran
-Jailbreak;Cydia i źródła;Praktyka · Oceń pakiet;Sprawdź autora i jego adres repozytorium. Dopiero wtedy oceń zgodność wersji i plan zmian. Jeśli plan niespodziewanie usuwa ważny składnik, wybierz Anuluj.;kolejnosc;Ułóż kolejność kontroli;Sprawdź autora → oceń zgodność → przejrzyj kolejkę;;
-Jailbreak;Cydia i źródła;Praktyka · Oceń pakiet;;wpisz;Jaką decyzję podejmiesz przy niespodziewanym usunięciu? Wpisz nazwę przycisku.;Anuluj;;
-Jailbreak;Cydia i źródła;Praktyka · Oceń pakiet;;wpisz;Jak nazywa się zakładka z adresami repozytoriów po polsku?;Źródła;;
-Jailbreak;Pakiety od środka;DEB i IPA;DEB to archiwum pakietu Debiana. Może zawierać bibliotekę, narzędzie lub motyw. IPA to archiwum aplikacji iOS z katalogiem Payload.;wybor;W czym szukać Payload?;IPA;DEB;PNG
-Jailbreak;Pakiety od środka;DEB i IPA;;wybor;Typowy pakiet dla Cydii?;DEB;MP3;JPEG
-Jailbreak;Pakiety od środka;DEB i IPA;;wybor;Czy zmiana rozszerzenia konwertuje plik?;Nie;Tak;Tylko w Safari
-Jailbreak;Pakiety od środka;Zależności;Pole Depends wymienia wymagane pakiety. Jeśli A wymaga B w wersji co najmniej 2, zainstalowana wersja 1 nie wystarczy.;wybor;Które pole opisuje wymagania?;Depends;Author;Name
-Jailbreak;Pakiety od środka;Zależności;;wybor;Minimum 2. Która wersja wystarczy?;2.1;1.9;1.0
-Jailbreak;Pakiety od środka;Zależności;;wybor;Brakuje wymaganej biblioteki. Co sprawdzić?;Dostępność zgodnej wersji;Kolor ikony;Datę zdjęcia
-Jailbreak;Pakiety od środka;Konflikty;Conflicts wskazuje pakiety, które nie powinny być zainstalowane razem. Dwa dodatki ingerujące w ten sam element mogą kolidować nawet bez deklaracji.;wybor;Jakie pole ostrzega o kolizji?;Conflicts;Version;Description
-Jailbreak;Pakiety od środka;Konflikty;;wybor;Dwa dodatki zmieniają tę samą belkę. Co grozi?;Konflikt;Nowa architektura;Usunięcie ekranu
-Jailbreak;Pakiety od środka;Konflikty;;wybor;Jak ułatwić diagnozę?;Zmieniać jedną rzecz naraz;Instalować po dziesięć;Ukrywać ostrzeżenia
-Jailbreak;Pakiety od środka;APT i dpkg;APT rozwiązuje zależności i korzysta z indeksów. dpkg obsługuje lokalne pakiety DEB i rejestruje ich stan. Interfejs graficzny upraszcza te zadania.;wybor;Co rozwiązuje zależności?;APT;PNG;WKWebView
-Jailbreak;Pakiety od środka;APT i dpkg;;wybor;Co rejestruje stan pakietu?;dpkg;Safari;FaceTime
-Jailbreak;Pakiety od środka;APT i dpkg;;wybor;Skąd APT zna dostępne wersje?;Z indeksów;Z nazwy urządzenia;Z ekranu blokady
-Jailbreak;Pakiety od środka;Sprawdzian · Pakiety od środka;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;W czym szukać Payload?;IPA;DEB;PNG
-Jailbreak;Pakiety od środka;Sprawdzian · Pakiety od środka;;wybor;Które pole opisuje wymagania?;Depends;Author;Name
-Jailbreak;Pakiety od środka;Sprawdzian · Pakiety od środka;;wybor;Jakie pole ostrzega o kolizji?;Conflicts;Version;Description
-Jailbreak;Pakiety od środka;Sprawdzian · Pakiety od środka;;wybor;Co rozwiązuje zależności?;APT;PNG;WKWebView
-Jailbreak;Pakiety od środka;Sprawdzian · Pakiety od środka;;wybor;Czy zmiana rozszerzenia konwertuje plik?;Nie;Tak;Tylko w Safari
-Jailbreak;Pakiety od środka;Sprawdzian · Pakiety od środka;;wybor;Brakuje wymaganej biblioteki. Co sprawdzić?;Dostępność zgodnej wersji;Kolor ikony;Datę zdjęcia
-Jailbreak;Pakiety od środka;Sprawdzian · Pakiety od środka;;wybor;Jak ułatwić diagnozę?;Zmieniać jedną rzecz naraz;Instalować po dziesięć;Ukrywać ostrzeżenia
-Jailbreak;Pakiety od środka;Sprawdzian · Pakiety od środka;;wybor;Skąd APT zna dostępne wersje?;Z indeksów;Z nazwy urządzenia;Z ekranu blokady
-Jailbreak;Pakiety od środka;Praktyka · Zależność w praktyce;Pakiet Alfa wymaga biblioteki Beta w wersji 3 lub wyższej. Masz wersję 2. Warunek zapisano w Depends, a niezgodności w Conflicts.;kolejnosc;Ułóż regułę;Najpierw sprawdź wymagania pakietu;;
-Jailbreak;Pakiety od środka;Praktyka · Zależność w praktyce;;wpisz;Wpisz najniższą zgodną wersję Bety;3;;
-Jailbreak;Pakiety od środka;Praktyka · Zależność w praktyce;;wpisz;Które pole zawiera to wymaganie?;Depends;;
-Jailbreak;Środowiska i dodatki;Rootful;Klasyczne środowiska rootful pozwalają modyfikować główny system plików. Jest to osobna cecha od zachowania po restarcie.;wybor;Co opisuje rootful?;Dostęp do systemu plików;Typ restartu;Wersję ekranu
-Jailbreak;Środowiska i dodatki;Rootful;;wybor;Czy rootful przesądza o untethered?;Nie;Tak;Tylko na iPhonie
-Jailbreak;Środowiska i dodatki;Rootful;;wybor;Co opisuje powrót po restarcie?;Typ tethered lub untethered;Nazwa DEB;Kolor ikony
-Jailbreak;Środowiska i dodatki;Rootless;W wielu środowiskach rootless pliki dodatków są dostępne przez /var/jb. Dodatki muszą obsługiwać ten układ. Rootless może nadal pozwalać na uprawnienia administratora.;wybor;Typowa ścieżka rootless?;∕var∕jb;∕Photos;∕Music
-Jailbreak;Środowiska i dodatki;Rootless;;wybor;Co sprawdzić przed instalacją?;Wariant pakietu;Jasność;Orientację
-Jailbreak;Środowiska i dodatki;Rootless;;wybor;Czy rootless wyklucza uprawnienia administratora?;Nie;Tak;Zawsze na tablecie
-Jailbreak;Środowiska i dodatki;Wstrzykiwanie dodatków;Mechanizm ładowania tweaków do procesów pozwala zmieniać ich zachowanie. Filtr określa, w których procesach dodatek ma się załadować.;wybor;Co ogranicza zasięg dodatku?;Filtr procesów;Kolor ikony;Kabel
-Jailbreak;Środowiska i dodatki;Wstrzykiwanie dodatków;;wybor;Tweak działa tylko w jednej aplikacji. Co sprawdzić?;Proces docelowy;Poziom głośności;Rozmiar zdjęć
-Jailbreak;Środowiska i dodatki;Wstrzykiwanie dodatków;;wybor;Co może zmienić tweak?;Zachowanie procesu;Liczbę rdzeni;Szerokość obudowy
-Jailbreak;Środowiska i dodatki;Gdzie jest ikona?;Biblioteki zwykle nie mają ikon. Panel ustawień może wymagać PreferenceLoader. Osobna aplikacja, panel i biblioteka to trzy różne formy pakietu.;wybor;Co często nie ma ikony?;Biblioteka;Aplikacja kalkulatora;Aplikacja aparatu
-Jailbreak;Środowiska i dodatki;Gdzie jest ikona?;;wybor;Gdzie szukać panelu?;W Ustawieniach;W Zdjęciach;W Kontaktach
-Jailbreak;Środowiska i dodatki;Gdzie jest ikona?;;wybor;Co może być potrzebne dla panelu?;PreferenceLoader;Nowa karta SIM;Zewnętrzny ekran
-Jailbreak;Środowiska i dodatki;Sprawdzian · Środowiska i dodatki;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Co opisuje rootful?;Dostęp do systemu plików;Typ restartu;Wersję ekranu
-Jailbreak;Środowiska i dodatki;Sprawdzian · Środowiska i dodatki;;wybor;Typowa ścieżka rootless?;∕var∕jb;∕Photos;∕Music
-Jailbreak;Środowiska i dodatki;Sprawdzian · Środowiska i dodatki;;wybor;Co ogranicza zasięg dodatku?;Filtr procesów;Kolor ikony;Kabel
-Jailbreak;Środowiska i dodatki;Sprawdzian · Środowiska i dodatki;;wybor;Co często nie ma ikony?;Biblioteka;Aplikacja kalkulatora;Aplikacja aparatu
-Jailbreak;Środowiska i dodatki;Sprawdzian · Środowiska i dodatki;;wybor;Co opisuje powrót po restarcie?;Typ tethered lub untethered;Nazwa DEB;Kolor ikony
-Jailbreak;Środowiska i dodatki;Sprawdzian · Środowiska i dodatki;;wybor;Czy rootless wyklucza uprawnienia administratora?;Nie;Tak;Zawsze na tablecie
-Jailbreak;Środowiska i dodatki;Sprawdzian · Środowiska i dodatki;;wybor;Co może zmienić tweak?;Zachowanie procesu;Liczbę rdzeni;Szerokość obudowy
-Jailbreak;Środowiska i dodatki;Sprawdzian · Środowiska i dodatki;;wybor;Co może być potrzebne dla panelu?;PreferenceLoader;Nowa karta SIM;Zewnętrzny ekran
-Jailbreak;Środowiska i dodatki;Praktyka · Brak ikony;Pakiet jest panelem preferencji, więc szukaj go w Ustawieniach. Sprawdź jego wymagania, np. PreferenceLoader, oraz wariant rootless dla układu z /var/jb.;kolejnosc;Ułóż wskazówkę;Poszukaj panelu w Ustawieniach;;
-Jailbreak;Środowiska i dodatki;Praktyka · Brak ikony;;wpisz;Jak nazywa się wspomniany dodatek do obsługi paneli?;PreferenceLoader;;
-Jailbreak;Środowiska i dodatki;Praktyka · Brak ikony;;wpisz;Podaj typ środowiska z katalogiem /var/jb;rootless;;
-Jailbreak;Laboratorium awarii;Tryb awaryjny;Niektóre środowiska po awarii SpringBoard wyłączają dodatki w trybie Safe Mode. Zapisz ostatnią zmianę i sprawdź działanie bez podejrzanego dodatku.;wybor;Co może wyłączyć Safe Mode?;Tweaki;Ekran na stałe;Konto właściciela
-Jailbreak;Laboratorium awarii;Tryb awaryjny;;wybor;Od czego zacząć diagnozę?;Ostatniej zmiany;Losowego pakietu;Kasowania zdjęć
-Jailbreak;Laboratorium awarii;Tryb awaryjny;;wybor;Co sprawdzić po wyłączeniu dodatku?;Czy problem wraca;Kolor kabla;Datę zakupu
-Jailbreak;Laboratorium awarii;Raport awarii;W raporcie znajdź nazwę procesu, czas i rodzaj wyjątku. Sama obecność biblioteki na liście wczytanych obrazów nie dowodzi winy.;wybor;Co porównać z momentem awarii?;Czas raportu;Model ładowarki;Rozmiar ikony
-Jailbreak;Laboratorium awarii;Raport awarii;;wybor;Który wpis wskazuje program?;Process;Color;Wallpaper
-Jailbreak;Laboratorium awarii;Raport awarii;;wybor;Biblioteka jest na liście. Czy to dowód winy?;Nie;Tak;Zawsze po aktualizacji
-Jailbreak;Laboratorium awarii;Presja pamięci;RAM służy uruchomionym programom. Pamięć masowa przechowuje pliki. Raport JetsamEvent może wskazać usunięcie procesu z pamięci pod presją zasobów.;wybor;Co zajmuje otwarta gra?;RAM;Nowy procesor;Kartę SIM
-Jailbreak;Laboratorium awarii;Presja pamięci;;wybor;Co sprawdzić przy JetsamEvent?;Zużycie pamięci;Adres repo;Kolor panelu
-Jailbreak;Laboratorium awarii;Presja pamięci;;wybor;Czy usunięcie zdjęć zwiększa fizyczny RAM?;Nie;Tak;Po restarcie
-Jailbreak;Laboratorium awarii;Pętla startowa;Powtarzające się logo podczas startu może oznaczać bootloop. Odróżnij go od awarii jednej aplikacji. Odtworzenie systemu może usunąć dane.;wybor;Co sugeruje cykliczne logo przy rozruchu?;Bootloop;Błąd pisowni;Brak tapety
-Jailbreak;Laboratorium awarii;Pętla startowa;;wybor;Zamyka się jedna gra, pulpit działa. Co badać?;Aplikację;Pełny rozruch;Ekran
-Jailbreak;Laboratorium awarii;Pętla startowa;;wybor;Co może usunąć dane?;Odtworzenie systemu;Odczyt raportu;Sprawdzenie modelu
-Jailbreak;Laboratorium awarii;Sprawdzian · Laboratorium awarii;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Co może wyłączyć Safe Mode?;Tweaki;Ekran na stałe;Konto właściciela
-Jailbreak;Laboratorium awarii;Sprawdzian · Laboratorium awarii;;wybor;Co porównać z momentem awarii?;Czas raportu;Model ładowarki;Rozmiar ikony
-Jailbreak;Laboratorium awarii;Sprawdzian · Laboratorium awarii;;wybor;Co zajmuje otwarta gra?;RAM;Nowy procesor;Kartę SIM
-Jailbreak;Laboratorium awarii;Sprawdzian · Laboratorium awarii;;wybor;Co sugeruje cykliczne logo przy rozruchu?;Bootloop;Błąd pisowni;Brak tapety
-Jailbreak;Laboratorium awarii;Sprawdzian · Laboratorium awarii;;wybor;Co sprawdzić po wyłączeniu dodatku?;Czy problem wraca;Kolor kabla;Datę zakupu
-Jailbreak;Laboratorium awarii;Sprawdzian · Laboratorium awarii;;wybor;Biblioteka jest na liście. Czy to dowód winy?;Nie;Tak;Zawsze po aktualizacji
-Jailbreak;Laboratorium awarii;Sprawdzian · Laboratorium awarii;;wybor;Czy usunięcie zdjęć zwiększa fizyczny RAM?;Nie;Tak;Po restarcie
-Jailbreak;Laboratorium awarii;Sprawdzian · Laboratorium awarii;;wybor;Co może usunąć dane?;Odtworzenie systemu;Odczyt raportu;Sprawdzenie modelu
-Jailbreak;Laboratorium awarii;Praktyka · Analiza raportu;Zapisz czas awarii. Dopasuj raport, a następnie odczytaj pole Process. W tym przykładzie widnieje w nim SpringBoard. Przy presji pamięci szukaj też JetsamEvent.;kolejnosc;Ułóż plan analizy;Zapisz czas → znajdź raport → odczytaj proces;;
-Jailbreak;Laboratorium awarii;Praktyka · Analiza raportu;;wpisz;Wpisz nazwę procesu z przykładu;SpringBoard;;
-Jailbreak;Laboratorium awarii;Praktyka · Analiza raportu;;wpisz;Podaj nazwę raportu związanego z presją pamięci;JetsamEvent;;
-Jailbreak;Sieć i stare aplikacje;Błąd 404;Serwer odpowiedział, ale wskazany zasób jest niedostępny pod tym adresem. Stary klient może pytać o wycofaną ścieżkę logowania.;wybor;Co wskazuje 404?;Brak zasobu pod adresem;Zły procesor;Pełny RAM
-Jailbreak;Sieć i stare aplikacje;Błąd 404;;wybor;Co mogło zniknąć?;Stary adres API;Procesor;Pamięć fizyczna
-Jailbreak;Sieć i stare aplikacje;Błąd 404;;wybor;Czy ponowna instalacja przywróci usunięty serwer?;Nie;Tak;Po respringu
-Jailbreak;Sieć i stare aplikacje;TLS i data;Certyfikat ma okres ważności. Sprawdź datę i godzinę urządzenia. Stary system może też nie obsługiwać wymagań serwera. Nie ignoruj ostrzeżeń o certyfikacie.;wybor;Co sprawdzić najpierw?;Datę i czas;Wielkość czcionki;Ikonę
-Jailbreak;Sieć i stare aplikacje;TLS i data;;wybor;O czym ostrzega błąd certyfikatu?;Problemie z zaufaniem;Zbyt dużym ekranie;Złym motywie
-Jailbreak;Sieć i stare aplikacje;TLS i data;;wybor;Co zrobić z logowaniem przy ostrzeżeniu?;Przerwać;Wpisać hasło;Zignorować
-Jailbreak;Sieć i stare aplikacje;DNS i połączenie;DNS tłumaczy nazwę hosta na adres. Jeśli zawodzą wszystkie strony, sprawdź połączenie. Jeśli tylko jedna, porównaj jej działanie na innym sprzęcie.;wybor;Co tłumaczy nazwę hosta?;DNS;IPA;DEB
-Jailbreak;Sieć i stare aplikacje;DNS i połączenie;;wybor;Nic się nie otwiera. Co sprawdzić?;Sieć;Motyw;Typ procesora
-Jailbreak;Sieć i stare aplikacje;DNS i połączenie;;wybor;Jedna strona nie działa. Jaki test wykonać?;Otworzyć ją na innym urządzeniu;Usunąć wszystkie źródła;Skasować konto
-Jailbreak;Sieć i stare aplikacje;Nauka offline;Klient sieciowy zależy od serwera. Lekcje dołączone do aplikacji mogą działać bez sieci. Lokalny zapis postępów może zniknąć po usunięciu programu.;wybor;Co działa bez serwera?;Wbudowane lekcje;Nowa synchronizacja;Logowanie online
-Jailbreak;Sieć i stare aplikacje;Nauka offline;;wybor;Co grozi przy usunięciu aplikacji?;Utrata lokalnego postępu;Wymiana CPU;Uszkodzenie kabla
-Jailbreak;Sieć i stare aplikacje;Nauka offline;;wybor;Jak sprawdzić niezależność od sieci?;Wyłączyć Wi-Fi i dane;Zmienić język;Włączyć Bluetooth
-Jailbreak;Sieć i stare aplikacje;Sprawdzian · Sieć i stare aplikacje;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Co wskazuje 404?;Brak zasobu pod adresem;Zły procesor;Pełny RAM
-Jailbreak;Sieć i stare aplikacje;Sprawdzian · Sieć i stare aplikacje;;wybor;Co sprawdzić najpierw?;Datę i czas;Wielkość czcionki;Ikonę
-Jailbreak;Sieć i stare aplikacje;Sprawdzian · Sieć i stare aplikacje;;wybor;Co tłumaczy nazwę hosta?;DNS;IPA;DEB
-Jailbreak;Sieć i stare aplikacje;Sprawdzian · Sieć i stare aplikacje;;wybor;Co działa bez serwera?;Wbudowane lekcje;Nowa synchronizacja;Logowanie online
-Jailbreak;Sieć i stare aplikacje;Sprawdzian · Sieć i stare aplikacje;;wybor;Czy ponowna instalacja przywróci usunięty serwer?;Nie;Tak;Po respringu
-Jailbreak;Sieć i stare aplikacje;Sprawdzian · Sieć i stare aplikacje;;wybor;Co zrobić z logowaniem przy ostrzeżeniu?;Przerwać;Wpisać hasło;Zignorować
-Jailbreak;Sieć i stare aplikacje;Sprawdzian · Sieć i stare aplikacje;;wybor;Jedna strona nie działa. Jaki test wykonać?;Otworzyć ją na innym urządzeniu;Usunąć wszystkie źródła;Skasować konto
-Jailbreak;Sieć i stare aplikacje;Sprawdzian · Sieć i stare aplikacje;;wybor;Jak sprawdzić niezależność od sieci?;Wyłączyć Wi-Fi i dane;Zmienić język;Włączyć Bluetooth
-Jailbreak;Sieć i stare aplikacje;Praktyka · Stary klient;Logowanie zwraca HTTP 404. Serwer odpowiedział, ale pod danym adresem nie udostępnia zasobu. Zanotuj kod, porównaj wynik na nowym kliencie i sprawdź wsparcie starej wersji. Nazwy hostów tłumaczy DNS.;kolejnosc;Ułóż plan sprawdzenia;Zapisz kod → porównaj klientów → sprawdź wsparcie;;
-Jailbreak;Sieć i stare aplikacje;Praktyka · Stary klient;;wpisz;Jaki kod zwrócił serwer?;404;;
-Jailbreak;Sieć i stare aplikacje;Praktyka · Stary klient;;wpisz;Która usługa tłumaczy nazwę hosta na adres?;DNS;;
-Jailbreak;Nowe iOS i instalacja;Rootless i roothide;Od iOS 15 jailbreaki zwykle nie zmieniają partycji systemowej. Rootless instaluje pakiety w ∕var∕jb i używa architektury iphoneos-arm64. Roothide ukrywa ten katalog pod losową nazwą i używa architektury iphoneos-arm64e.;wybor;Architektura pakietów rootless?;iphoneos-arm64;iphoneos-arm;i386
-Jailbreak;Nowe iOS i instalacja;Rootless i roothide;;wybor;Gdzie rootless trzyma pakiety?;∕var∕jb;∕System;∕Photos
-Jailbreak;Nowe iOS i instalacja;Rootless i roothide;;wybor;Który typ ukrywa katalog pod losową nazwą?;Roothide;Rootful;Untethered
-Jailbreak;Nowe iOS i instalacja;TrollStore;TrollStore wykorzystuje błąd w CoreTrust i instaluje aplikacje na stałe bez jailbreaku, a ich podpis nie wygasa. Działa tylko na wybranych wersjach, m.in. iOS 14.0–16.6.1 i 17.0. Przyjmuje pliki .tipa i .ipa.;wybor;Czy TrollStore wymaga jailbreaku?;Nie;Tak;Tylko na iPadzie
-Jailbreak;Nowe iOS i instalacja;TrollStore;;wybor;Typowe rozszerzenie dla TrollStore?;.tipa;.deb;.zip
-Jailbreak;Nowe iOS i instalacja;TrollStore;;wybor;Co wykorzystuje TrollStore?;Błąd w CoreTrust;Kabel USB;Kartę SIM
-Jailbreak;Nowe iOS i instalacja;Podpisywanie aplikacji;Bez jailbreaku plik IPA musi mieć ważny podpis. KSign, ESign i Feather podpisują go na urządzeniu certyfikatem użytkownika. AltStore i SideStore używają darmowego Apple ID, a taki podpis wygasa po 7 dniach.;wybor;Po ilu dniach wygasa podpis z darmowego Apple ID?;7;30;365
-Jailbreak;Nowe iOS i instalacja;Podpisywanie aplikacji;;wybor;Co podpisuje IPA na urządzeniu?;KSign;Cydia;dpkg
-Jailbreak;Nowe iOS i instalacja;Podpisywanie aplikacji;;wybor;Czego potrzebuje AltStore?;Apple ID;Jailbreaku;Wariantu rootless
-Jailbreak;Nowe iOS i instalacja;Dwa rodzaje źródeł;Cydia, Sileo i Zebra czytają repozytorium APT z plikami Packages i Release. KSign, ESign i AltStore czytają źródło JSON z listą aplikacji i adresami IPA. Oba nazywa się repo, ale formaty są różne.;wybor;Co czyta Sileo?;Plik Packages;Źródło JSON aplikacji;Kopię iCloud
-Jailbreak;Nowe iOS i instalacja;Dwa rodzaje źródeł;;wybor;Co czyta KSign?;Źródło JSON;Plik Packages;Raport awarii
-Jailbreak;Nowe iOS i instalacja;Dwa rodzaje źródeł;;wybor;Które pole wskazuje plik IPA?;downloadURL;Depends;Conflicts
-Jailbreak;Nowe iOS i instalacja;Sprawdzian · Nowe iOS i instalacja;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Architektura pakietów rootless?;iphoneos-arm64;iphoneos-arm;i386
-Jailbreak;Nowe iOS i instalacja;Sprawdzian · Nowe iOS i instalacja;;wybor;Czy TrollStore wymaga jailbreaku?;Nie;Tak;Tylko na iPadzie
-Jailbreak;Nowe iOS i instalacja;Sprawdzian · Nowe iOS i instalacja;;wybor;Po ilu dniach wygasa podpis z darmowego Apple ID?;7;30;365
-Jailbreak;Nowe iOS i instalacja;Sprawdzian · Nowe iOS i instalacja;;wybor;Co czyta Sileo?;Plik Packages;Źródło JSON aplikacji;Kopię iCloud
-Jailbreak;Nowe iOS i instalacja;Sprawdzian · Nowe iOS i instalacja;;wybor;Który typ ukrywa katalog pod losową nazwą?;Roothide;Rootful;Untethered
-Jailbreak;Nowe iOS i instalacja;Sprawdzian · Nowe iOS i instalacja;;wybor;Co wykorzystuje TrollStore?;Błąd w CoreTrust;Kabel USB;Kartę SIM
-Jailbreak;Nowe iOS i instalacja;Sprawdzian · Nowe iOS i instalacja;;wybor;Czego potrzebuje AltStore?;Apple ID;Jailbreaku;Wariantu rootless
-Jailbreak;Nowe iOS i instalacja;Sprawdzian · Nowe iOS i instalacja;;wybor;Które pole wskazuje plik IPA?;downloadURL;Depends;Conflicts
-Jailbreak;Nowe iOS i instalacja;Praktyka · Wybierz wariant;Masz iPhone'a XR z iOS 16.5 i Dopamine. To jailbreak rootless, więc szukasz pakietu z architekturą iphoneos-arm64, który instaluje się w ∕var∕jb. Na iPadzie z TrollStore wybrałbyś plik .tipa.;kolejnosc;Ułóż regułę wyboru;Najpierw sprawdź typ jailbreaku;;
-Jailbreak;Nowe iOS i instalacja;Praktyka · Wybierz wariant;;wpisz;Wpisz architekturę pakietu dla Dopamine;iphoneos-arm64;;
-Jailbreak;Nowe iOS i instalacja;Praktyka · Wybierz wariant;;wpisz;Wpisz rozszerzenie pliku dla TrollStore bez kropki;tipa;;
+Angielski;Zdrowie i samopoczucie;U lekarza;"Hurt znaczy boleć: my throat hurts to boli mnie gardło. I have a headache mówimy o bólu głowy. Twice a day znaczy dwa razy dziennie.
+I have a headache — Boli mnie głowa
+My throat hurts — Boli mnie gardło
+I feel dizzy — Kręci mi się w głowie
+How long have you been ill? — Od jak dawna jesteś chory?
+Take this twice a day — Bierz to dwa razy dziennie";wybor;I have a headache;Boli mnie głowa;Boli mnie gardło;Kręci mi się w głowie
+Angielski;Zdrowie i samopoczucie;U lekarza;;kolejnosc;Boli mnie gardło;My throat hurts;;
+Angielski;Zdrowie i samopoczucie;U lekarza;;wpisz;Kręci mi się w głowie;I feel dizzy;;
+Angielski;Zdrowie i samopoczucie;U lekarza;;kolejnosc;Od jak dawna jesteś chory?;How long have you been ill?;;
+Angielski;Zdrowie i samopoczucie;U lekarza;;wybor;Take this twice a day;Bierz to dwa razy dziennie;Boli mnie głowa;Boli mnie gardło
+Angielski;Zdrowie i samopoczucie;W aptece;"Prescription to recepta, a side effects to skutki uboczne. After meals znaczy po posiłku, a cool place to chłodne miejsce.
+I need something for a cold — Potrzebuję czegoś na przeziębienie
+Do I need a prescription? — Czy potrzebuję recepty?
+Are there any side effects? — Czy są jakieś skutki uboczne?
+Take one tablet after meals — Weź jedną tabletkę po posiłku
+Keep it in a cool place — Przechowuj w chłodnym miejscu";wybor;I need something for a cold;Potrzebuję czegoś na przeziębienie;Czy potrzebuję recepty?;Czy są jakieś skutki uboczne?
+Angielski;Zdrowie i samopoczucie;W aptece;;kolejnosc;Czy potrzebuję recepty?;Do I need a prescription?;;
+Angielski;Zdrowie i samopoczucie;W aptece;;wpisz;Czy są jakieś skutki uboczne?;Are there any side effects?;;
+Angielski;Zdrowie i samopoczucie;W aptece;;kolejnosc;Weź jedną tabletkę po posiłku;Take one tablet after meals;;
+Angielski;Zdrowie i samopoczucie;W aptece;;wybor;Keep it in a cool place;Przechowuj w chłodnym miejscu;Potrzebuję czegoś na przeziębienie;Czy potrzebuję recepty?
+Angielski;Zdrowie i samopoczucie;Sport i ruch;"Go running znaczy biegać. Play volleyball mówimy o grze w siatkówkę. Stretch to rozciągać się, a tired znaczy zmęczony.
+I go running every morning — Biegam każdego ranka
+She plays volleyball at school — Ona gra w siatkówkę w szkole
+We walked ten kilometres — Przeszliśmy dziesięć kilometrów
+Stretch before you exercise — Rozciągnij się przed ćwiczeniami
+My legs are tired — Moje nogi są zmęczone";wybor;I go running every morning;Biegam każdego ranka;Ona gra w siatkówkę w szkole;Przeszliśmy dziesięć kilometrów
+Angielski;Zdrowie i samopoczucie;Sport i ruch;;kolejnosc;Ona gra w siatkówkę w szkole;She plays volleyball at school;;
+Angielski;Zdrowie i samopoczucie;Sport i ruch;;wpisz;Przeszliśmy dziesięć kilometrów;We walked ten kilometres;;
+Angielski;Zdrowie i samopoczucie;Sport i ruch;;kolejnosc;Rozciągnij się przed ćwiczeniami;Stretch before you exercise;;
+Angielski;Zdrowie i samopoczucie;Sport i ruch;;wybor;My legs are tired;Moje nogi są zmęczone;Biegam każdego ranka;Ona gra w siatkówkę w szkole
+Angielski;Zdrowie i samopoczucie;Samopoczucie;"Much better znaczy dużo lepiej. Look worried to wyglądać na zmartwionego. Plenty of znaczy dużo, tak jak a lot of.
+I feel much better today — Czuję się dziś dużo lepiej
+You look worried — Wyglądasz na zmartwionego
+I didn't sleep well — Nie spałem dobrze
+Try to relax — Spróbuj się zrelaksować
+Drink plenty of water — Pij dużo wody";wybor;I feel much better today;Czuję się dziś dużo lepiej;Wyglądasz na zmartwionego;Nie spałem dobrze
+Angielski;Zdrowie i samopoczucie;Samopoczucie;;kolejnosc;Wyglądasz na zmartwionego;You look worried;;
+Angielski;Zdrowie i samopoczucie;Samopoczucie;;wpisz;Nie spałem dobrze;I didn't sleep well;;
+Angielski;Zdrowie i samopoczucie;Samopoczucie;;kolejnosc;Spróbuj się zrelaksować;Try to relax;;
+Angielski;Zdrowie i samopoczucie;Samopoczucie;;wybor;Drink plenty of water;Pij dużo wody;Czuję się dziś dużo lepiej;Wyglądasz na zmartwionego
+Angielski;Zdrowie i samopoczucie;Sprawdzian · Zdrowie i samopoczucie;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;I feel dizzy;Kręci mi się w głowie;Weź jedną tabletkę po posiłku;Moje nogi są zmęczone
+Angielski;Zdrowie i samopoczucie;Sprawdzian · Zdrowie i samopoczucie;;kolejnosc;Weź jedną tabletkę po posiłku;Take one tablet after meals;;
+Angielski;Zdrowie i samopoczucie;Sprawdzian · Zdrowie i samopoczucie;;wpisz;Moje nogi są zmęczone;My legs are tired;;
+Angielski;Zdrowie i samopoczucie;Sprawdzian · Zdrowie i samopoczucie;;kolejnosc;Czuję się dziś dużo lepiej;I feel much better today;;
+Angielski;Zdrowie i samopoczucie;Sprawdzian · Zdrowie i samopoczucie;;wybor;Take this twice a day;Bierz to dwa razy dziennie;Kręci mi się w głowie;Weź jedną tabletkę po posiłku
+Angielski;Zdrowie i samopoczucie;Sprawdzian · Zdrowie i samopoczucie;;wybor;I need something for a cold;Potrzebuję czegoś na przeziębienie;Kręci mi się w głowie;Weź jedną tabletkę po posiłku
+Angielski;Zdrowie i samopoczucie;Sprawdzian · Zdrowie i samopoczucie;;kolejnosc;Ona gra w siatkówkę w szkole;She plays volleyball at school;;
+Angielski;Zdrowie i samopoczucie;Sprawdzian · Zdrowie i samopoczucie;;wpisz;Nie spałem dobrze;I didn't sleep well;;
+Angielski;Praca i technologia;W biurze;"Meeting to spotkanie, a printer to drukarka. Call back znaczy oddzwonić. Business trip to podróż służbowa.
+I have a meeting at ten — Mam spotkanie o dziesiątej
+Can you send me the file? — Czy możesz mi wysłać plik?
+The printer isn't working — Drukarka nie działa
+I'll call you back later — Oddzwonię później
+She is on a business trip — Ona jest w podróży służbowej";wybor;I have a meeting at ten;Mam spotkanie o dziesiątej;Czy możesz mi wysłać plik?;Drukarka nie działa
+Angielski;Praca i technologia;W biurze;;kolejnosc;Czy możesz mi wysłać plik?;Can you send me the file?;;
+Angielski;Praca i technologia;W biurze;;wpisz;Drukarka nie działa;The printer isn't working;;
+Angielski;Praca i technologia;W biurze;;kolejnosc;Oddzwonię później;I'll call you back later;;
+Angielski;Praca i technologia;W biurze;;wybor;She is on a business trip;Ona jest w podróży służbowej;Mam spotkanie o dziesiątej;Czy możesz mi wysłać plik?
+Angielski;Praca i technologia;Telefon i komputer;"Battery to bateria, a password to hasło. Keeps crashing znaczy ciągle się zawiesza. Update to aktualizacja.
+My battery is low — Mam słabą baterię
+I forgot my password — Zapomniałem hasła
+Restart the computer — Uruchom ponownie komputer
+The app keeps crashing — Aplikacja ciągle się zawiesza
+Download the latest update — Pobierz najnowszą aktualizację";wybor;My battery is low;Mam słabą baterię;Zapomniałem hasła;Uruchom ponownie komputer
+Angielski;Praca i technologia;Telefon i komputer;;kolejnosc;Zapomniałem hasła;I forgot my password;;
+Angielski;Praca i technologia;Telefon i komputer;;wpisz;Uruchom ponownie komputer;Restart the computer;;
+Angielski;Praca i technologia;Telefon i komputer;;kolejnosc;Aplikacja ciągle się zawiesza;The app keeps crashing;;
+Angielski;Praca i technologia;Telefon i komputer;;wybor;Download the latest update;Pobierz najnowszą aktualizację;Mam słabą baterię;Zapomniałem hasła
+Angielski;Praca i technologia;Szukanie pracy;"Experience to doświadczenie. Part time znaczy na część etatu. When can you start? to typowe pytanie na rozmowie o pracę.
+I'm looking for a job — Szukam pracy
+I have two years of experience — Mam dwa lata doświadczenia
+When can you start? — Kiedy możesz zacząć?
+I work part time — Pracuję na pół etatu
+The salary is good — Pensja jest dobra";wybor;I'm looking for a job;Szukam pracy;Mam dwa lata doświadczenia;Kiedy możesz zacząć?
+Angielski;Praca i technologia;Szukanie pracy;;kolejnosc;Mam dwa lata doświadczenia;I have two years of experience;;
+Angielski;Praca i technologia;Szukanie pracy;;wpisz;Kiedy możesz zacząć?;When can you start?;;
+Angielski;Praca i technologia;Szukanie pracy;;kolejnosc;Pracuję na pół etatu;I work part time;;
+Angielski;Praca i technologia;Szukanie pracy;;wybor;The salary is good;Pensja jest dobra;Szukam pracy;Mam dwa lata doświadczenia
+Angielski;Praca i technologia;Wiadomości;"Attached znaczy w załączniku. Look forward to hearing from you to grzeczne zakończenie e-maila. Reply to odpowiedź.
+Thanks for your message — Dziękuję za wiadomość
+The report is attached — Raport jest w załączniku
+I look forward to hearing from you — Czekam na twoją odpowiedź
+Let me know if you have questions — Daj znać jeśli masz pytania
+Sorry for the late reply — Przepraszam za późną odpowiedź";wybor;Thanks for your message;Dziękuję za wiadomość;Raport jest w załączniku;Czekam na twoją odpowiedź
+Angielski;Praca i technologia;Wiadomości;;kolejnosc;Raport jest w załączniku;The report is attached;;
+Angielski;Praca i technologia;Wiadomości;;wpisz;Czekam na twoją odpowiedź;I look forward to hearing from you;;
+Angielski;Praca i technologia;Wiadomości;;kolejnosc;Daj znać jeśli masz pytania;Let me know if you have questions;;
+Angielski;Praca i technologia;Wiadomości;;wybor;Sorry for the late reply;Przepraszam za późną odpowiedź;Dziękuję za wiadomość;Raport jest w załączniku
+Angielski;Praca i technologia;Sprawdzian · Praca i technologia;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;I'll call you back later;Oddzwonię później;Pobierz najnowszą aktualizację;Szukam pracy
+Angielski;Praca i technologia;Sprawdzian · Praca i technologia;;kolejnosc;Pobierz najnowszą aktualizację;Download the latest update;;
+Angielski;Praca i technologia;Sprawdzian · Praca i technologia;;wpisz;Szukam pracy;I'm looking for a job;;
+Angielski;Praca i technologia;Sprawdzian · Praca i technologia;;kolejnosc;Raport jest w załączniku;The report is attached;;
+Angielski;Praca i technologia;Sprawdzian · Praca i technologia;;wybor;I have a meeting at ten;Mam spotkanie o dziesiątej;Oddzwonię później;Pobierz najnowszą aktualizację
+Angielski;Praca i technologia;Sprawdzian · Praca i technologia;;wybor;I forgot my password;Zapomniałem hasła;Oddzwonię później;Pobierz najnowszą aktualizację
+Angielski;Praca i technologia;Sprawdzian · Praca i technologia;;kolejnosc;Kiedy możesz zacząć?;When can you start?;;
+Angielski;Praca i technologia;Sprawdzian · Praca i technologia;;wpisz;Daj znać jeśli masz pytania;Let me know if you have questions;;
+Angielski;Przyroda i pogoda;Pogoda;"Going to snow mówi o tym, co na pewno nastąpi. Foggy znaczy mglisty, a below zero to poniżej zera.
+It's going to snow tomorrow — Jutro będzie padać śnieg
+The sun is shining — Świeci słońce
+It was foggy this morning — Rano była mgła
+Take an umbrella — Weź parasol
+The temperature is below zero — Temperatura jest poniżej zera";wybor;It's going to snow tomorrow;Jutro będzie padać śnieg;Świeci słońce;Rano była mgła
+Angielski;Przyroda i pogoda;Pogoda;;kolejnosc;Świeci słońce;The sun is shining;;
+Angielski;Przyroda i pogoda;Pogoda;;wpisz;Rano była mgła;It was foggy this morning;;
+Angielski;Przyroda i pogoda;Pogoda;;kolejnosc;Weź parasol;Take an umbrella;;
+Angielski;Przyroda i pogoda;Pogoda;;wybor;The temperature is below zero;Temperatura jest poniżej zera;Jutro będzie padać śnieg;Świeci słońce
+Angielski;Przyroda i pogoda;W górach;"Top to szczyt, a trail to oznaczony szlak. Steep znaczy stromy. Deer ma tę samą formę w liczbie pojedynczej i mnogiej.
+The view is amazing — Widok jest niesamowity
+We got to the top — Dotarliśmy na szczyt
+Follow the red trail — Idź czerwonym szlakiem
+The path is steep — Ścieżka jest stroma
+We saw a deer in the forest — Widzieliśmy jelenia w lesie";wybor;The view is amazing;Widok jest niesamowity;Dotarliśmy na szczyt;Idź czerwonym szlakiem
+Angielski;Przyroda i pogoda;W górach;;kolejnosc;Dotarliśmy na szczyt;We got to the top;;
+Angielski;Przyroda i pogoda;W górach;;wpisz;Idź czerwonym szlakiem;Follow the red trail;;
+Angielski;Przyroda i pogoda;W górach;;kolejnosc;Ścieżka jest stroma;The path is steep;;
+Angielski;Przyroda i pogoda;W górach;;wybor;We saw a deer in the forest;Widzieliśmy jelenia w lesie;Widok jest niesamowity;Dotarliśmy na szczyt
+Angielski;Przyroda i pogoda;Zwierzęta;"Nest to gniazdo, a bees to pszczoły. Don't feed znaczy nie karm. All day znaczy przez cały dzień.
+Dogs are loyal animals — Psy to wierne zwierzęta
+The bird built a nest — Ptak zbudował gniazdo
+Bees make honey — Pszczoły robią miód
+Don't feed the ducks — Nie karm kaczek
+Our cat sleeps all day — Nasz kot śpi cały dzień";wybor;Dogs are loyal animals;Psy to wierne zwierzęta;Ptak zbudował gniazdo;Pszczoły robią miód
+Angielski;Przyroda i pogoda;Zwierzęta;;kolejnosc;Ptak zbudował gniazdo;The bird built a nest;;
+Angielski;Przyroda i pogoda;Zwierzęta;;wpisz;Pszczoły robią miód;Bees make honey;;
+Angielski;Przyroda i pogoda;Zwierzęta;;kolejnosc;Nie karm kaczek;Don't feed the ducks;;
+Angielski;Przyroda i pogoda;Zwierzęta;;wybor;Our cat sleeps all day;Nasz kot śpi cały dzień;Psy to wierne zwierzęta;Ptak zbudował gniazdo
+Angielski;Przyroda i pogoda;Ekologia;"Turn off znaczy wyłączyć. Should wyraża radę: powinniśmy. Recycle to oddawać do recyklingu, a plant to sadzić.
+Turn off the lights — Wyłącz światło
+We should save water — Powinniśmy oszczędzać wodę
+Recycle plastic bottles — Segreguj plastikowe butelki
+Plant more trees — Sadź więcej drzew
+Cycling is better than driving — Jazda na rowerze jest lepsza niż jazda autem";wybor;Turn off the lights;Wyłącz światło;Powinniśmy oszczędzać wodę;Segreguj plastikowe butelki
+Angielski;Przyroda i pogoda;Ekologia;;kolejnosc;Powinniśmy oszczędzać wodę;We should save water;;
+Angielski;Przyroda i pogoda;Ekologia;;wpisz;Segreguj plastikowe butelki;Recycle plastic bottles;;
+Angielski;Przyroda i pogoda;Ekologia;;kolejnosc;Sadź więcej drzew;Plant more trees;;
+Angielski;Przyroda i pogoda;Ekologia;;wybor;Cycling is better than driving;Jazda na rowerze jest lepsza niż jazda autem;Wyłącz światło;Powinniśmy oszczędzać wodę
+Angielski;Przyroda i pogoda;Sprawdzian · Przyroda i pogoda;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;The temperature is below zero;Temperatura jest poniżej zera;Widok jest niesamowity;Ptak zbudował gniazdo
+Angielski;Przyroda i pogoda;Sprawdzian · Przyroda i pogoda;;kolejnosc;Widok jest niesamowity;The view is amazing;;
+Angielski;Przyroda i pogoda;Sprawdzian · Przyroda i pogoda;;wpisz;Ptak zbudował gniazdo;The bird built a nest;;
+Angielski;Przyroda i pogoda;Sprawdzian · Przyroda i pogoda;;kolejnosc;Segreguj plastikowe butelki;Recycle plastic bottles;;
+Angielski;Przyroda i pogoda;Sprawdzian · Przyroda i pogoda;;wybor;The sun is shining;Świeci słońce;Temperatura jest poniżej zera;Widok jest niesamowity
+Angielski;Przyroda i pogoda;Sprawdzian · Przyroda i pogoda;;wybor;Follow the red trail;Idź czerwonym szlakiem;Temperatura jest poniżej zera;Widok jest niesamowity
+Angielski;Przyroda i pogoda;Sprawdzian · Przyroda i pogoda;;kolejnosc;Nie karm kaczek;Don't feed the ducks;;
+Angielski;Przyroda i pogoda;Sprawdzian · Przyroda i pogoda;;wpisz;Jazda na rowerze jest lepsza niż jazda autem;Cycling is better than driving;;

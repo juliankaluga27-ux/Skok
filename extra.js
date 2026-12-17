@@ -48,7 +48,10 @@ function importText(){
  }catch(e){msg.textContent=e.message||'Nie udało się zapisać kursu.'}
 }
 function normalize(s){return s.toLowerCase().replace(/[’‘]/g,"'").replace(/[.!?,]/g,'').trim().replace(/\s+/g,' ')}
-function typed(){var el=document.getElementById('entry');if(el.value.trim())feedback(normalize(el.value)==normalize(answerText),escapeText(answerText))}
+function dist(a,b){if(Math.abs(a.length-b.length)>1)return 2;var p=[],i,j;for(j=0;j<=b.length;j++)p[j]=j;for(i=1;i<=a.length;i++){var prev=p[0];p[0]=i;for(j=1;j<=b.length;j++){var keep=p[j];p[j]=Math.min(p[j]+1,p[j-1]+1,prev+(a.charAt(i-1)==b.charAt(j-1)?0:1));prev=keep}}return p[b.length]}
+var typo=false;
+function typed(){var el=document.getElementById('entry');if(!el.value.trim())return;var a=normalize(el.value),b=normalize(answerText);
+ typo=a!=b&&b.length>=4&&dist(a,b)===1;feedback(a==b||typo,escapeText(answerText))}
 function textTask(a){
  var q=a[0];answerText=a[1];mode=a[4]||'wybor';
  if(S.c===1){
@@ -89,7 +92,7 @@ function loadPiano(){
   var p=ctx.decodeAudioData(a.buffer,function(buf){pianoBuf[n]=buf},function(){});if(p&&p.catch)p.catch(function(){})}catch(e){}
  });
 }
-function stopPlay(){clearTimeout(timer);preview=false}
+function stopPlay(){clearTimeout(timer);preview=false;stopRhythm()}
 function play(){
  stopPlay();sound();var b=document.getElementById('listen');if(!ctx){b.textContent='Brak obsługi dźwięku';return}preview=true;var k=0;
  function step(){if(!preview)return;if(k>=Q.length){stopPlay();moveStrip(P,false);b.textContent='▷ Posłuchaj';return}
@@ -101,7 +104,7 @@ function player(){return '<div class="row"><button id="listen" onclick="if(previ
 function playlist(){
  stopPlay();var h=btn('‹ Muzyka','home(0)','bare')+'<h2>Zagraj piosenkę</h2><p>Posłuchaj melodii, a potem zagraj na klawiszach we własnym tempie. Liczy się kolejność dźwięków.</p>';
  var order=[];for(var s=4;s<D[2].length;s++)order.push(s);order.push(3);
- order.forEach(function(i){h+='<div class="card"><h3>'+(i==3?'Oda do radości · fragment':D[2][i][0])+'</h3>'+btn('Zagraj  →','start('+i+','+(i==3?3:4)+')','primary')+btn('Ucz się po fragmencie','start('+i+',0)','choice')+(i==3?'':btn('Zagraj z pamięci','start('+i+',5)','choice'))+'</div>'});show(h)
+ order.forEach(function(i){h+='<div class="card"><h3>'+(i==3?'Oda do radości · fragment':D[2][i][0])+'</h3>'+btn('Zagraj  →','start('+i+','+(i==3?3:4)+')','primary')+btn('♩ W rytmie · na punkty','start('+i+','+(D[2][i][1].length-1)+')','choice')+btn('Ucz się po fragmencie','start('+i+',0)','choice')+(S.best&&S.best[2+'-'+i+'-'+(D[2][i][1].length-1)]!=null?'<p class="rscore">Najlepszy wynik w rytmie: '+S.best[2+'-'+i+'-'+(D[2][i][1].length-1)]+'%</p>':'')+'</div>'});show(h)
 }
 function nextLesson(){var i=I,j=J+1;if(!D[S.c][i][1][j]){i++;j=0}if(D[S.c][i])start(i,j);else home(0)}
 function gap(sentence){
@@ -136,3 +139,51 @@ function freePlay(){
  show(h+'</div>'+btn('Wyczyść','freePlay()','choice'));
 }
 function freeKey(b){sound();tone(b);played.push(notes[b]);if(played.length>16)played.shift();document.getElementById('played').textContent=played.join(' ')}
+// Tryb W rytmie: paski nut jadą do linii, liczy się trafienie we właściwym momencie
+var R=null,PX=60,HIT=0.22,raf=window.requestAnimationFrame||window.webkitRequestAnimationFrame||function(f){return setTimeout(f,16)},unraf=window.cancelAnimationFrame||window.webkitCancelAnimationFrame||clearTimeout;
+function nowT(){return ctx?ctx.currentTime:Date.now()/1000}
+function stopRhythm(){if(!R)return;unraf(R.raf);R.clicks.forEach(function(o){try{o.stop(0)}catch(e){}});R=null}
+function rhythmTask(){
+ stopPlay();
+ var beats={'1':1,'2':2,'4':4,h:.5,d:1.5,q:.5},at=0,items=[],cells='';
+ for(var k=0;k<Q.length;k++){var len=beats[L[3][k]]||1;items.push({n:+Q[k],at:at,len:len,hit:null});
+  cells+='<div class="rnote" id="rn'+k+'" style="left:'+(at*PX)+'px;width:'+Math.max(24,len*PX-6)+'px;bottom:'+(6+(+Q[k])*11)+'px">'+notes[+Q[k]]+'</div>';at+=len}
+ R={items:items,total:at,spb:60/tempo,start:0,next:0,ok:0,raf:0,clicks:[],running:false};
+ var h='<div class="row">'+btn('×','home(0)','bare')+'<b id="rcount">0 / '+items.length+'</b></div><h2>'+(I==3?'Oda do radości':D[2][I][0])+' · w rytmie</h2>'+
+ '<p id="rstat">Tempo '+tempo+' BPM. Dotknij Start, potem odliczanie 4 uderzeń.</p><div class="rlane"><div class="rline"></div><div class="rtrack" id="rtrack">'+cells+'</div></div><div class="keys">';
+ notes.forEach(function(x,b){h+='<button ontouchstart="rkey('+b+',this);event.preventDefault()" onmousedown="rkey('+b+',this)">'+x+'</button>'});
+ [1,2,4,5,6].forEach(function(x){h+='<i class="black" style="left:'+(12.5*x-3.5)+'%"></i>'});
+ show(h+'</div><div id="info">'+btn('▶ Start','rStart()','primary')+'</div>');
+}
+function click(t,strong){if(!ctx)return;var o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=strong?1500:1000;o.connect(g);g.connect(ctx.destination);g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(strong?.18:.07,t+.003);g.gain.exponentialRampToValueAtTime(.0001,t+.06);(o.start?o.start(t):o.noteOn(t));(o.stop?o.stop(t+.08):o.noteOff(t+.08));R.clicks.push(o)}
+function rStart(){
+ if(!R||R.running)return;sound();R.running=true;R.start=nowT()+4*R.spb+.1;
+ for(var b=-4;b<=Math.ceil(R.total);b++)click(R.start+b*R.spb,b<0||b%4===0);
+ document.getElementById('info').innerHTML='';rFrame();
+}
+function rFrame(){
+ if(!R)return;var b=(nowT()-R.start)/R.spb,track=document.getElementById('rtrack'),stat=document.getElementById('rstat');
+ if(track)track.style.transform=track.style.webkitTransform='translateX('+(-b*PX)+'px)';
+ if(b<0){if(stat)stat.textContent='Start za '+Math.ceil(-b)+'…'}else if(stat&&stat.textContent.indexOf('Start')===0)stat.textContent='Graj!';
+ R.items.forEach(function(it,k){if(it.hit===null&&(b-it.at)*R.spb>HIT)judge(k,false,'Za późno')});
+ if(b>R.total+1){rhythmFinish();return}
+ R.raf=raf(rFrame);
+}
+function judge(k,ok,why){var it=R.items[k];it.hit=ok;if(ok)R.ok++;var el=document.getElementById('rn'+k);if(el)el.className='rnote '+(ok?'good':'bad');
+ var done=R.items.filter(function(x){return x.hit!==null}).length,c=document.getElementById('rcount'),stat=document.getElementById('rstat');
+ if(c)c.textContent=R.ok+' / '+R.items.length;if(stat)stat.textContent=why+' · '+Math.round(100*R.ok/done)+'%'}
+function rkey(n,e){
+ sound();tone(n);if(!R||!R.running)return;
+ var b=(nowT()-R.start)/R.spb;
+ for(var k=0;k<R.items.length;k++){var it=R.items[k];if(it.hit!==null)continue;var off=(b-it.at)*R.spb;
+  if(off<-HIT){var stat=document.getElementById('rstat');if(stat)stat.textContent='Za wcześnie';return}
+  if(it.n===n)judge(k,true,Math.abs(off)<.09?'Idealnie':off<0?'Trochę wcześnie':'Trochę późno');else judge(k,false,'Inny klawisz');
+  return}
+}
+function rhythmFinish(){
+ var total=R.items.length,ok=R.ok,pct=Math.round(100*ok/total),key=id(I,J);stopRhythm();locked=true;
+ S.best=S.best||{};var best=Math.max(pct,S.best[key]||0);S.best[key]=best;var pass=pct>=50,x=pass?5+Math.round(pct/10):0;
+ if(pass){S.d[key]=1;delete S.errors[key]}else S.errors[key]=1;S.x+=x;S.days[day(0)]=(S.days[day(0)]||0)+x;save();
+ show('<div class="hero">'+art+'<small>W rytmie</small><h1>'+pct+'%</h1><p>Trafione '+ok+' z '+total+' · najlepszy wynik '+best+'%'+(x?'<br>+'+x+' XP':'')+'</p></div><p>'+(pct>=90?'Świetny rytm!':pass?'Dobrze. Spróbuj zbliżyć się do 100%.':'Do zaliczenia potrzeba 50%. Zwolnij tempo i spróbuj ponownie.')+'</p>'+
+ btn('Spróbuj ponownie','start('+I+','+J+')','primary')+btn('Wróć do piosenek','playlist()','choice'));
+}

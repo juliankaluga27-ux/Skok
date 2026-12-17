@@ -92,9 +92,9 @@ def images():
     banner.save(OUT / 'banner.png')
 
 
-DESCRIPTION = ('Skok to kursy offline: angielski z dyktandami nagranymi głosem US English, '
-               'ukryty kurs o jailbreaku (stuknij logo 7 razy) i nauka gry na pianinie. '
-               'Postęp zapisuje się lokalnie. Własne lekcje dodasz z pliku CSV.')
+DESCRIPTION = ('Skok to kursy offline: angielski z dyktandami czytanymi przez dwóch lektorów US English, '
+               '75 lekcji w trzech modułach, oraz nauka gry na pianinie z trybem W rytmie. '
+               'Postęp zapisuje się w pliku i zostaje po aktualizacji. Własne lekcje dodasz z pliku CSV.')
 
 
 def depiction(identifier, rows, changelog):
@@ -200,7 +200,7 @@ def main():
     notes = changelog.split('\n')[0].lstrip('- ')
     app = {
         'name': 'Skok', 'bundleIdentifier': info['CFBundleIdentifier'], 'developerName': 'Skok',
-        'subtitle': 'Angielski, jailbreak i pianino offline', 'localizedDescription': DESCRIPTION,
+        'subtitle': 'Angielski i pianino offline', 'localizedDescription': DESCRIPTION,
         'iconURL': BASE + 'icon.png', 'tintColor': TINT.lstrip('#'), 'category': 'education',
         'versions': [{'version': info['CFBundleShortVersionString'], 'buildVersion': info['CFBundleVersion'],
                       'date': STAMP, 'localizedDescription': notes, 'downloadURL': ipa_url,
@@ -261,7 +261,7 @@ h1{{margin:4px 0;font-size:24px}}h2{{font-size:17px;margin:0 0 8px}}main{{max-wi
 code{{background:#ecebf7;border-radius:4px;padding:2px 4px;word-break:break-all}}.muted{{color:#6c6890;font-size:13px}}
 table{{border-collapse:collapse;width:100%;font-size:13px}}td,th{{border-top:1px solid #e4e1f5;padding:6px 4px;text-align:left;vertical-align:top}}
 </style></head><body><header><img src="CydiaIcon@2x.png" alt=""><h1>Skok {V} beta</h1>
-<div>Angielski z dyktandami, kurs o jailbreaku i pianino – offline</div><div style="clear:both"></div></header><main>
+<div>Angielski z dyktandami i pianino – offline</div><div style="clear:both"></div></header><main>
 <div class="card"><h2>Menedżer pakietów (jailbreak)</h2>
 <p>Adres repozytorium: <code>{repo}</code></p>
 {link('Cydia', 'cydia://url/https://cydia.saurik.com/api/share#?source=' + repo)}

@@ -76,12 +76,13 @@ function finishJump(){
  placement=false;
  if(passed){
   if(!S.passed[I]){S.x+=20;S.days[day(0)]=(S.days[day(0)]||0)+20}
-  S.passed[I]=true;
+  // zaliczenie rozdziału zalicza też wszystkie wcześniejsze
+  for(var k=0;k<=I;k++)S.passed[k]=true;
   if(D[1][I+1])S.resume=I+1;
   save();
  }
  show('<div class="card '+(passed?'good':'bad')+'"><h2>'+score+' / 10</h2><p>'+
- (passed?'Rozdział zaliczony. Pominięte lekcje pozostają dostępne do ćwiczeń.':'Do zaliczenia potrzeba 8 punktów. Przejrzyj lekcje lub spróbuj ponownie.')+'</p></div>'+
+ (passed?'Rozdział zaliczony'+(I?' razem z wcześniejszymi':'')+'. Pominięte lekcje pozostają dostępne do ćwiczeń.':'Do zaliczenia potrzeba 8 punktów. Przejrzyj lekcje lub spróbuj ponownie.')+'</p></div>'+
  (passed&&D[1][I+1]?btn('Przejdź do następnego rozdziału','start('+(I+1)+',0)','primary'):'')+
  (!passed?btn('Spróbuj ponownie','jumpIntro('+I+')','primary'):'')+btn('Wróć do angielskiego','course(1)','choice'));
 }
@@ -143,4 +144,10 @@ function restore(text){
   try{localStorage.skokCSV=JSON.stringify(data.csv||[])}catch(e){}
   save();location.reload();
  }catch(e){if(msg)msg.textContent=e.message||'Nie udało się wczytać kopii.'}
+}
+var moduleNames=[['Podstawy','Praktyka'],['Start · A1','Codzienność · A2','Swobodne rozmowy · A2+']];
+function moduleCard(c,m){
+ var done=0,total=0;
+ D[c].slice(m*5,m*5+5).forEach(function(u,i){u[1].forEach(function(l,j){total++;if(S.d[c+'-'+(m*5+i)+'-'+j]||(c===1&&S.passed[m*5+i]))done++})});
+ return '<div class="module"><small>Moduł '+(m+1)+'</small><h3>'+((moduleNames[c]||[])[m]||'Moduł '+(m+1))+'</h3><p>'+done+' z '+total+' lekcji</p>'+bar(done,total)+'</div>';
 }

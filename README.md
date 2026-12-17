@@ -1,11 +1,11 @@
-# Skok 3.3 beta
-160 lekcji razem ze sprawdzianami i zadaniami praktycznymi. Angielski ma 60 lekcji i sprawdzianów w 12 rozdziałach. Domyślnie jest to jedyny widoczny kurs.
+# Skok 3.4 beta
+Kurs angielskiego ma 75 lekcji i sprawdzianów w 15 rozdziałach, podzielonych na trzy moduły po 25 lekcji: Start · A1, Codzienność · A2 i Swobodne rozmowy · A2+. Do tego dochodzi 47 lekcji muzyki.
 
 ## Zapis postępu
 Aplikacja na iOS zapisuje postęp, XP i zaimportowane kursy w pliku skok-postep.json w folderze Dokumenty. Plik zostaje po aktualizacji, także po zmianie wariantu paczki. Na iOS 11 i nowszych widać go w aplikacji Pliki w folderze Na moim iPhonie › Skok, a na iOS 9–10 w iTunes w zakładce Udostępnianie plików. Przy instalacji z Cydii lub Sileo plik trafia do /var/mobile/Documents. Odinstalowanie aplikacji z kontenerem usuwa plik, dlatego w Profil › Ustawienia › Kopia postępu możesz zapisać kopię i wczytać ją później, także na innym urządzeniu albo w przeglądarce.
 
 ## Dodawanie materiałów
-Otwórz Moje kursy CSV. Wybierz plik lub wklej tekst wraz z pierwszym wierszem. Kliknij Importuj kursy. W systemie iOS 9 dostępność wyboru pliku zależy od urządzenia. Jeśli okno się nie pojawi, użyj pola tekstowego. Import tworzy osobny kurs i zachowuje wcześniejsze wersje. Skok-przyklad.csv dodaje dwie lekcje hiszpańskiego. Skok-kursy.csv to edytowalna wersja tekstowa angielskiego i jailbreaku. Import tych dwóch kursów jest opcjonalny. Nie zawiera odtwarzacza muzyki ani automatycznego treningu par.
+Otwórz Moje kursy CSV. Wybierz plik lub wklej tekst wraz z pierwszym wierszem. Kliknij Importuj kursy. W systemie iOS 9 dostępność wyboru pliku zależy od urządzenia. Jeśli okno się nie pojawi, użyj pola tekstowego. Import tworzy osobny kurs i zachowuje wcześniejsze wersje. Skok-przyklad.csv dodaje dwie lekcje hiszpańskiego. Skok-kursy.csv to edytowalna wersja tekstowa kursu angielskiego. Import tych dwóch kursów jest opcjonalny. Nie zawiera odtwarzacza muzyki ani automatycznego treningu par.
 Zapisuj jako UTF-8 z przecinkiem lub średnikiem. Zachowaj nagłówek i dziewięć kolumn. Kolejność wierszy ustala kolejność ćwiczeń. Pola z separatorem lub przejściem do nowej linii otocz podwójnymi cudzysłowami. Wewnętrzny cudzysłów zapisz dwukrotnie. Każda lekcja potrzebuje teorii w pierwszym wierszu.
 - wybor wymaga poprawnej odpowiedzi i dwóch różnych błędnych opcji.
 - wpisz porównuje odpowiedź ze wzorem po pominięciu wielkości liter i podstawowej interpunkcji. Synonimy mogą nie zostać uznane.
@@ -19,13 +19,12 @@ Nagrania czytają dwa neuronowe głosy US English z modelu Kokoro (licencja Apac
 - dwa dyktanda: wybierz Odtwórz lub Wolniej i wpisz usłyszane zdanie,
 - Posłuchaj i wybierz znaczenie: zdanie słychać tylko z nagrania, a odpowiedź wybierasz z trzech polskich tłumaczeń.
 
-Nowy rozdział Zakupy i jedzenie obejmuje sklep, kawiarnię, gotowanie i ilości (some, any, how many, how much). Przy testach na przeskoczenie potrzeba 8 z 10 poprawnych odpowiedzi przy jednej próbie na zadanie. Zaliczenie oznacza pominięcie pozostałych lekcji w danym rozdziale, otwiera kolejny i kieruje tam przycisk Kontynuuj. Pominięte lekcje pozostają dostępne do ćwiczeń.
+Moduł 3 obejmuje rozumienie rozmów, zakupy i jedzenie, zdrowie, pracę i technologię oraz przyrodę i pogodę. Przy wpisywaniu odpowiedzi jedna literówka jest uznawana. Aplikacja pokazuje wtedy poprawną pisownię. Dotyczy to odpowiedzi od czterech znaków.
 
-## Ukryte funkcje
-Wybierz Profil, Ustawienia i przełącznik Muzyka · beta. Aby odkryć kurs jailbreaku, dotknij logo Skok 7 razy z rzędu. Kurs można ponownie ukryć w ustawieniach.
+Przy testach na przeskoczenie potrzeba 8 z 10 poprawnych odpowiedzi przy jednej próbie na zadanie. Zaliczenie zalicza ten rozdział i wszystkie wcześniejsze, otwiera kolejny i kieruje tam przycisk Kontynuuj. Pominięte lekcje pozostają dostępne do ćwiczeń.
 
 ## Muzyka · beta
-Włącz w Profil › Ustawienia przełącznik Muzyka · beta. Klawisze grają nagrane próbki pianina. Na iOS dźwięk działa także przy włączonym przełączniku wyciszenia i nie zatrzymuje muzyki z innych aplikacji. Wybierz Zagraj piosenkę albo Wolna gra, gdzie możesz grać bez zadań. Pasek nut przewija się podczas odsłuchu oraz po każdym prawidłowym klawiszu. Tempo dotyczy odsłuchu. Aplikacja sprawdza kolejność białych klawiszy, bez pomiaru rytmu. Melodie pochodzą z dawnych wydań w domenie publicznej lub z tradycji ludowej i są uproszczone do jednej linii w C-dur.
+Włącz w Profil › Ustawienia przełącznik Muzyka · beta. Klawisze grają nagrane próbki pianina. Na iOS dźwięk działa także przy włączonym przełączniku wyciszenia i nie zatrzymuje muzyki z innych aplikacji. Wybierz Zagraj piosenkę albo Wolna gra, gdzie możesz grać bez zadań. Każda piosenka ma lekcję W rytmie: paski nut przesuwają się do zielonej linii, a klawisz trzeba dotknąć, gdy pasek jej dotknie. Metronom odlicza 4 uderzenia. Trafienie liczy się w oknie 0,22 sekundy, a na końcu aplikacja pokazuje procent poprawności i najlepszy wynik. Do zaliczenia potrzeba 50%. Pasek nut przewija się podczas odsłuchu oraz po każdym prawidłowym klawiszu. Tempo dotyczy odsłuchu. W pozostałych lekcjach liczy się kolejność białych klawiszy. Melodie pochodzą z dawnych wydań w domenie publicznej lub z tradycji ludowej i są uproszczone do jednej linii w C-dur.
 - Frère Jacques, J. B. Weckerlin, Chansons et rondes enfantines, XIX wiek, oznaczenie ostatniego G przeniesione o oktawę.
 - Ah, vous dirai-je, maman, temat KV 265 Mozarta, Breitkopf i Härtel 1878.
 - Oda do radości, fragment finału IX Symfonii Beethovena, Schott 1826.
@@ -78,7 +77,6 @@ Na Linuksie z Pythonem 3 zainstaluj ziglang==0.13.0 i Pillow. Nagrania w katalog
 
 Commit na main z `[cydia-release]` w opisie, tag `v*` albo ręczne uruchomienie z opcją release publikuje wydanie i stronę. Przed pierwszą publikacją włącz Pages: Settings → Pages → Source: GitHub Actions.
 
-Materiały edukacyjne o jailbreaku nie wykonują operacji systemowych.
 - https://ios.cfw.guide/types-of-jailbreak/
 - https://ios.cfw.guide/get-started/select-ipad-mini/
 - https://support.apple.com/en-euro/guide/iphone/iph9385bb26a/ios

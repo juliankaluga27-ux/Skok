@@ -58,3 +58,18 @@ W sklepie|Where is the checkout?=Gdzie jest kasa?|I'm just looking=Tylko się ro
 W kawiarni|A cup of tea please=Poproszę filiżankę herbaty|Can I see the menu?=Czy mogę zobaczyć menu?|I'm allergic to nuts=Mam alergię na orzechy|Is this seat free?=Czy to miejsce jest wolne?|Could we have the bill?=Czy możemy prosić o rachunek?
 Gotowanie|Cut the onion=Pokrój cebulę|Boil the water first=Najpierw zagotuj wodę|Add a little salt=Dodaj trochę soli|The soup is too hot=Zupa jest za gorąca|Dinner is ready=Kolacja jest gotowa
 Ilości|We need some eggs=Potrzebujemy kilku jajek|There isn't any milk=Nie ma mleka|How many apples do you want?=Ile jabłek chcesz?|How much sugar is left?=Ile cukru zostało?|I bought a loaf of bread=Kupiłem bochenek chleba
+#Zdrowie i samopoczucie
+U lekarza|I have a headache=Boli mnie głowa|My throat hurts=Boli mnie gardło|I feel dizzy=Kręci mi się w głowie|How long have you been ill?=Od jak dawna jesteś chory?|Take this twice a day=Bierz to dwa razy dziennie
+W aptece|I need something for a cold=Potrzebuję czegoś na przeziębienie|Do I need a prescription?=Czy potrzebuję recepty?|Are there any side effects?=Czy są jakieś skutki uboczne?|Take one tablet after meals=Weź jedną tabletkę po posiłku|Keep it in a cool place=Przechowuj w chłodnym miejscu
+Sport i ruch|I go running every morning=Biegam każdego ranka|She plays volleyball at school=Ona gra w siatkówkę w szkole|We walked ten kilometres=Przeszliśmy dziesięć kilometrów|Stretch before you exercise=Rozciągnij się przed ćwiczeniami|My legs are tired=Moje nogi są zmęczone
+Samopoczucie|I feel much better today=Czuję się dziś dużo lepiej|You look worried=Wyglądasz na zmartwionego|I didn't sleep well=Nie spałem dobrze|Try to relax=Spróbuj się zrelaksować|Drink plenty of water=Pij dużo wody
+#Praca i technologia
+W biurze|I have a meeting at ten=Mam spotkanie o dziesiątej|Can you send me the file?=Czy możesz mi wysłać plik?|The printer isn't working=Drukarka nie działa|I'll call you back later=Oddzwonię później|She is on a business trip=Ona jest w podróży służbowej
+Telefon i komputer|My battery is low=Mam słabą baterię|I forgot my password=Zapomniałem hasła|Restart the computer=Uruchom ponownie komputer|The app keeps crashing=Aplikacja ciągle się zawiesza|Download the latest update=Pobierz najnowszą aktualizację
+Szukanie pracy|I'm looking for a job=Szukam pracy|I have two years of experience=Mam dwa lata doświadczenia|When can you start?=Kiedy możesz zacząć?|I work part time=Pracuję na pół etatu|The salary is good=Pensja jest dobra
+Wiadomości|Thanks for your message=Dziękuję za wiadomość|The report is attached=Raport jest w załączniku|I look forward to hearing from you=Czekam na twoją odpowiedź|Let me know if you have questions=Daj znać jeśli masz pytania|Sorry for the late reply=Przepraszam za późną odpowiedź
+#Przyroda i pogoda
+Pogoda|It's going to snow tomorrow=Jutro będzie padać śnieg|The sun is shining=Świeci słońce|It was foggy this morning=Rano była mgła|Take an umbrella=Weź parasol|The temperature is below zero=Temperatura jest poniżej zera
+W górach|The view is amazing=Widok jest niesamowity|We got to the top=Dotarliśmy na szczyt|Follow the red trail=Idź czerwonym szlakiem|The path is steep=Ścieżka jest stroma|We saw a deer in the forest=Widzieliśmy jelenia w lesie
+Zwierzęta|Dogs are loyal animals=Psy to wierne zwierzęta|The bird built a nest=Ptak zbudował gniazdo|Bees make honey=Pszczoły robią miód|Don't feed the ducks=Nie karm kaczek|Our cat sleeps all day=Nasz kot śpi cały dzień
+Ekologia|Turn off the lights=Wyłącz światło|We should save water=Powinniśmy oszczędzać wodę|Recycle plastic bottles=Segreguj plastikowe butelki|Plant more trees=Sadź więcej drzew|Cycling is better than driving=Jazda na rowerze jest lepsza niż jazda autem

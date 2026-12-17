@@ -21,7 +21,7 @@ import sign
 V = Path('VERSION').read_text().strip()
 PREFIX = 'Payload/Skok.app/'
 
-DESCRIPTION = ('Lekcje angielskiego z dyktandami, kurs o jailbreaku i nauka gry na pianinie. '
+DESCRIPTION = ('Lekcje angielskiego z dyktandami i nauka gry na pianinie. '
                'Dziala offline, postep zapisuje sie na urzadzeniu.')
 
 REGISTER = {
