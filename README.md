@@ -1,5 +1,8 @@
-# Skok 3.1 beta
-142 lekcje razem ze sprawdzianami i zadaniami praktycznymi. Angielski ma 60 lekcji i sprawdzianów w 12 rozdziałach. Domyślnie jest to jedyny widoczny kurs. Postęp jest lokalny. Aktualizacja z takim samym identyfikatorem i podpisem może zachować wcześniejsze dane. Odinstalowanie może usunąć postęp i importy.
+# Skok 3.3 beta
+160 lekcji razem ze sprawdzianami i zadaniami praktycznymi. Angielski ma 60 lekcji i sprawdzianów w 12 rozdziałach. Domyślnie jest to jedyny widoczny kurs.
+
+## Zapis postępu
+Aplikacja na iOS zapisuje postęp, XP i zaimportowane kursy w pliku skok-postep.json w folderze Dokumenty. Plik zostaje po aktualizacji, także po zmianie wariantu paczki. Na iOS 11 i nowszych widać go w aplikacji Pliki w folderze Na moim iPhonie › Skok, a na iOS 9–10 w iTunes w zakładce Udostępnianie plików. Przy instalacji z Cydii lub Sileo plik trafia do /var/mobile/Documents. Odinstalowanie aplikacji z kontenerem usuwa plik, dlatego w Profil › Ustawienia › Kopia postępu możesz zapisać kopię i wczytać ją później, także na innym urządzeniu albo w przeglądarce.
 
 ## Dodawanie materiałów
 Otwórz Moje kursy CSV. Wybierz plik lub wklej tekst wraz z pierwszym wierszem. Kliknij Importuj kursy. W systemie iOS 9 dostępność wyboru pliku zależy od urządzenia. Jeśli okno się nie pojawi, użyj pola tekstowego. Import tworzy osobny kurs i zachowuje wcześniejsze wersje. Skok-przyklad.csv dodaje dwie lekcje hiszpańskiego. Skok-kursy.csv to edytowalna wersja tekstowa angielskiego i jailbreaku. Import tych dwóch kursów jest opcjonalny. Nie zawiera odtwarzacza muzyki ani automatycznego treningu par.
@@ -19,13 +22,19 @@ Nagrania czytają dwa neuronowe głosy US English z modelu Kokoro (licencja Apac
 Nowy rozdział Zakupy i jedzenie obejmuje sklep, kawiarnię, gotowanie i ilości (some, any, how many, how much). Przy testach na przeskoczenie potrzeba 8 z 10 poprawnych odpowiedzi przy jednej próbie na zadanie. Zaliczenie oznacza pominięcie pozostałych lekcji w danym rozdziale, otwiera kolejny i kieruje tam przycisk Kontynuuj. Pominięte lekcje pozostają dostępne do ćwiczeń.
 
 ## Ukryte funkcje
-Wybierz Profil, Ustawienia i przełącznik Muzyka · alfa. Aby odkryć kurs jailbreaku, dotknij logo Skok 7 razy z rzędu. Kurs można ponownie ukryć w ustawieniach.
+Wybierz Profil, Ustawienia i przełącznik Muzyka · beta. Aby odkryć kurs jailbreaku, dotknij logo Skok 7 razy z rzędu. Kurs można ponownie ukryć w ustawieniach.
 
-## Muzyka
-Wybierz Muzyka i Zagraj piosenkę. Pasek nut przewija się podczas odsłuchu oraz po każdym prawidłowym klawiszu. Tempo dotyczy odsłuchu. Aplikacja sprawdza kolejność białych klawiszy, bez pomiaru rytmu. Melodie edukacyjne pochodzą z dawnych wydań w domenie publicznej i są uproszczone do jednej linii w C-dur.
+## Muzyka · beta
+Włącz w Profil › Ustawienia przełącznik Muzyka · beta. Klawisze grają nagrane próbki pianina. Na iOS dźwięk działa także przy włączonym przełączniku wyciszenia i nie zatrzymuje muzyki z innych aplikacji. Wybierz Zagraj piosenkę albo Wolna gra, gdzie możesz grać bez zadań. Pasek nut przewija się podczas odsłuchu oraz po każdym prawidłowym klawiszu. Tempo dotyczy odsłuchu. Aplikacja sprawdza kolejność białych klawiszy, bez pomiaru rytmu. Melodie pochodzą z dawnych wydań w domenie publicznej lub z tradycji ludowej i są uproszczone do jednej linii w C-dur.
 - Frère Jacques, J. B. Weckerlin, Chansons et rondes enfantines, XIX wiek, oznaczenie ostatniego G przeniesione o oktawę.
 - Ah, vous dirai-je, maman, temat KV 265 Mozarta, Breitkopf i Härtel 1878.
 - Oda do radości, fragment finału IX Symfonii Beethovena, Schott 1826.
+- Wlazł kotek na płotek, polska piosenka ludowa.
+- Mary Had a Little Lamb, melodia Lowella Masona do wiersza Sarah Josepha Hale, 1830.
+- Jingle Bells (refren), James Lord Pierpont, One Horse Open Sleigh, Oliver Ditson 1857.
+
+## Urządzenia i ekran
+Aplikacja działa w pionie i w poziomie. Na iPadzie obsługuje wszystkie cztery orientacje. Układ mieści się na ekranach od iPhone'a 5 i iPoda touch 5 w poziomie (568 × 320) po duże iPady. Na urządzeniach bez iOS 9 lub bez jailbreaku otwórz wersję w przeglądarce: https://juliankaluga27-ux.github.io/Skok/Skok.html. Na Androidzie, komputerze i w Safari możesz dodać ją do ekranu głównego. Działa wtedy jak aplikacja, również offline.
 
 ## Instalacja
 Strona z przyciskami do wszystkich menedżerów: https://juliankaluga27-ux.github.io/Skok/
@@ -60,6 +69,7 @@ Pliki DEB i .tipa mają podpis ad hoc: ARMv7 SHA-1 (CodeDirectory 0x20200), ARM6
 
 ## Budowanie
 Na Linuksie z Pythonem 3 zainstaluj ziglang==0.13.0 i Pillow. Nagrania w katalogu audio są w repozytorium. Po dodaniu zdań do en.txt uruchom `python voice.py KATALOG_MODELU` (kokoro-onnx, soundfile i FFmpeg, pliki kokoro-v1.0.onnx i voices-v1.0.bin z wydań kokoro-onnx). Skrypt nagra tylko nowe zdania. Uruchom kolejno:
+- `python piano.py` (numpy i FFmpeg) tworzy próbki pianina w audio, są już w repozytorium,
 - `sh build.sh` tworzy IPA i wersję HTML,
 - `python package.py` podpisuje i tworzy cztery DEB oraz .tipa,
 - `python make_repo.py` tworzy w katalogu site repo APT, źródło aplikacji i stronę,

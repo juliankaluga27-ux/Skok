@@ -22,7 +22,7 @@ function tapLogo(){
  }
 }
 function settings(){
- show(btn('‹ Profil','home(2)','bare')+'<h2>Ustawienia</h2><div class="card"><h3>Funkcje eksperymentalne</h3><div class="row"><b>Muzyka · alfa</b><button role="switch" aria-checked="'+S.alpha+'" onclick="toggleMusic()">'+(S.alpha?'Włączona':'Wyłączona')+'</button></div></div>'+
+ show(btn('‹ Profil','home(2)','bare')+'<h2>Ustawienia</h2><div class="card"><h3>Funkcje eksperymentalne</h3><div class="row"><b>Muzyka · beta</b><button role="switch" aria-checked="'+S.alpha+'" onclick="toggleMusic()">'+(S.alpha?'Włączona':'Wyłączona')+'</button></div></div>'+backupCard()+
  (S.secret?btn('Ukryj kurs jailbreaku','hideSecret()','choice'):'')+nav(-1));
 }
 function toggleMusic(){
@@ -114,4 +114,33 @@ function moveStrip(index,animate){
  track.style.transition=animate?'transform 160ms ease':'none';
  track.style.webkitTransition=animate?'-webkit-transform 160ms ease':'none';
  track.style.transform=track.style.webkitTransform='translateX('+(-48*index)+'px)';
+}
+function backupCard(){
+ return '<div class="card"><h3>Kopia postępu</h3><p>'+(nativeSave()?'Postęp zapisuje się w pliku skok-postep.json w folderze Dokumenty aplikacji Skok. Plik zostaje po aktualizacji. Widać go w aplikacji Pliki lub w iTunes.':'Postęp zapisuje się w tej przeglądarce. Zrób kopię, aby przenieść go na inne urządzenie lub do aplikacji.')+'</p>'+
+ btn('Zapisz kopię do pliku','exportBackup()','choice')+btn('Wczytaj kopię','importMenu()','choice')+'</div>';
+}
+function exportBackup(){
+ var text=backup(),a=document.createElement('a');
+ if(!nativeSave()&&window.Blob&&window.URL&&URL.createObjectURL&&'download' in a){
+  a.href=URL.createObjectURL(new Blob([text],{type:'application/json'}));a.download='skok-postep.json';
+  document.body.appendChild(a);a.click();document.body.removeChild(a);
+ }
+ show(btn('‹ Ustawienia','settings()','bare')+'<h2>Kopia postępu</h2><p>'+(nativeSave()?'Plik skok-postep.json jest już aktualny. ':'')+'Możesz też skopiować cały tekst poniżej i zachować go np. w notatkach.</p><textarea id="paste" readonly rows="8" onclick="this.select()">'+escapeText(text)+'</textarea>'+nav(-1));
+}
+function importMenu(){
+ show(btn('‹ Ustawienia','settings()','bare')+'<h2>Wczytaj kopię</h2><p>Wybierz plik skok-postep.json albo wklej tekst kopii. Obecny postęp zostanie zastąpiony.</p><input type="file" id="upload" accept=".json,application/json,text/plain" onchange="readBackup(this)"><textarea id="paste" rows="8" placeholder="Wklej kopię"></textarea><p id="msg" role="status"></p>'+btn('Wczytaj','restore(document.getElementById(\'paste\').value)','primary')+nav(-1));
+}
+function readBackup(input){
+ var file=input.files&&input.files[0];if(!file||!window.FileReader)return;
+ var reader=new FileReader();reader.onload=function(){document.getElementById('paste').value=reader.result};reader.readAsText(file);
+}
+function restore(text){
+ var msg=document.getElementById('msg');
+ try{
+  var data=JSON.parse(text);
+  if(!data||data.app!=='Skok'||!data.state||typeof data.state.d!=='object')throw Error('To nie jest kopia Skoka.');
+  S=data.state;
+  try{localStorage.skokCSV=JSON.stringify(data.csv||[])}catch(e){}
+  save();location.reload();
+ }catch(e){if(msg)msg.textContent=e.message||'Nie udało się wczytać kopii.'}
 }

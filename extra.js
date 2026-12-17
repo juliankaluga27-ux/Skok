@@ -44,7 +44,7 @@ function importText(){
  var msg=document.getElementById('msg');
  try{var items=parseCSV(document.getElementById('paste').value),newLib=library.slice(),first=3+library.length;
  items.forEach(function(a){var original=a[0],n=1;while(newLib.some(function(b){return b[0]===a[0]}))a[0]=original+' ('+(++n)+')';newLib.push(a)});
- localStorage.setItem('skokCSV',JSON.stringify(newLib));library=newLib;refresh();course(first)
+ localStorage.setItem('skokCSV',JSON.stringify(newLib));library=newLib;save();refresh();course(first)
  }catch(e){msg.textContent=e.message||'Nie udało się zapisać kursu.'}
 }
 function normalize(s){return s.toLowerCase().replace(/[’‘]/g,"'").replace(/[.!?,]/g,'').trim().replace(/\s+/g,' ')}
@@ -72,19 +72,36 @@ function match(){
  show(btn('‹ Wróć do teorii','start(I,J)','bare')+'<p><label>Trening · '+(guideAt+1)+' z 5</label></p>'+bar(guideAt,5)+'<h2>Znajdź angielski odpowiednik</h2><div class="card">'+Q[guideAt][1]+'</div>'+guideSet.map(function(n){return n<guideAt?'':btn(Q[n][0],'pair('+n+',this)','choice')}).join('')+'<div id="tip"></div>')
 }
 function pair(n,e){if(n==guideAt){guideAt++;match()}else{e.className='choice bad';document.getElementById('tip').textContent='To znaczy „'+Q[n][1]+'”. Spróbuj jeszcze raz.'}}
-function sound(){try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();if(ctx.resume)ctx.resume();tone(0,0)}catch(e){}}
+var pianoData=PIANO_HERE;
+function sound(){
+ try{
+  if(navigator.audioSession)try{navigator.audioSession.type='playback'}catch(e){}
+  ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();
+  if(ctx.resume)ctx.resume();
+  if(!audioReady){audioReady=true;var b=ctx.createBuffer(1,1,22050),s=ctx.createBufferSource();s.buffer=b;s.connect(ctx.destination);(s.start?s.start(0):s.noteOn(0))}
+  loadPiano();
+ }catch(e){}
+}
+function loadPiano(){
+ if(pianoTried||!ctx||!window.atob)return;pianoTried=true;
+ pianoData.forEach(function(d,n){
+  try{var bin=atob(d),a=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);
+  var p=ctx.decodeAudioData(a.buffer,function(buf){pianoBuf[n]=buf},function(){});if(p&&p.catch)p.catch(function(){})}catch(e){}
+ });
+}
 function stopPlay(){clearTimeout(timer);preview=false}
 function play(){
  stopPlay();sound();var b=document.getElementById('listen');if(!ctx){b.textContent='Brak obsługi dźwięku';return}preview=true;var k=0;
  function step(){if(!preview)return;if(k>=Q.length){stopPlay();moveStrip(P,false);b.textContent='▷ Posłuchaj';return}
  moveStrip(k,true);var n=+Q[k];tone(n);b.textContent='■  '+notes[n]+' · '+(k+1)+' / '+Q.length;
- var beats=({'1':1,'2':2,h:.5,d:1.5,q:.5})[L[3][k++]];timer=setTimeout(step,60000/tempo*beats)}
+ var beats=({'1':1,'2':2,'4':4,h:.5,d:1.5,q:.5})[L[3][k++]];timer=setTimeout(step,60000/tempo*beats)}
  step()
 }
 function player(){return '<div class="row"><button id="listen" onclick="if(preview){stopPlay();this.textContent=\'▷ Posłuchaj\'}else play()">▷ Posłuchaj</button><select aria-label="Tempo" onchange="tempo=+this.value">'+[55,80,110].map(function(v){return '<option '+(tempo==v?'selected':'')+' value="'+v+'">'+v+' BPM</option>'}).join('')+'</select></div>'}
 function playlist(){
  stopPlay();var h=btn('‹ Muzyka','home(0)','bare')+'<h2>Zagraj piosenkę</h2><p>Posłuchaj melodii, a potem zagraj na klawiszach we własnym tempie. Liczy się kolejność dźwięków.</p>';
- [4,5,3].forEach(function(i){h+='<div class="card"><h3>'+(i==3?'Oda do radości · fragment':D[2][i][0])+'</h3>'+btn('Zagraj  →','start('+i+','+(i==3?3:4)+')','primary')+btn('Ucz się po fragmencie','start('+i+',0)','choice')+(i==3?'':btn('Zagraj z pamięci','start('+i+',5)','choice'))+'</div>'});show(h)
+ var order=[];for(var s=4;s<D[2].length;s++)order.push(s);order.push(3);
+ order.forEach(function(i){h+='<div class="card"><h3>'+(i==3?'Oda do radości · fragment':D[2][i][0])+'</h3>'+btn('Zagraj  →','start('+i+','+(i==3?3:4)+')','primary')+btn('Ucz się po fragmencie','start('+i+',0)','choice')+(i==3?'':btn('Zagraj z pamięci','start('+i+',5)','choice'))+'</div>'});show(h)
 }
 function nextLesson(){var i=I,j=J+1;if(!D[S.c][i][1][j]){i++;j=0}if(D[S.c][i])start(i,j);else home(0)}
 function gap(sentence){
@@ -110,3 +127,12 @@ function meaningTask(a){
  options=mix([a[1]].concat(others(a,function(b){return b[1]})));
  return '<h2>Posłuchaj i wybierz znaczenie</h2><div class="row voice">'+btn('▶ Odtwórz','playEnglish(false)','hint')+btn('Wolniej','playEnglish(true)')+'</div><p id="voiceStatus" role="status"></p>'+choices();
 }
+var played=[];
+function freePlay(){
+ stopPlay();sound();played=[];
+ var h=btn('‹ Muzyka','home(0)','bare')+'<h2>Wolna gra</h2><p>Graj, co chcesz. Ostatnie nuty pojawią się poniżej.</p><div class="card" id="played">·</div><div class="keys">';
+ notes.forEach(function(x,b){h+=btn(x,'freeKey('+b+',this)')});
+ [1,2,4,5,6].forEach(function(x){h+='<i class="black" style="left:'+(12.5*x-3.5)+'%"></i>'});
+ show(h+'</div>'+btn('Wyczyść','freePlay()','choice'));
+}
+function freeKey(b){sound();tone(b);played.push(notes[b]);if(played.length>16)played.shift();document.getElementById('played').textContent=played.join(' ')}

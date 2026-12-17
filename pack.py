@@ -25,7 +25,7 @@ for wide in [False,True]:
   if section:
    body+=pack('16s16s'+q*2,section.encode(),name.encode(),base+pos,count)+ints(pos,3 if wide else 2,0,0,0x80000400 if section=='__text' else 0,0,0)+(ints(0) if wide else b'')
   return cmd(25 if wide else 1,body)
- libs=['/usr/lib/libSystem.B.dylib','/usr/lib/libobjc.A.dylib']+['/System/Library/Frameworks/'+n+'.framework/'+n for n in ['UIKit','Foundation','WebKit']]
+ libs=['/usr/lib/libSystem.B.dylib','/usr/lib/libobjc.A.dylib']+['/System/Library/Frameworks/'+n+'.framework/'+n for n in ['UIKit','Foundation','WebKit','AVFoundation']]
  imports=[(2,s) for s in ['objc_getClass','sel_registerName','objc_msgSend','objc_allocateClassPair','class_addMethod','objc_registerClassPair']]+[(3,'UIApplicationMain')]+([] if wide else [(2,'objc_msgSend_stret')])
  bind=b'\x72\x00\x51';strings=b'\0';symbols=b''
  for ordinal,s in imports:
@@ -43,14 +43,14 @@ for wide in [False,True]:
  binary=(head+body).ljust(0x4000,b'\0')+code
  binary=binary.ljust(link,b'\0')+end
  Path(arch+'.macho').write_bytes(binary)
- info=dict(CFBundleIdentifier='pl.skok.nauka.'+('modern' if wide else 'legacy'),CFBundleName='Skok',CFBundleDisplayName='Skok',CFBundleExecutable='Skok',CFBundleVersion=BUILD,CFBundleShortVersionString=V,CFBundleDevelopmentRegion='pl',CFBundleInfoDictionaryVersion='6.0',CFBundlePackageType='APPL',CFBundleSupportedPlatforms=['iPhoneOS'],LSRequiresIPhoneOS=True,MinimumOSVersion='11.0' if wide else '9.0',UIDeviceFamily=[1,2],UIRequiredDeviceCapabilities=['arm64' if wide else 'armv7'],UIStatusBarHidden=True,UIViewControllerBasedStatusBarAppearance=False,UISupportedInterfaceOrientations=['UIInterfaceOrientationPortrait','UIInterfaceOrientationLandscapeLeft','UIInterfaceOrientationLandscapeRight'],CFBundleIconFiles=['Icon60','Icon76'])
+ info=dict(CFBundleIdentifier='pl.skok.nauka.'+('modern' if wide else 'legacy'),CFBundleName='Skok',CFBundleDisplayName='Skok',CFBundleExecutable='Skok',CFBundleVersion=BUILD,CFBundleShortVersionString=V,CFBundleDevelopmentRegion='pl',CFBundleInfoDictionaryVersion='6.0',CFBundlePackageType='APPL',CFBundleSupportedPlatforms=['iPhoneOS'],LSRequiresIPhoneOS=True,MinimumOSVersion='11.0' if wide else '9.0',UIDeviceFamily=[1,2],UIRequiredDeviceCapabilities=['arm64' if wide else 'armv7'],UIStatusBarHidden=True,UIViewControllerBasedStatusBarAppearance=False,UISupportedInterfaceOrientations=['UIInterfaceOrientationPortrait','UIInterfaceOrientationLandscapeLeft','UIInterfaceOrientationLandscapeRight'],**{'UISupportedInterfaceOrientations~ipad':['UIInterfaceOrientationPortrait','UIInterfaceOrientationPortraitUpsideDown','UIInterfaceOrientationLandscapeLeft','UIInterfaceOrientationLandscapeRight']},UIFileSharingEnabled=True,LSSupportsOpeningDocumentsInPlace=True,CFBundleIconFiles=['Icon60','Icon76'])
  if wide:info['UILaunchScreen']={};info['UILaunchImages']=[dict(UILaunchImageName='Launch-%dx%d'%(w_,h_),UILaunchImageSize='{%d, %d}'%(w_,h_),UILaunchImageOrientation='Portrait',UILaunchImageMinimumOSVersion='11.0') for w_,h_,_ in LAUNCH]
  else:info['UIRequiresFullScreen']=True
  with zipfile.ZipFile('Skok-'+V+'-'+label+'-unsigned.ipa','w',8) as f:
   def add(name,data,mode=0o644):
    i=zipfile.ZipInfo('Payload/Skok.app/'+name);i.external_attr=(0o100000|mode)<<16;i.compress_type=8;f.writestr(i,data)
   add('Skok',binary,0o755);add('Info.plist',plistlib.dumps(info));add('index.html',Path('index.html').read_bytes())
-  for mp3 in sorted(Path('audio').glob('*.mp3')):add(str(mp3),mp3.read_bytes())
+  for mp3 in sorted(Path('audio').glob('en-*.mp3')):add(str(mp3),mp3.read_bytes())
   for name,n in [('60@2x',120),('60@3x',180),('76',76),('76@2x',152),('83.5@2x',167)]:
    add('Icon'+name+'.png',png(Image.open('icon.png').convert('RGB').resize((n,n),Image.Resampling.LANCZOS)))
   if wide:

@@ -15,14 +15,19 @@ for ipa in glob.glob('Skok-*.ipa'):
   arg=[vm.reg_read(r+n) for n in range(4)]
   if i==4:methods[read(arg[1])]=arg[2]
   if i==2:calls.append(read(arg[1]))
+  yes=i==2 and calls[-1] in ('respondsToSelector:','isKindOfClass:')
   if i==7:vm.mem_write(arg[0],struct.pack('ffff',0,0,320,480))
   if i==6:vm.emu_stop();return
-  vm.reg_write(r,arg[0] if i==1 else 0x130000);vm.reg_write(pc,vm.reg_read(lr))
+  vm.reg_write(r,arg[0] if i==1 else 1 if yes else 0x130000);vm.reg_write(pc,vm.reg_read(lr))
  vm.hook_add(u.UC_HOOK_CODE,hook,begin=0x120000,end=0x120020)
  vm.emu_start(0x104000,0x140000,count=10000)
  vm.reg_write(lr,0x140000);vm.emu_start(methods['application:didFinishLaunchingWithOptions:'],0x140000,count=10000)
  assert calls[-1]=='loadFileURL:allowingReadAccessToURL:'
- print(ipa,calls)
+ for need in ['setCategory:withOptions:error:','setMediaTypesRequiringUserActionForPlayback:','addScriptMessageHandler:name:','stringWithContentsOfURL:encoding:error:','addUserScript:','setAutoresizingMask:']:assert need in calls,need
+ launch=len(calls)
+ vm.reg_write(lr,0x140000);vm.emu_start(methods['userContentController:didReceiveScriptMessage:'],0x140000,count=10000)
+ assert calls[launch:][-1]=='writeToURL:atomically:encoding:error:',calls[launch:]
+ print(ipa,'start:',len(calls[:launch]),'wywolan, zapis postepu:',calls[launch:])
 
 # Signed packages: every DEB and the .tipa carry a valid ad hoc signature of the right kind,
 # sit at the path their jailbreak type expects and declare the matching architecture.

@@ -28,6 +28,10 @@ songs=[
  ('Panie Janie','Tradycyjny kanon Frère Jacques, J. B. Weckerlin, Chansons et rondes enfantines, XIX w. Jednogłosowa wersja w C-dur. W zakończeniu używamy wyższego G.', [('01200120','11111111'),('234234','112112'),('454320454320','hhhh11hhhh11'),('040040','112112')]),
  None]
 songs[1]=('Mrugaj, gwiazdko','Francuska melodia Ah, vous dirai-je, maman, temat wariacji Mozarta KV 265, wydanie Breitkopf i Härtel, 1878. Uproszczona linia melodii w C-dur.',[('0044554','1111112'),('3322110','1111112'),('44332214433221','11111121111112'),('00445543322110','11111121111112')])
+songs+=[
+ ('Wlazł kotek','Polska piosenka ludowa „Wlazł kotek na płotek”. Uproszczona linia melodii w C-dur.',[('422311','111111'),('024','112'),('422311','111111'),('020','112')]),
+ ('Mary i owieczka','Mary Had a Little Lamb, melodia Lowella Masona do wiersza Sarah Josepha Hale (1830). Uproszczona linia melodii w C-dur.',[('2101222','1111112'),('111244','112112'),('21012222','11111111'),('11210','11114')]),
+ ('Dzwoneczki','Refren Jingle Bells, James Lord Pierpont, One Horse Open Sleigh, Oliver Ditson, 1857. Uproszczona linia melodii w C-dur.',[('222222','112112'),('24012','11dq4'),('333332222','dq11111qq'),('11214','11122')])]
 for title,src,parts in songs:
  songs_ls=[]
  for j,(s,dur) in enumerate(parts):
@@ -66,7 +70,7 @@ sentences=list(dict.fromkeys(q[0] for _,lessons in data[1] for l in lessons[:4] 
 files={s:'audio/en-%s.mp3'%hashlib.sha1(s.encode()).hexdigest()[:12] for s in sentences}
 missing=[s for s,f in files.items() if not Path(f).exists()]
 if missing:raise SystemExit('Brak nagrań dla %d zdań, np. %r. Uruchom: python voice.py KATALOG_MODELU'%(len(missing),missing[0]))
-template=Path('ui.html').read_text().replace('Skok 3.0','Skok '+open('VERSION').read().strip()).replace('DATA_HERE',json.dumps(data,ensure_ascii=False).replace('∕','/')).replace('EXTRA_HERE',Path('extra.js').read_text()+Path('features.js').read_text())
+template=Path('ui.html').read_text().replace('Skok 3.0','Skok '+open('VERSION').read().strip()).replace('DATA_HERE',json.dumps(data,ensure_ascii=False).replace('∕','/')).replace('EXTRA_HERE',Path('extra.js').read_text()+Path('features.js').read_text()).replace('PIANO_HERE',json.dumps([b64encode(Path('audio/piano-%d.mp3'%i).read_bytes()).decode() for i in range(8)]))
 Path('index.html').write_text(template.replace('AUDIO_HERE',json.dumps(files,ensure_ascii=False)))
 inline={sentence:'data:audio/mpeg;base64,'+b64encode(Path(file).read_bytes()).decode() for sentence,file in files.items()}
 Path('Skok-'+open('VERSION').read().strip()+'.html').write_text(template.replace('AUDIO_HERE',json.dumps(inline,ensure_ascii=False)))

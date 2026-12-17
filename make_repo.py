@@ -225,6 +225,17 @@ def main():
     web = Path(f'Skok-{V}.html')
     if web.exists():
         shutil.copyfile(web, OUT / 'Skok.html')
+    # Wersja webowa jako aplikacja do zainstalowania (Android, komputer, iPhone przez Safari), dziala offline
+    (OUT / 'manifest.webmanifest').write_text(json.dumps({
+        'name': 'Skok', 'short_name': 'Skok', 'lang': 'pl', 'start_url': 'Skok.html', 'scope': './',
+        'display': 'standalone', 'orientation': 'any', 'background_color': '#f6f7fc', 'theme_color': BG,
+        'icons': [{'src': 'icon.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any'},
+                  {'src': 'CydiaIcon@3x.png', 'sizes': '192x192', 'type': 'image/png'}]}, ensure_ascii=False))
+    (OUT / 'sw.js').write_text(f"""var CACHE='skok-{V}';
+self.addEventListener('install',function(e){{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(function(c){{return c.addAll(['Skok.html','icon.png','manifest.webmanifest'])}}))}});
+self.addEventListener('activate',function(e){{e.waitUntil(caches.keys().then(function(k){{return Promise.all(k.filter(function(n){{return n!==CACHE}}).map(function(n){{return caches.delete(n)}}))}}))}});
+self.addEventListener('fetch',function(e){{if(e.request.method!=='GET')return;e.respondWith(fetch(e.request).then(function(r){{if(r.ok&&new URL(e.request.url).origin===location.origin){{var copy=r.clone();caches.open(CACHE).then(function(c){{c.put(e.request,copy)}})}}return r}}).catch(function(){{return caches.match(e.request,{{ignoreSearch:true}})}}))}});
+""")
     (OUT / 'index.html').write_text(landing(ipas), encoding='utf-8')
 
 

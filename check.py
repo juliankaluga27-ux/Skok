@@ -84,5 +84,44 @@ with sync_playwright() as pw:
  page.evaluate("course(1);start(0,0);begin();P=5;ask()")
  page.get_by_text('Odtwórz',exact=False).click()
  page.wait_for_function('dictation.currentTime>0.02')
- print('Audio, nowe zadania, ustawienia, test 7/10 i 8/10, zapis postępu, muzyka i CSV: OK')
+ # Muzyka beta: pianino z próbek, nowe piosenki i wolna gra
+ page.goto(Path('index.html').resolve().as_uri())
+ page.evaluate('S.alpha=true;save();course(2)')
+ page.get_by_text('Profil',exact=True).click();page.get_by_text('Ustawienia').click()
+ assert 'Muzyka · beta' in page.locator('main').inner_text() and 'alfa' not in page.locator('main').inner_text()
+ page.evaluate('course(2)')
+ page.get_by_text('Wolna gra',exact=False).click()
+ page.locator('.keys button').nth(4).click()
+ page.wait_for_function('pianoBuf.filter(Boolean).length===8')
+ page.locator('.keys button').nth(0).click()
+ assert page.locator('#played').inner_text()=='G C'
+ page.evaluate('playlist()')
+ assert page.get_by_role('button',name='Zagraj  →',exact=True).count()==6 and 'Dzwoneczki' in page.locator('main').inner_text()
+ # Pion i poziom: klawiatura mieści się na ekranie telefonu w poziomie
+ page.set_viewport_size({'width':568,'height':320})
+ page.evaluate('start(6,4);begin()')
+ box=page.locator('.keys button').first.bounding_box()
+ assert box['height']<=112 and box['width']>50,box
+ assert page.evaluate("document.querySelector('.keys').getBoundingClientRect().bottom")<=320
+ page.screenshot(path='/tmp/claude-0/s/929641436219/scratchpad/landscape.png')
+ page.set_viewport_size({'width':320,'height':650})
+ # Zapis w pliku: iOS przekazuje plik jako window.SKOK_SAVED, a każdy zapis wraca przez messageHandlers.skok
+ ctx2=browser.new_context(viewport={'width':320,'height':650})
+ ctx2.add_init_script("""window.posted=[];window.webkit={messageHandlers:{skok:{postMessage:function(m){window.posted.push(m)}}}};
+ window.SKOK_SAVED={app:'Skok',v:1,t:5,state:{c:1,x:321,d:{'1-0-0':1},days:{},errors:{},t:5,secret:true},csv:[]};""")
+ p2=ctx2.new_page();p2.on('pageerror',lambda e: errors.append(str(e)))
+ p2.goto(Path('index.html').resolve().as_uri())
+ assert p2.evaluate('S.x')==321 and p2.evaluate('S.secret')
+ p2.evaluate('S.x=400;save()')
+ last=__import__('json').loads(p2.evaluate('posted[posted.length-1]'))
+ assert last['app']=='Skok' and last['state']['x']==400
+ p2.get_by_text('Profil',exact=True).click();p2.get_by_text('Ustawienia').click()
+ assert 'skok-postep.json' in p2.locator('main').inner_text()
+ # Kopia zapasowa: wczytanie z tekstu
+ p2.get_by_text('Wczytaj kopię').click()
+ p2.fill('#paste',__import__('json').dumps({'app':'Skok','v':1,'t':9,'state':{'c':1,'x':777,'d':{},'days':{},'errors':{}},'csv':[]}))
+ p2.get_by_role('button',name='Wczytaj',exact=True).click()
+ p2.wait_for_load_state()
+ assert p2.evaluate('S.x')==777 or p2.evaluate('localStorage.skok1').find('777')>=0
+ print('Zapis w pliku, kopia, pianino, wolna gra, poziom, audio, nowe zadania, ustawienia, test 7/10 i 8/10, zapis postępu, muzyka i CSV: OK')
  assert not errors,errors
