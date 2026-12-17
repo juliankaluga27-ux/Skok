@@ -1,5 +1,5 @@
 # Skok 3.1 beta
-137 lekcji razem ze sprawdzianami i zadaniami praktycznymi. Angielski ma 55 lekcji i sprawdzianów w 11 rozdziałach. Domyślnie jest to jedyny widoczny kurs. Postęp jest lokalny. Aktualizacja z takim samym identyfikatorem i podpisem może zachować wcześniejsze dane. Odinstalowanie może usunąć postęp i importy.
+142 lekcje razem ze sprawdzianami i zadaniami praktycznymi. Angielski ma 60 lekcji i sprawdzianów w 12 rozdziałach. Domyślnie jest to jedyny widoczny kurs. Postęp jest lokalny. Aktualizacja z takim samym identyfikatorem i podpisem może zachować wcześniejsze dane. Odinstalowanie może usunąć postęp i importy.
 
 ## Dodawanie materiałów
 Otwórz Moje kursy CSV. Wybierz plik lub wklej tekst wraz z pierwszym wierszem. Kliknij Importuj kursy. W systemie iOS 9 dostępność wyboru pliku zależy od urządzenia. Jeśli okno się nie pojawi, użyj pola tekstowego. Import tworzy osobny kurs i zachowuje wcześniejsze wersje. Skok-przyklad.csv dodaje dwie lekcje hiszpańskiego. Skok-kursy.csv to edytowalna wersja tekstowa angielskiego i jailbreaku. Import tych dwóch kursów jest opcjonalny. Nie zawiera odtwarzacza muzyki ani automatycznego treningu par.
@@ -10,7 +10,13 @@ Zapisuj jako UTF-8 z przecinkiem lub średnikiem. Zachowaj nagłówek i dziewię
 Dla dwóch ostatnich typów zostaw obie opcje puste. Limit importu wynosi 1500 zadań i 900 000 znaków. Zachowaj pliki CSV jako kopię.
 
 ## Angielski
-Wybierz przycisk Odtwórz lub Wolniej i wpisz usłyszane zdanie. Nagrania z głosem syntetycznym US English są dołączone do aplikacji. Lekcje obejmują dwa dyktanda. Przy testach na przeskoczenie potrzeba 8 z 10 poprawnych odpowiedzi przy jednej próbie na zadanie. Zaliczenie oznacza pominięcie pozostałych lekcji w danym rozdziale, otwiera kolejny i kieruje tam przycisk Kontynuuj. Pominięte lekcje pozostają dostępne do ćwiczeń.
+Nagrania czytają dwa neuronowe głosy US English z modelu Kokoro (licencja Apache 2.0): kobiecy af_heart i męski am_michael na zmianę. Nagrania są dołączone do aplikacji i działają offline. Zwykła lekcja ma osiem zadań:
+- wybór tłumaczenia, układanie zdania, wpisanie brakującego słowa i tłumaczenie,
+- Wybierz brakujące słowo: zdanie z luką i trzy słowa do wyboru,
+- dwa dyktanda: wybierz Odtwórz lub Wolniej i wpisz usłyszane zdanie,
+- Posłuchaj i wybierz znaczenie: zdanie słychać tylko z nagrania, a odpowiedź wybierasz z trzech polskich tłumaczeń.
+
+Nowy rozdział Zakupy i jedzenie obejmuje sklep, kawiarnię, gotowanie i ilości (some, any, how many, how much). Przy testach na przeskoczenie potrzeba 8 z 10 poprawnych odpowiedzi przy jednej próbie na zadanie. Zaliczenie oznacza pominięcie pozostałych lekcji w danym rozdziale, otwiera kolejny i kieruje tam przycisk Kontynuuj. Pominięte lekcje pozostają dostępne do ćwiczeń.
 
 ## Ukryte funkcje
 Wybierz Profil, Ustawienia i przełącznik Muzyka · alfa. Aby odkryć kurs jailbreaku, dotknij logo Skok 7 razy z rzędu. Kurs można ponownie ukryć w ustawieniach.
@@ -53,7 +59,7 @@ Wariant Legacy to ARMv7 z minimalnym iOS 9.0. Od iOS 11 system nie uruchamia kod
 Pliki DEB i .tipa mają podpis ad hoc: ARMv7 SHA-1 (CodeDirectory 0x20200), ARM64 SHA-256 (0x20400, exec segment). Jailbreak dopisuje go do trust cache. Pliki IPA są niepodpisane. KSign, ESign, AltStore i inne narzędzia podpisują je własnym certyfikatem. Nie testowano z fizycznym iOS. Wersję HTML można uruchomić na komputerze w przeglądarce z JavaScript.
 
 ## Budowanie
-Na Linuksie z Pythonem 3 zainstaluj ziglang==0.13.0 i Pillow. Do ponownego wygenerowania nagrań potrzebujesz FFmpeg z filtrem flite. Uruchom kolejno:
+Na Linuksie z Pythonem 3 zainstaluj ziglang==0.13.0 i Pillow. Nagrania w katalogu audio są w repozytorium. Po dodaniu zdań do en.txt uruchom `python voice.py KATALOG_MODELU` (kokoro-onnx, soundfile i FFmpeg, pliki kokoro-v1.0.onnx i voices-v1.0.bin z wydań kokoro-onnx). Skrypt nagra tylko nowe zdania. Uruchom kolejno:
 - `sh build.sh` tworzy IPA i wersję HTML,
 - `python package.py` podpisuje i tworzy cztery DEB oraz .tipa,
 - `python make_repo.py` tworzy w katalogu site repo APT, źródło aplikacji i stronę,

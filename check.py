@@ -38,12 +38,12 @@ with sync_playwright() as pw:
  page.fill('#entry','good morning')
  page.get_by_text('Sprawdź',exact=True).click()
  assert page.get_by_text('Brawo!').is_visible()
- assert page.evaluate('Object.keys(audioFiles).length')==220
+ assert page.evaluate('Object.keys(audioFiles).length')==240
  page.evaluate('home(0);goLesson(6,0)')
  assert page.get_by_text('Test na przeskoczenie',exact=True).is_visible()
  page.get_by_text('Zacznij test').click()
  solve="""function(correct){
- if(mode==='wybor')answer(correct?options.indexOf(answerText):-1,null);
+ if(['wybor','slowo','rozumienie'].indexOf(mode)>=0)answer(correct?options.indexOf(answerText):-1,null);
  else if(mode==='kolejnosc'){
   if(correct){answerText.split(' ').forEach(function(word){addWord(words.findIndex(function(candidate,k){return candidate===word&&chosen.indexOf(k)<0}))});checkWords()}
   else feedback(false,'');
@@ -62,6 +62,19 @@ with sync_playwright() as pw:
  assert page.evaluate('!S.d["1-6-0"]')
  page.evaluate('course(1);goLesson(7,0)')
  assert page.get_by_text('Trenuj dopasowywanie').is_visible()
+ page.evaluate('course(1);start(11,0);begin();P=3;ask()')
+ assert page.get_by_text('Wybierz brakujące słowo').is_visible()
+ assert page.evaluate('options.length==3&&options.indexOf(answerText)>=0&&document.querySelector("main .card b").textContent.indexOf("_____")>=0')
+ page.get_by_role('button',name=page.evaluate('answerText'),exact=True).click()
+ assert page.get_by_text('Brawo!').is_visible()
+ page.evaluate('P=6;ask()')
+ assert page.get_by_text('Posłuchaj i wybierz znaczenie').is_visible()
+ assert 'Where is the checkout' not in page.locator('main').inner_text()
+ page.get_by_text('Odtwórz',exact=False).click()
+ page.wait_for_function('dictation.currentTime>0.02')
+ page.get_by_role('button',name=page.evaluate('answerText'),exact=True).click()
+ assert page.get_by_text('Brawo!').is_visible()
+ page.screenshot(path='/tmp/claude-0/s/929641436219/scratchpad/meaning.png')
  page.evaluate('csvMenu()')
  page.locator('#upload').set_input_files('Skok-przyklad.csv')
  page.wait_for_function("document.getElementById('paste').value.length>0")
@@ -71,5 +84,5 @@ with sync_playwright() as pw:
  page.evaluate("course(1);start(0,0);begin();P=5;ask()")
  page.get_by_text('Odtwórz',exact=False).click()
  page.wait_for_function('dictation.currentTime>0.02')
- print('Audio, ustawienia, test 7/10 i 8/10, zapis postępu, muzyka i CSV: OK')
+ print('Audio, nowe zadania, ustawienia, test 7/10 i 8/10, zapis postępu, muzyka i CSV: OK')
  assert not errors,errors

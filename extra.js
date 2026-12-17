@@ -52,8 +52,10 @@ function typed(){var el=document.getElementById('entry');if(el.value.trim())feed
 function textTask(a){
  var q=a[0];answerText=a[1];mode=a[4]||'wybor';
  if(S.c===1){
- mode=a[2]||['wybor','kolejnosc','luka','kolejnosc','wpisz'][P%5];
+ mode=a[2]||['wybor','kolejnosc','luka','slowo','wpisz'][P%5];
  if(mode=='sluch'){answerText=a[0];return listeningTask()}
+ if(mode=='slowo')return wordTask(a);
+ if(mode=='rozumienie')return meaningTask(a);
  if(mode!='wybor'){q=a[1];answerText=a[0]}
  if(mode=='luka'){
  var w=a[0].split(' '),at=w.length>2?1:w.length-1;answerText=w[at].replace(/[!?,.]/g,'');w[at]='_____';q+=' · '+w.join(' ')
@@ -85,3 +87,26 @@ function playlist(){
  [4,5,3].forEach(function(i){h+='<div class="card"><h3>'+(i==3?'Oda do radości · fragment':D[2][i][0])+'</h3>'+btn('Zagraj  →','start('+i+','+(i==3?3:4)+')','primary')+btn('Ucz się po fragmencie','start('+i+',0)','choice')+(i==3?'':btn('Zagraj z pamięci','start('+i+',5)','choice'))+'</div>'});show(h)
 }
 function nextLesson(){var i=I,j=J+1;if(!D[S.c][i][1][j]){i++;j=0}if(D[S.c][i])start(i,j);else home(0)}
+function gap(sentence){
+ var w=sentence.split(' '),at=-1;
+ w.forEach(function(x,k){var c=x.replace(/[!?,.]/g,'');if(/^[A-Za-z]{3,}$/.test(c)&&(at<0||c.length>w[at].replace(/[!?,.]/g,'').length))at=k});
+ if(at<0)at=w.length>2?1:w.length-1;
+ var word=w[at].replace(/[!?,.]/g,'');w[at]=w[at].replace(word,'_____');
+ return [w.join(' '),word];
+}
+function others(a,pick){
+ var seen=[pick(a).toLowerCase()],out=[];
+ Q.forEach(function(b){var v=pick(b);if(out.length<2&&seen.indexOf(v.toLowerCase())<0){seen.push(v.toLowerCase());out.push(v)}});
+ return out;
+}
+function choices(){return options.map(function(x,b){return btn(escapeText(x),'answer('+b+',this)','choice')}).join('')}
+function wordTask(a){
+ var g=gap(a[0]);answerText=g[1];
+ options=mix([g[1]].concat(others(a,function(b){return gap(b[0])[1]})));
+ return '<h2>Wybierz brakujące słowo</h2><p>'+escapeText(a[1])+'</p><div class="card"><b>'+escapeText(g[0])+'</b></div>'+choices();
+}
+function meaningTask(a){
+ answerText=a[1];
+ options=mix([a[1]].concat(others(a,function(b){return b[1]})));
+ return '<h2>Posłuchaj i wybierz znaczenie</h2><div class="row voice">'+btn('▶ Odtwórz','playEnglish(false)','hint')+btn('Wolniej','playEnglish(true)')+'</div><p id="voiceStatus" role="status"></p>'+choices();
+}

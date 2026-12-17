@@ -527,6 +527,54 @@ Angielski;Rozumienie rozmów;Sprawdzian · Rozumienie rozmów;;wybor;I missed th
 Angielski;Rozumienie rozmów;Sprawdzian · Rozumienie rozmów;;wybor;Has the bus left yet?;Czy autobus już odjechał?;Co masz na myśli?;Nie mogę znaleźć torby
 Angielski;Rozumienie rozmów;Sprawdzian · Rozumienie rozmów;;kolejnosc;Właśnie dotarłem;I have just arrived;;
 Angielski;Rozumienie rozmów;Sprawdzian · Rozumienie rozmów;;wpisz;Może zagramy w szachy?;Why don't we play chess?;;
+Angielski;Zakupy i jedzenie;W sklepie;"Checkout to kasa w sklepie. Try on znaczy przymierzyć, a on sale znaczy w promocji. Just looking mówisz, gdy tylko oglądasz.
+Where is the checkout? — Gdzie jest kasa?
+I'm just looking — Tylko się rozglądam
+Do you have a smaller size? — Czy macie mniejszy rozmiar?
+Can I try it on? — Czy mogę to przymierzyć?
+It's on sale — To jest w promocji";wybor;Where is the checkout?;Gdzie jest kasa?;Tylko się rozglądam;Czy macie mniejszy rozmiar?
+Angielski;Zakupy i jedzenie;W sklepie;;kolejnosc;Tylko się rozglądam;I'm just looking;;
+Angielski;Zakupy i jedzenie;W sklepie;;wpisz;Czy macie mniejszy rozmiar?;Do you have a smaller size?;;
+Angielski;Zakupy i jedzenie;W sklepie;;kolejnosc;Czy mogę to przymierzyć?;Can I try it on?;;
+Angielski;Zakupy i jedzenie;W sklepie;;wybor;It's on sale;To jest w promocji;Gdzie jest kasa?;Tylko się rozglądam
+Angielski;Zakupy i jedzenie;W kawiarni;"Can I see lub Could we have to uprzejme prośby w kawiarni. Bill to rachunek, seat to miejsce, a allergic to znaczy uczulony na.
+A cup of tea please — Poproszę filiżankę herbaty
+Can I see the menu? — Czy mogę zobaczyć menu?
+I'm allergic to nuts — Mam alergię na orzechy
+Is this seat free? — Czy to miejsce jest wolne?
+Could we have the bill? — Czy możemy prosić o rachunek?";wybor;A cup of tea please;Poproszę filiżankę herbaty;Czy mogę zobaczyć menu?;Mam alergię na orzechy
+Angielski;Zakupy i jedzenie;W kawiarni;;kolejnosc;Czy mogę zobaczyć menu?;Can I see the menu?;;
+Angielski;Zakupy i jedzenie;W kawiarni;;wpisz;Mam alergię na orzechy;I'm allergic to nuts;;
+Angielski;Zakupy i jedzenie;W kawiarni;;kolejnosc;Czy to miejsce jest wolne?;Is this seat free?;;
+Angielski;Zakupy i jedzenie;W kawiarni;;wybor;Could we have the bill?;Czy możemy prosić o rachunek?;Poproszę filiżankę herbaty;Czy mogę zobaczyć menu?
+Angielski;Zakupy i jedzenie;Gotowanie;"Polecenia w przepisach zaczynają się od czasownika: cut, boil, add. Too hot znaczy za gorące, a ready znaczy gotowe.
+Cut the onion — Pokrój cebulę
+Boil the water first — Najpierw zagotuj wodę
+Add a little salt — Dodaj trochę soli
+The soup is too hot — Zupa jest za gorąca
+Dinner is ready — Kolacja jest gotowa";wybor;Cut the onion;Pokrój cebulę;Najpierw zagotuj wodę;Dodaj trochę soli
+Angielski;Zakupy i jedzenie;Gotowanie;;kolejnosc;Najpierw zagotuj wodę;Boil the water first;;
+Angielski;Zakupy i jedzenie;Gotowanie;;wpisz;Dodaj trochę soli;Add a little salt;;
+Angielski;Zakupy i jedzenie;Gotowanie;;kolejnosc;Zupa jest za gorąca;The soup is too hot;;
+Angielski;Zakupy i jedzenie;Gotowanie;;wybor;Dinner is ready;Kolacja jest gotowa;Pokrój cebulę;Najpierw zagotuj wodę
+Angielski;Zakupy i jedzenie;Ilości;"Some stawiamy w zdaniach twierdzących, any w przeczeniach i pytaniach. How many pyta o rzeczy policzalne, a how much o niepoliczalne.
+We need some eggs — Potrzebujemy kilku jajek
+There isn't any milk — Nie ma mleka
+How many apples do you want? — Ile jabłek chcesz?
+How much sugar is left? — Ile cukru zostało?
+I bought a loaf of bread — Kupiłem bochenek chleba";wybor;We need some eggs;Potrzebujemy kilku jajek;Nie ma mleka;Ile jabłek chcesz?
+Angielski;Zakupy i jedzenie;Ilości;;kolejnosc;Nie ma mleka;There isn't any milk;;
+Angielski;Zakupy i jedzenie;Ilości;;wpisz;Ile jabłek chcesz?;How many apples do you want?;;
+Angielski;Zakupy i jedzenie;Ilości;;kolejnosc;Ile cukru zostało?;How much sugar is left?;;
+Angielski;Zakupy i jedzenie;Ilości;;wybor;I bought a loaf of bread;Kupiłem bochenek chleba;Potrzebujemy kilku jajek;Nie ma mleka
+Angielski;Zakupy i jedzenie;Sprawdzian · Zakupy i jedzenie;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;I'm just looking;Tylko się rozglądam;Mam alergię na orzechy;Zupa jest za gorąca
+Angielski;Zakupy i jedzenie;Sprawdzian · Zakupy i jedzenie;;kolejnosc;Mam alergię na orzechy;I'm allergic to nuts;;
+Angielski;Zakupy i jedzenie;Sprawdzian · Zakupy i jedzenie;;wpisz;Zupa jest za gorąca;The soup is too hot;;
+Angielski;Zakupy i jedzenie;Sprawdzian · Zakupy i jedzenie;;kolejnosc;Kupiłem bochenek chleba;I bought a loaf of bread;;
+Angielski;Zakupy i jedzenie;Sprawdzian · Zakupy i jedzenie;;wybor;Can I try it on?;Czy mogę to przymierzyć?;Tylko się rozglądam;Mam alergię na orzechy
+Angielski;Zakupy i jedzenie;Sprawdzian · Zakupy i jedzenie;;wybor;Could we have the bill?;Czy możemy prosić o rachunek?;Tylko się rozglądam;Mam alergię na orzechy
+Angielski;Zakupy i jedzenie;Sprawdzian · Zakupy i jedzenie;;kolejnosc;Pokrój cebulę;Cut the onion;;
+Angielski;Zakupy i jedzenie;Sprawdzian · Zakupy i jedzenie;;wpisz;Nie ma mleka;There isn't any milk;;
 Jailbreak;Poznaj urządzenie;Model i system;Dwa podobne iPady mogą wymagać różnych narzędzi. W Ustawieniach otwórz Ogólne → To urządzenie. Zapisz wersję iOS i sprawdź oznaczenie A na obudowie.;wybor;Gdzie szukać wersji iOS?;To urządzenie;Wi-Fi;Bateria
 Jailbreak;Poznaj urządzenie;Model i system;;wybor;Co oznacza A1432?;Model urządzenia;Wersję iOS;Pojemność
 Jailbreak;Poznaj urządzenie;Model i system;;wybor;Co porównać z tabelą zgodności?;Model i wersję iOS;Tylko kolor;Tylko rozmiar

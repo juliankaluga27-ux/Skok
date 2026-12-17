@@ -46,7 +46,7 @@ function home(k){stopPlay();placement=false;
 function courseTab(c,k){if(!visible(c))return;S.c=c;save();home(k)}
 var I,J,L,P,Q,fails,options,words,chosen,locked,ctx,notes=['C','D','E','F','G','A','H','C⁵'];
 function mix(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),v=a[i];a[i]=a[j];a[j]=v}return a}
-function start(i,j){placement=false;stopPlay();if(S.c===1){S.resume=i;save()}miss={};I=i;J=j;L=D[S.c][i][1][j];P=0;fails=0;Q=L[2];if(S.c===1){Q=Q.slice();Q.push(Q[1].concat(['sluch']),Q[3].concat(['sluch']))}var h='<div class="row">'+btn('×','home(0)','bare')+'<label>'+names[S.c]+' · '+(i+1)+'.'+(j+1)+'</label></div><h2>'+L[0]+'</h2><div class="card">'+L[1];
+function start(i,j){placement=false;stopPlay();if(S.c===1){S.resume=i;save()}miss={};I=i;J=j;L=D[S.c][i][1][j];P=0;fails=0;Q=L[2];if(S.c===1){Q=Q.slice();Q.push(Q[1].concat(['sluch']),Q[2].concat(['rozumienie']),Q[3].concat(['sluch']))}var h='<div class="row">'+btn('×','home(0)','bare')+'<label>'+names[S.c]+' · '+(i+1)+'.'+(j+1)+'</label></div><h2>'+L[0]+'</h2><div class="card">'+L[1];
  if(S.c==1&&J!=4)Q.slice(0,5).forEach(function(p){h+='<div class="pair"><b>'+p[0]+'</b>'+p[1]+'</div>'});
  var song=S.c==2&&I>=3;
  if(song)h+='<p>Posłuchaj, potem odtwórz kolejne nuty we własnym tempie. Możesz powtarzać odsłuch.</p>'+player();

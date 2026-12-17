@@ -66,7 +66,7 @@ function beginJump(i){
  for(var k=0;k<8;k++)Q.push(groups[k%4].pop().concat([k%4===0?'luka':k%4===1?'kolejnosc':k%4===2?'wpisz':'wybor']));
  var oral=groups.map(function(g){return g.pop()});
  Q.splice(3,0,oral[0].concat(['sluch']));
- Q.splice(8,0,oral[2].concat(['sluch']));
+ Q.splice(8,0,oral[2].concat(['rozumienie']));
  L=['Test na przeskoczenie','',Q];
  ask();
 }

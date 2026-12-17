@@ -53,3 +53,8 @@ Prośba o wyjaśnienie|What do you mean?=Co masz na myśli?|Could you speak more
 Kłopot w podróży|I missed my train=Spóźniłem się na pociąg|My bag is missing=Nie mogę znaleźć torby|Where can I get help?=Gdzie mogę uzyskać pomoc?|Has the bus left yet?=Czy autobus już odjechał?|The next train leaves in an hour=Następny pociąg odjeżdża za godzinę
 Doświadczenia|Have you ever been to Spain?=Czy byłeś kiedyś w Hiszpanii?|I have never tried sushi=Nigdy nie próbowałem sushi|She has already left=Ona już wyszła|We haven't finished yet=Jeszcze nie skończyliśmy|I have just arrived=Właśnie dotarłem
 Opinie i propozycje|Why don't we play chess?=Może zagramy w szachy?|I'd rather stay here=Wolałbym zostać tutaj|That sounds good=Brzmi dobrze|I think you are right=Myślę że masz rację|Let's try again=Spróbujmy ponownie
+#Zakupy i jedzenie
+W sklepie|Where is the checkout?=Gdzie jest kasa?|I'm just looking=Tylko się rozglądam|Do you have a smaller size?=Czy macie mniejszy rozmiar?|Can I try it on?=Czy mogę to przymierzyć?|It's on sale=To jest w promocji
+W kawiarni|A cup of tea please=Poproszę filiżankę herbaty|Can I see the menu?=Czy mogę zobaczyć menu?|I'm allergic to nuts=Mam alergię na orzechy|Is this seat free?=Czy to miejsce jest wolne?|Could we have the bill?=Czy możemy prosić o rachunek?
+Gotowanie|Cut the onion=Pokrój cebulę|Boil the water first=Najpierw zagotuj wodę|Add a little salt=Dodaj trochę soli|The soup is too hot=Zupa jest za gorąca|Dinner is ready=Kolacja jest gotowa
+Ilości|We need some eggs=Potrzebujemy kilku jajek|There isn't any milk=Nie ma mleka|How many apples do you want?=Ile jabłek chcesz?|How much sugar is left?=Ile cukru zostało?|I bought a loaf of bread=Kupiłem bochenek chleba

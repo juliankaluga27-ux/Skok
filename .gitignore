@@ -1,7 +1,6 @@
 *.o
 *.bin
 *.macho
-audio/
 index.html
 Skok-*.html
 Skok-*.ipa

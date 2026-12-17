@@ -60,23 +60,12 @@ with open('Skok-kursy.csv','w',encoding='utf-8-sig',newline='') as f:
      w.writerow([['Jailbreak','Angielski'][c],title,l[0],theory if k==0 else '',typ]+a)
 from pathlib import Path
 from base64 import b64encode
-from concurrent.futures import ThreadPoolExecutor
-import subprocess
+import hashlib
 sentences=list(dict.fromkeys(q[0] for _,lessons in data[1] for l in lessons[:4] for q in l[2]))
-audio_dir=Path('audio')
-audio_dir.mkdir(exist_ok=True)
-def record(item):
- number,sentence=item
- audio=audio_dir/('en-%03d.mp3'%number)
- if not audio.exists():
-  line=audio.with_suffix('.txt')
-  line.write_text(sentence,encoding='utf-8')
-  try:
-   subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-f','lavfi','-i','flite=textfile='+str(line)+':voice=slt','-ar','24000','-ac','1','-b:a','32k',str(audio)],check=True)
-  finally:line.unlink()
- return sentence,str(audio)
-with ThreadPoolExecutor(max_workers=6) as pool:
- files=dict(pool.map(record,enumerate(sentences)))
+# Nagrania lektorów Kokoro są w repozytorium; nowe zdania nagrywa voice.py
+files={s:'audio/en-%s.mp3'%hashlib.sha1(s.encode()).hexdigest()[:12] for s in sentences}
+missing=[s for s,f in files.items() if not Path(f).exists()]
+if missing:raise SystemExit('Brak nagrań dla %d zdań, np. %r. Uruchom: python voice.py KATALOG_MODELU'%(len(missing),missing[0]))
 template=Path('ui.html').read_text().replace('Skok 3.0','Skok '+open('VERSION').read().strip()).replace('DATA_HERE',json.dumps(data,ensure_ascii=False).replace('∕','/')).replace('EXTRA_HERE',Path('extra.js').read_text()+Path('features.js').read_text())
 Path('index.html').write_text(template.replace('AUDIO_HERE',json.dumps(files,ensure_ascii=False)))
 inline={sentence:'data:audio/mpeg;base64,'+b64encode(Path(file).read_bytes()).decode() for sentence,file in files.items()}

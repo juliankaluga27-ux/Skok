@@ -1,5 +1,6 @@
 # Historia wersji Skok
 
+- 3.2 beta – realistyczne nagrania z neuronowym głosem Kokoro (dwóch lektorów zamiast syntezatora flite), nowe zadania „Wybierz brakujące słowo” i „Posłuchaj i wybierz znaczenie” oraz rozdział Zakupy i jedzenie.
 - 3.1 beta – osobne paczki dla jailbreaków rootful, rootless i roothide, plik .tipa dla TrollStore, repozytorium dla Cydii, Sileo i Zebry oraz źródło aplikacji dla KSign, ESign, Feather, AltStore i SideStore. Wersja ARM64 działa od iOS 11. Nowy rozdział kursu: Nowe iOS i instalacja.
 - 3.0 beta – najnowsza odzyskana wersja z kursem językowym, muzyką, dźwiękiem, zapisem postępów i importem CSV. Paczki Legacy ARMv7 i Modern ARM64 wymagają podpisania.
 - 2.0 – zachowana migawka źródeł z archiwum Skok-2.0-zrodla.zip.
