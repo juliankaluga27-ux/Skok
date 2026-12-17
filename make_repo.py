@@ -38,6 +38,8 @@ def default_base():
 BASE = (sys.argv[1] if len(sys.argv) > 1 else default_base()).rstrip('/') + '/'
 OUT = Path(sys.argv[2] if len(sys.argv) > 2 else 'site')
 TODAY = os.environ.get('SKOK_DATE') or datetime.date.today().isoformat()
+# KSign i Feather czytaja daty jako pelny ISO 8601 ze strefa, jak w oficjalnym zrodle KSign
+STAMP = TODAY + 'T12:00:00+00:00'
 
 # Which package fits which jailbreak. Kept here so the landing page, depictions and README agree.
 COMPAT = [
@@ -200,20 +202,19 @@ def main():
         'name': 'Skok', 'bundleIdentifier': info['CFBundleIdentifier'], 'developerName': 'Skok',
         'subtitle': 'Angielski, jailbreak i pianino offline', 'localizedDescription': DESCRIPTION,
         'iconURL': BASE + 'icon.png', 'tintColor': TINT.lstrip('#'), 'category': 'education',
-        'screenshots': [],
         'versions': [{'version': info['CFBundleShortVersionString'], 'buildVersion': info['CFBundleVersion'],
-                      'date': TODAY, 'localizedDescription': notes, 'downloadURL': ipa_url,
+                      'date': STAMP, 'localizedDescription': notes, 'downloadURL': ipa_url,
                       'size': ipas[modern], 'minOSVersion': info['MinimumOSVersion']}],
-        'appPermissions': {'entitlements': [], 'privacy': {}},
+        'appPermissions': {},
         # flat fields read by ESign, KSign, Feather 1.x and AltStore before 2.0
-        'version': info['CFBundleShortVersionString'], 'versionDate': TODAY, 'versionDescription': notes,
-        'downloadURL': ipa_url, 'size': ipas[modern], 'type': 1,
+        'version': info['CFBundleShortVersionString'], 'versionDate': STAMP, 'versionDescription': notes,
+        'downloadURL': ipa_url, 'size': ipas[modern],
     }
     source = {
         'name': 'Skok', 'identifier': 'pl.skok.source', 'subtitle': 'Kursy offline na iOS',
-        'description': DESCRIPTION, 'iconURL': BASE + 'icon.png', 'headerURL': BASE + 'banner.png',
+        'description': DESCRIPTION, 'iconURL': BASE + 'icon.png',
         'website': BASE, 'tintColor': TINT.lstrip('#'), 'sourceURL': BASE + 'apps.json',
-        'featuredApps': [app['bundleIdentifier']], 'apps': [app], 'news': [],
+        'apps': [app],
     }
     (OUT / 'apps.json').write_text(json.dumps(source, ensure_ascii=False, indent=1))
     (OUT / 'scarlet.json').write_text(json.dumps({
@@ -274,10 +275,12 @@ Szukaj pakietu „Skok”.</p></div>
 {link('TrollStore', 'apple-magnifier://install?url=' + tipa)}
 {link('AltStore', 'altstore://source?url=' + src)}
 {link('SideStore', 'sidestore://source?url=' + src)}
+{link('KSign', 'ksign://source/' + src)}
+{link('Zainstaluj w KSign', 'ksign://install/' + BASE + 'ipa/Skok-' + V + '-Modern-ARM64-unsigned.ipa')}
 {link('Feather', 'feather://source/' + src)}
 {link('ESign', 'esign://addsource?url=' + src)}
 <p class="muted">Przycisk TrollStore działa, gdy w TrollStore włączono obsługę adresów URL.</p>
-<p>KSign, Scarlet i inne podpisywarki: skopiuj adres źródła i dodaj go ręcznie w zakładce Źródła/Repos.
+<p>Ręcznie: w KSign otwórz Sources, dotknij + i wklej adres źródła zakończony na apps.json (nie sam adres repozytorium). Tak samo w Scarlet i innych podpisywarkach.
 Scarlet może też czytać <code>{BASE}scarlet.json</code>.</p>
 <p>{link('Pobierz IPA', BASE + 'ipa/Skok-' + V + '-Modern-ARM64-unsigned.ipa')}
 {link('Pobierz .tipa', tipa)}
