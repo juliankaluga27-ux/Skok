@@ -93,7 +93,7 @@ def images():
 
 
 DESCRIPTION = ('Skok to kursy offline: angielski z dyktandami czytanymi przez dwóch lektorów US English, '
-               '75 lekcji w trzech modułach, oraz nauka gry na pianinie z trybem W rytmie. '
+               '75 lekcji w trzech modułach, nauka gry na pianinie z 10 piosenkami i trybem W rytmie oraz matematyka (beta). '
                'Postęp zapisuje się w pliku i zostaje po aktualizacji. Własne lekcje dodasz z pliku CSV.')
 
 

@@ -1,5 +1,5 @@
-# Skok 3.4 beta
-Kurs angielskiego ma 75 lekcji i sprawdzianów w 15 rozdziałach, podzielonych na trzy moduły po 25 lekcji: Start · A1, Codzienność · A2 i Swobodne rozmowy · A2+. Do tego dochodzi 47 lekcji muzyki.
+# Skok 3.5 beta
+Kurs angielskiego ma 75 lekcji i sprawdzianów w 15 rozdziałach, podzielonych na trzy moduły po 25 lekcji: Start · A1, Codzienność · A2 i Swobodne rozmowy · A2+. Do tego dochodzi 77 lekcji muzyki z 10 piosenkami i kurs matematyki w becie (jeden moduł, 25 lekcji).
 
 ## Zapis postępu
 Aplikacja na iOS zapisuje postęp, XP i zaimportowane kursy w pliku skok-postep.json w folderze Dokumenty. Plik zostaje po aktualizacji, także po zmianie wariantu paczki. Na iOS 11 i nowszych widać go w aplikacji Pliki w folderze Na moim iPhonie › Skok, a na iOS 9–10 w iTunes w zakładce Udostępnianie plików. Przy instalacji z Cydii lub Sileo plik trafia do /var/mobile/Documents. Odinstalowanie aplikacji z kontenerem usuwa plik, dlatego w Profil › Ustawienia › Kopia postępu możesz zapisać kopię i wczytać ją później, także na innym urządzeniu albo w przeglądarce.
@@ -23,17 +23,25 @@ Moduł 3 obejmuje rozumienie rozmów, zakupy i jedzenie, zdrowie, pracę i techn
 
 Przy testach na przeskoczenie potrzeba 8 z 10 poprawnych odpowiedzi przy jednej próbie na zadanie. Zaliczenie zalicza ten rozdział i wszystkie wcześniejsze, otwiera kolejny i kieruje tam przycisk Kontynuuj. Pominięte lekcje pozostają dostępne do ćwiczeń.
 
-## Muzyka · beta
-Włącz w Profil › Ustawienia przełącznik Muzyka · beta. Klawisze grają nagrane próbki pianina. Na iOS dźwięk działa także przy włączonym przełączniku wyciszenia i nie zatrzymuje muzyki z innych aplikacji. Wybierz Zagraj piosenkę albo Wolna gra, gdzie możesz grać bez zadań. Każda piosenka ma lekcję W rytmie: paski nut przesuwają się do zielonej linii, a klawisz trzeba dotknąć, gdy pasek jej dotknie. Metronom odlicza 4 uderzenia. Trafienie liczy się w oknie 0,22 sekundy, a na końcu aplikacja pokazuje procent poprawności i najlepszy wynik. Do zaliczenia potrzeba 50%. Pasek nut przewija się podczas odsłuchu oraz po każdym prawidłowym klawiszu. Tempo dotyczy odsłuchu. W pozostałych lekcjach liczy się kolejność białych klawiszy. Melodie pochodzą z dawnych wydań w domenie publicznej lub z tradycji ludowej i są uproszczone do jednej linii w C-dur.
+## Muzyka
+Muzyka jest zawsze widoczna na ścieżce nauki. Klawisze grają nagrane próbki pianina. Na iOS dźwięk działa także przy włączonym przełączniku wyciszenia i nie zatrzymuje muzyki z innych aplikacji. Wybierz Zagraj piosenkę albo Wolna gra, gdzie możesz grać bez zadań. Przy każdej piosence główny przycisk (fioletowy) to W rytmie, a biały to gra we własnym tempie. Lekcja W rytmie: paski nut przesuwają się do zielonej linii, a klawisz trzeba dotknąć, gdy pasek jej dotknie. Metronom odlicza 4 uderzenia. Trafienie liczy się w oknie 0,22 sekundy, a na końcu aplikacja pokazuje procent poprawności i najlepszy wynik. Do zaliczenia potrzeba 50%. Pasek nut przewija się podczas odsłuchu oraz po każdym prawidłowym klawiszu. Tempo dotyczy odsłuchu. W pozostałych lekcjach liczy się kolejność białych klawiszy. Melodie pochodzą z dawnych wydań w domenie publicznej lub z tradycji ludowej i są uproszczone do jednej linii w C-dur.
 - Frère Jacques, J. B. Weckerlin, Chansons et rondes enfantines, XIX wiek, oznaczenie ostatniego G przeniesione o oktawę.
 - Ah, vous dirai-je, maman, temat KV 265 Mozarta, Breitkopf i Härtel 1878.
 - Oda do radości, fragment finału IX Symfonii Beethovena, Schott 1826.
 - Wlazł kotek na płotek, polska piosenka ludowa.
 - Mary Had a Little Lamb, melodia Lowella Masona do wiersza Sarah Josepha Hale, 1830.
 - Jingle Bells (refren), James Lord Pierpont, One Horse Open Sleigh, Oliver Ditson 1857.
+- Hot Cross Buns, angielska rymowanka uliczna z XVIII wieku.
+- London Bridge Is Falling Down, angielska piosenka ludowa, Gammer Gurton’s Garland 1784.
+- Row, Row, Row Your Boat, amerykański kanon z XIX wieku, metrum 6/8 zapisane ćwierćnutami i ósemkami.
+- When the Saints Go Marching In, tradycyjny spiritual.
+- Au clair de la lune, francuska piosenka z XVIII wieku, dwa pierwsze wersy bez części środkowej.
+
+## Matematyka · beta
+Kurs jest włączony od razu, a w Profil › Ustawienia można go ukryć przełącznikiem Matematyka · beta. Pierwszy moduł ma 25 lekcji w pięciu rozdziałach: dodawanie i odejmowanie, mnożenie i dzielenie, kolejność działań, ułamki oraz procenty i życie codzienne (zakupy, czas). Każdy rozdział kończy sprawdzian. Zadania i odpowiedzi wylicza skrypt mat.py, więc wyniki są zawsze poprawne. W zadaniach z wpisywaniem liczy się dokładna liczba: 1,5 i 1.5 są uznawane, literówki nie. Na iOS 12.2 i nowszych pojawia się klawiatura numeryczna.
 
 ## Urządzenia i ekran
-Aplikacja działa w pionie i w poziomie. Na iPadzie obsługuje wszystkie cztery orientacje. Układ mieści się na ekranach od iPhone'a 5 i iPoda touch 5 w poziomie (568 × 320) po duże iPady. Na urządzeniach bez iOS 9 lub bez jailbreaku otwórz wersję w przeglądarce: https://juliankaluga27-ux.github.io/Skok/Skok.html. Na Androidzie, komputerze i w Safari możesz dodać ją do ekranu głównego. Działa wtedy jak aplikacja, również offline.
+Aplikacja działa w pionie i w poziomie. Na iPadzie obsługuje wszystkie cztery orientacje. Na iPhonie w poziomie tekst nie powiększa się po obrocie, treść omija wycięcie ekranu, a dolny pasek jest niższy. Układ mieści się na ekranach od iPhone'a 5 i iPoda touch 5 w poziomie (568 × 320) po duże iPady. Na urządzeniach bez iOS 9 lub bez jailbreaku otwórz wersję w przeglądarce: https://juliankaluga27-ux.github.io/Skok/Skok.html. Na Androidzie, komputerze i w Safari możesz dodać ją do ekranu głównego. Działa wtedy jak aplikacja, również offline.
 
 ## Instalacja
 Strona z przyciskami do wszystkich menedżerów: https://juliankaluga27-ux.github.io/Skok/

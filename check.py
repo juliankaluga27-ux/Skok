@@ -9,16 +9,17 @@ with sync_playwright() as pw:
  page.on('pageerror',lambda e: errors.append(str(e)))
  page.goto(Path('index.html').resolve().as_uri())
  assert not errors,errors
- assert page.locator('.tabs').inner_text()=='Angielski'
+ assert [page.locator('.tabs button').nth(k).inner_text() for k in range(3)]==['Angielski','Muzyka','Matematyka']
  page.get_by_text('Profil',exact=True).click()
  assert 'Jailbreak' not in page.locator('main').inner_text()
  page.get_by_text('Ustawienia').click()
+ assert 'Matematyka · beta' in page.locator('main').inner_text() and 'Muzyka · beta' not in page.locator('main').inner_text()
  page.get_by_role('switch').click()
  page.get_by_text('Nauka',exact=True).click()
- assert page.get_by_role('button',name='Muzyka',exact=True).count()==1
+ assert page.get_by_role('button',name='Muzyka',exact=True).count()==1 and page.get_by_role('button',name='Matematyka',exact=True).count()==0
  page.get_by_text('Muzyka',exact=True).click()
  page.get_by_text('Zagraj piosenkę').click()
- page.get_by_role('button',name='Zagraj  →').first.click()
+ page.get_by_role('button',name='Zagraj we własnym tempie  →').first.click()
  page.get_by_role('button',name='Zagraj  →').click()
  page.locator('.keys button').first.click()
  assert page.evaluate('P')==1
@@ -28,7 +29,7 @@ with sync_playwright() as pw:
  page.evaluate("for(var n=0;n<7;n++)document.querySelector('.brand').click()")
  assert page.evaluate('S.c')==0
  page.reload()
- assert page.evaluate('S.secret&&S.alpha')
+ assert page.evaluate('S.secret&&S.math===false')
  page.get_by_text('Angielski',exact=True).click()
  page.evaluate('start(0,0);begin();P=5;ask()')
  assert page.get_by_text('Zapisz to, co słyszysz').is_visible()
@@ -104,7 +105,7 @@ with sync_playwright() as pw:
  page.evaluate('home(0)')
  assert '25 z 25' in page.locator('.module').first.inner_text()
  # Muzyka: tryb W rytmie z procentem poprawności
- page.evaluate("S.alpha=true;S.c=2;save();start(4,5);begin()")
+ page.evaluate("S.c=2;save();start(4,5);begin()")
  assert page.locator('.rnote').count()==page.evaluate('Q.length') and page.locator('.rline').count()==1
  page.evaluate('rStart()')
  page.evaluate("""(function(){var n=R.items.length;for(var k=0;k<n;k++){R.start=nowT()-R.items[k].at*R.spb;rkey(k%2?R.items[k].n:(R.items[k].n+1)%8)}R.start=nowT()-(R.total+2)*R.spb})()""")
@@ -117,11 +118,9 @@ with sync_playwright() as pw:
  assert page.locator('.hero h1').inner_text()=='100%' and page.evaluate("S.d['2-4-5']===1&&S.best['2-4-5']===100")
  page.evaluate('playlist()')
  assert 'Najlepszy wynik w rytmie: 100%' in page.locator('main').inner_text() and 'z pamięci' not in page.locator('main').inner_text().lower()
- # Muzyka beta: pianino z próbek, nowe piosenki i wolna gra
+ # Muzyka (już nie beta): pianino z próbek, nowe piosenki i wolna gra
  page.goto(Path('index.html').resolve().as_uri())
- page.evaluate('S.alpha=true;save();course(2)')
- page.get_by_text('Profil',exact=True).click();page.get_by_text('Ustawienia').click()
- assert 'Muzyka · beta' in page.locator('main').inner_text() and 'alfa' not in page.locator('main').inner_text()
+ page.evaluate('course(2)')
  page.evaluate('course(2)')
  page.get_by_text('Wolna gra',exact=False).click()
  page.locator('.keys button').nth(4).click()
@@ -129,7 +128,30 @@ with sync_playwright() as pw:
  page.locator('.keys button').nth(0).click()
  assert page.locator('#played').inner_text()=='G C'
  page.evaluate('playlist()')
- assert page.get_by_role('button',name='Zagraj  →',exact=True).count()==6 and 'Dzwoneczki' in page.locator('main').inner_text()
+ assert page.get_by_role('button',name='Zagraj we własnym tempie  →',exact=True).count()==11 and 'Gdy święci maszerują' in page.locator('main').inner_text()
+ assert page.locator('.card .primary').first.inner_text().strip().endswith('W rytmie · na punkty')
+ # Matematyka beta: moduł 25 lekcji, dokładne liczby bez tolerancji literówek
+ page.evaluate("course(3)")
+ assert page.locator('.module').count()==1 and '0 z 25' in page.locator('.module').inner_text() and 'beta' in page.locator('.hero').inner_text().lower()
+ page.evaluate("start(3,3);begin();P=1;ask()")
+ assert page.evaluate('mode')=='wpisz' and page.get_by_text('Wpisz odpowiedź').is_visible()
+ assert page.locator('#entry').get_attribute('inputmode')=='decimal'
+ page.fill('#entry',page.evaluate('answerText').replace(',','.')+' ')
+ page.get_by_text('Sprawdź',exact=True).click()
+ assert page.get_by_text('Brawo!').is_visible()
+ page.evaluate("P=1;ask()")
+ page.fill('#entry',page.evaluate("String(+answerText.replace(',','.')+1).replace('.',',')"))
+ page.get_by_text('Sprawdź',exact=True).click()
+ assert page.get_by_text('Poprawnie:',exact=False).first.is_visible() and not page.get_by_text('literówka').is_visible()
+ page.evaluate("P=0;ask()")
+ assert page.evaluate('mode')=='wybor' and page.locator('main .choice').count()==3
+ page.get_by_role('button',name=page.evaluate('answerText'),exact=True).click()
+ assert page.get_by_text('Brawo!').is_visible()
+ # Kursy CSV z wersji 3.4 przesuwają się z numeru 3 na 4 razem z postępem
+ page.evaluate("localStorage.skokCSV=JSON.stringify([['Test',[['R',[['L','T',[['q','a','b','c','wybor']]]]]]]]);localStorage.skok1=JSON.stringify({c:3,x:5,d:{'3-0-0':1,'1-0-0':1},days:{},errors:{'3-1-0':1},v2:true,secret:false})")
+ page.reload()
+ assert page.evaluate("S.c===4&&S.d['4-0-0']===1&&S.d['1-0-0']===1&&!S.d['3-0-0']&&S.errors['4-1-0']===1")
+ page.evaluate("localStorage.clear();S={c:2,x:0,d:{},days:{},errors:{},v2:true,v35:true};save();home(0)")
  # Pion i poziom: klawiatura mieści się na ekranie telefonu w poziomie
  page.set_viewport_size({'width':568,'height':320})
  page.evaluate('start(6,4);begin()')
@@ -156,5 +178,5 @@ with sync_playwright() as pw:
  p2.get_by_role('button',name='Wczytaj',exact=True).click()
  p2.wait_for_load_state()
  assert p2.evaluate('S.x')==777 or p2.evaluate('localStorage.skok1').find('777')>=0
- print('Literówka, moduły, przeskok wstecz, rytm i procent, zapis w pliku, kopia, pianino, wolna gra, poziom, audio, nowe zadania, ustawienia, test 7/10 i 8/10, zapis postępu, muzyka i CSV: OK')
+ print('Matematyka beta, migracja CSV, Literówka, moduły, przeskok wstecz, rytm i procent, zapis w pliku, kopia, pianino, wolna gra, poziom, audio, nowe zadania, ustawienia, test 7/10 i 8/10, zapis postępu, muzyka i CSV: OK')
  assert not errors,errors

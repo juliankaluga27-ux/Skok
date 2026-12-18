@@ -1,5 +1,6 @@
 # Historia wersji Skok
 
+- 3.5 beta – muzyka nie jest już w becie i jest zawsze widoczna. Doszło 5 piosenek (razem 10), a przy każdej główny przycisk to W rytmie, a biały to gra we własnym tempie. Nowy kurs Matematyka · beta: moduł 25 lekcji od dodawania do procentów, z dokładnym sprawdzaniem liczb. Lepszy układ w poziomie na iPhonie: tekst nie powiększa się po obrocie, treść omija wycięcie ekranu, niższy pasek nawigacji i całe ekrany pianina mieszczą się nawet na 568 × 320.
 - 3.4 beta – angielski w trzech modułach po 25 lekcji z trzema nowymi rozdziałami (zdrowie, praca i technologia, przyroda i pogoda). Przeskok zalicza też wcześniejsze rozdziały, a jedna literówka w odpowiedzi jest uznawana. W muzyce tryb W rytmie z paskiem nut, metronomem i procentem poprawności zastępuje granie z pamięci.
 - 3.3 beta – postęp zapisuje się w pliku skok-postep.json i zostaje po aktualizacji. Dodano kopię postępu w Ustawieniach. Muzyka jest w becie: ma próbki pianina, dźwięk mimo wyciszenia, wolną grę i trzy nowe piosenki. Aplikacja obsługuje pion i poziom (na iPadzie wszystkie orientacje), a wersję w przeglądarce można zainstalować i używać offline.
 - 3.2 beta – realistyczne nagrania z neuronowym głosem Kokoro (dwóch lektorów zamiast syntezatora flite), nowe zadania „Wybierz brakujące słowo” i „Posłuchaj i wybierz znaczenie” oraz rozdział Zakupy i jedzenie.

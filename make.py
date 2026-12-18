@@ -15,7 +15,8 @@ music=[['Poznaj klawisze',[['Pierwsze trzy','C, D i E to trzy kolejne białe kla
 ['Czytanie nut',[[t,'W kluczu wiolinowym C leży na krótkiej linii pod pięciolinią. D jest tuż nad nią, a E na pierwszej linii od dołu. Każde następne pole lub linia to kolejny biały klawisz.',s] for t,s in [('C, D, E','20102'),('F i G','43234'),('A, H i C','65746'),('Nutowy sprawdzian','26140735')]]],
 ['Trenuj słuch',[[t,'Dotknij „Posłuchaj” i znajdź ten sam dźwięk. Możesz powtarzać odsłuch. Zacznij przy małej głośności.',s] for t,s in [('Dwa dźwięki','04044'),('Trzy dźwięki','20402'),('Pięć dźwięków','31042'),('Pełna oktawa','54607213')]]],
 ['Zagraj utwór',[[t,'L. van Beethoven, IX Symfonia, op. 125, finał. Temat „Ody do radości” z wydania Schott (1826), uproszczony i przeniesiony do C-dur. Graj we własnym tempie.',s] for t,s in [('Pierwsza fraza','22344321'),('Dokończ temat','0012211'),('Inne zakończenie','0012100'),('Cały fragment','223443210012211223443210012100')]]]]
-data=[sections('kurs.txt'),sections('en.txt',True),music]
+import mat
+data=[sections('kurs.txt'),sections('en.txt',True),music,mat.course()]
 tips=open('tips.txt').read().splitlines()
 for i,unit in enumerate(data[1]):
  for j,l in enumerate(unit[1]):l[1]=tips[i*4+j]
@@ -32,7 +33,12 @@ songs[1]=('Mrugaj, gwiazdko','Francuska melodia Ah, vous dirai-je, maman, temat 
 songs+=[
  ('Wlazł kotek','Polska piosenka ludowa „Wlazł kotek na płotek”. Uproszczona linia melodii w C-dur.',[('422311','111111'),('024','112'),('422311','111111'),('020','112')]),
  ('Mary i owieczka','Mary Had a Little Lamb, melodia Lowella Masona do wiersza Sarah Josepha Hale (1830). Uproszczona linia melodii w C-dur.',[('2101222','1111112'),('111244','112112'),('21012222','11111111'),('11210','11114')]),
- ('Dzwoneczki','Refren Jingle Bells, James Lord Pierpont, One Horse Open Sleigh, Oliver Ditson, 1857. Uproszczona linia melodii w C-dur.',[('222222','112112'),('24012','11dq4'),('333332222','dq11111qq'),('11214','11122')])]
+ ('Dzwoneczki','Refren Jingle Bells, James Lord Pierpont, One Horse Open Sleigh, Oliver Ditson, 1857. Uproszczona linia melodii w C-dur.',[('222222','112112'),('24012','11dq4'),('333332222','dq11111qq'),('11214','11122')]),
+ ('Gorące bułeczki','Angielska rymowanka uliczna Hot Cross Buns, znana od XVIII w. Linia melodii w C-dur.',[('210','112'),('210','112'),('00001111','hhhhhhhh'),('210','112')]),
+ ('Most londyński','Angielska piosenka ludowa London Bridge Is Falling Down, wydana m.in. w Gammer Gurton’s Garland (1784). Uproszczona linia melodii w C-dur.',[('4543234','dq11112'),('123234','112112'),('4543234','dq11112'),('1420','2213')]),
+ ('Płyń, łódeczko','Amerykański kanon Row, Row, Row Your Boat z XIX w. Melodia w C-dur, w metrum 6/8 zapisana ćwierćnutami i ósemkami.',[('00012','dd1hd'),('23234','1h1h3'),('777444222000','hhhhhhhhhhhh'),('43210','1h1h3')]),
+ ('Gdy święci maszerują','Amerykański spiritual When the Saints Go Marching In, tradycyjny. Uproszczona linia melodii w C-dur.',[('02340234','11141114'),('02342021','11122224'),('221002443','111312114'),('2342010','1122224')]),
+ ('Przy księżycu','Francuska piosenka Au clair de la lune, XVIII w. Dwa pierwsze wersy w C-dur, bez części środkowej.',[('000121','111122'),('02110','11114'),('000121','111122'),('02110','11114')])]
 for title,src,parts in songs:
  songs_ls=[]
  for j,(s,dur) in enumerate(parts):
@@ -43,7 +49,7 @@ for title,src,parts in songs:
 for l,d in zip(music[3][1],['11111111','1111dq2','1111dq2','111111111111dq2111111111111dq2']):l.append(d)
 music[3][1].append(['W rytmie',music[3][1][3][1]+' '+RYTM,music[3][1][3][2],music[3][1][3][3],'rytm'])
 for u in music[3:]:
- for l in u[1]:assert len(l[2])==len(l[3])
+ for l in u[1]:assert len(l[2])==len(l[3]) and set(l[3])<=set('1234hdq')
 for unit,row in zip(data[0],open('labs.txt')):
  title,intro,q,a,q2,a2,q3,a3=row.strip().split('|')
  unit[1].append(['Praktyka · '+title,intro,[[q,a,'','','kolejnosc'],[q2,a2,'','','wpisz'],[q3,a3,'','','wpisz']]])

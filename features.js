@@ -3,13 +3,12 @@ var audioFiles=AUDIO_HERE;
 var dictation=document.createElement('audio');
 var placement=false;
 var secretTaps=0,secretTime=0;
-S.alpha=!!S.alpha;
 S.secret=!!S.secret;
 S.passed=S.passed||{};
 if(!visible(S.c))S.c=1;
 
 function visible(c){
- return c===0?S.secret:c===2?S.alpha:true;
+ return c===0?S.secret:c===3?S.math!==false:true;
 }
 function tapLogo(){
  var now=Date.now();
@@ -22,11 +21,11 @@ function tapLogo(){
  }
 }
 function settings(){
- show(btn('‹ Profil','home(2)','bare')+'<h2>Ustawienia</h2><div class="card"><h3>Funkcje eksperymentalne</h3><div class="row"><b>Muzyka · beta</b><button role="switch" aria-checked="'+S.alpha+'" onclick="toggleMusic()">'+(S.alpha?'Włączona':'Wyłączona')+'</button></div></div>'+backupCard()+
+ show(btn('‹ Profil','home(2)','bare')+'<h2>Ustawienia</h2><div class="card"><h3>Funkcje eksperymentalne</h3><div class="row"><b>Matematyka · beta</b><button role="switch" aria-checked="'+visible(3)+'" onclick="toggleMath()">'+(visible(3)?'Włączona':'Wyłączona')+'</button></div><p class="muted">Pierwszy moduł: 25 lekcji od dodawania do procentów.</p></div>'+backupCard()+
  (S.secret?btn('Ukryj kurs jailbreaku','hideSecret()','choice'):'')+nav(-1));
 }
-function toggleMusic(){
- S.alpha=!S.alpha;
+function toggleMath(){
+ S.math=!visible(3);
  if(!visible(S.c))S.c=1;
  save();
  settings();
@@ -145,7 +144,7 @@ function restore(text){
   save();location.reload();
  }catch(e){if(msg)msg.textContent=e.message||'Nie udało się wczytać kopii.'}
 }
-var moduleNames=[['Podstawy','Praktyka'],['Start · A1','Codzienność · A2','Swobodne rozmowy · A2+']];
+var moduleNames=[['Podstawy','Praktyka'],['Start · A1','Codzienność · A2','Swobodne rozmowy · A2+'],[],['Podstawy · beta']];
 function moduleCard(c,m){
  var done=0,total=0;
  D[c].slice(m*5,m*5+5).forEach(function(u,i){u[1].forEach(function(l,j){total++;if(S.d[c+'-'+(m*5+i)+'-'+j]||(c===1&&S.passed[m*5+i]))done++})});

@@ -26,7 +26,7 @@ function parseCSV(raw){
  });return incoming
 }
 function refresh(){
- names.length=D.length=3;
+ names.length=D.length=4;
  library.forEach(function(pair){names.push(escapeText(pair[0])+' · CSV');D.push(pair[1].map(function(u){return [escapeText(u[0]),u[1].map(function(l){return [escapeText(l[0]),escapeText(l[1]),l[2]]})]}))});
  if(!D[S.c])S.c=1
 }
@@ -35,14 +35,14 @@ refresh();
 function csvMenu(){
  stopPlay();
  var h=btn('‹ Nauka','home(0)','bare')+'<h2>Moje kursy CSV</h2>';
- library.forEach(function(a,i){h+=btn(escapeText(a[0])+'  →','course('+(3+i)+')','choice')});
+ library.forEach(function(a,i){h+=btn(escapeText(a[0])+'  →','course('+(4+i)+')','choice')});
  h+='<div class="card"><h3>Dodaj kurs</h3><p>Wybierz plik UTF-8 lub wklej tabelę z nagłówkiem. Użyj średników lub przecinków.</p><input type="file" id="upload" onchange="readFile(this)"><textarea id="paste" rows="5" placeholder="Wklej CSV tutaj"></textarea><div id="msg" role="status"></div>'+btn('Importuj kursy','importText()','primary')+'</div><p>Kolumny w kolejności</p><div class="card">kurs;rozdzial;lekcja;teoria;typ;polecenie;odpowiedz;opcja2;opcja3</div><p>Typy zadań to wybor, wpisz i kolejnosc. Przy wyborze podaj dwa błędne warianty. Teorię wystarczy podać przy pierwszym zadaniu lekcji. Kursy przechowywane są lokalnie.</p>';
  show(h)
 }
 function readFile(input){if(!input.files.length)return;var reader=new FileReader(),el=document.getElementById('paste'),msg=document.getElementById('msg');reader.onload=function(){el.value=reader.result;msg.textContent='Plik wczytany. Wybierz Importuj kursy.'};reader.onerror=function(){msg.textContent='Nie można odczytać pliku. Wklej tekst.'};reader.readAsText(input.files[0],'UTF-8')}
 function importText(){
  var msg=document.getElementById('msg');
- try{var items=parseCSV(document.getElementById('paste').value),newLib=library.slice(),first=3+library.length;
+ try{var items=parseCSV(document.getElementById('paste').value),newLib=library.slice(),first=4+library.length;
  items.forEach(function(a){var original=a[0],n=1;while(newLib.some(function(b){return b[0]===a[0]}))a[0]=original+' ('+(++n)+')';newLib.push(a)});
  localStorage.setItem('skokCSV',JSON.stringify(newLib));library=newLib;save();refresh();course(first)
  }catch(e){msg.textContent=e.message||'Nie udało się zapisać kursu.'}
@@ -50,7 +50,10 @@ function importText(){
 function normalize(s){return s.toLowerCase().replace(/[’‘]/g,"'").replace(/[.!?,]/g,'').trim().replace(/\s+/g,' ')}
 function dist(a,b){if(Math.abs(a.length-b.length)>1)return 2;var p=[],i,j;for(j=0;j<=b.length;j++)p[j]=j;for(i=1;i<=a.length;i++){var prev=p[0];p[0]=i;for(j=1;j<=b.length;j++){var keep=p[j];p[j]=Math.min(p[j]+1,p[j-1]+1,prev+(a.charAt(i-1)==b.charAt(j-1)?0:1));prev=keep}}return p[b.length]}
 var typo=false;
+function numeric(s){return s.replace(/\s+/g,'').replace(',','.')}
 function typed(){var el=document.getElementById('entry');if(!el.value.trim())return;var a=normalize(el.value),b=normalize(answerText);
+ // w matematyce liczy się dokładna liczba: 1,5 = 1.5, bez tolerancji literówek
+ if(S.c===3){a=numeric(el.value);b=numeric(answerText);if(a!==b&&!isNaN(+a)&&a!==''&&+a===+b)a=b;typo=false;feedback(a==b,escapeText(answerText));return}
  typo=a!=b&&b.length>=4&&dist(a,b)===1;feedback(a==b||typo,escapeText(answerText))}
 function textTask(a){
  var q=a[0];answerText=a[1];mode=a[4]||'wybor';
@@ -65,7 +68,7 @@ function textTask(a){
  }}
  if(mode=='kolejnosc'){
  words=mix(answerText.split(' '));chosen=[];return '<h2>Ułóż z podanych słów</h2><p>'+escapeText(q)+'</p><div id="words"></div>'}
- if(mode=='wpisz'||mode=='luka')return '<h2>'+(mode=='luka'?'Uzupełnij lukę':S.c==1?'Przetłumacz na angielski':'Wpisz odpowiedź')+'</h2><p>'+escapeText(q)+'</p><form onsubmit="typed();return false"><input id="entry" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Twoja odpowiedź"><button class="primary">Sprawdź</button></form>';
+ if(mode=='wpisz'||mode=='luka')return '<h2>'+(mode=='luka'?'Uzupełnij lukę':S.c==1?'Przetłumacz na angielski':'Wpisz odpowiedź')+'</h2><p>'+escapeText(q)+'</p><form onsubmit="typed();return false"><input id="entry" autocomplete="off" autocorrect="off" spellcheck="false" '+(S.c===3?'inputmode="decimal" ':'')+'placeholder="Twoja odpowiedź"><button class="primary">Sprawdź</button></form>';
  options=S.c==1?[a[1]].concat(Q.filter(function(b){return b[1]!=a[1]}).slice(0,2).map(function(b){return b[1]})):a.slice(1,4);
  return '<h2>'+escapeText(q)+'</h2>'+mix(options).map(function(x,b){return btn(escapeText(x),'answer('+b+',this)','choice')}).join('')
 }
@@ -97,14 +100,14 @@ function play(){
  stopPlay();sound();var b=document.getElementById('listen');if(!ctx){b.textContent='Brak obsługi dźwięku';return}preview=true;var k=0;
  function step(){if(!preview)return;if(k>=Q.length){stopPlay();moveStrip(P,false);b.textContent='▷ Posłuchaj';return}
  moveStrip(k,true);var n=+Q[k];tone(n);b.textContent='■  '+notes[n]+' · '+(k+1)+' / '+Q.length;
- var beats=({'1':1,'2':2,'4':4,h:.5,d:1.5,q:.5})[L[3][k++]];timer=setTimeout(step,60000/tempo*beats)}
+ var beats=({'1':1,'2':2,'3':3,'4':4,h:.5,d:1.5,q:.5})[L[3][k++]];timer=setTimeout(step,60000/tempo*beats)}
  step()
 }
 function player(){return '<div class="row"><button id="listen" onclick="if(preview){stopPlay();this.textContent=\'▷ Posłuchaj\'}else play()">▷ Posłuchaj</button><select aria-label="Tempo" onchange="tempo=+this.value">'+[55,80,110].map(function(v){return '<option '+(tempo==v?'selected':'')+' value="'+v+'">'+v+' BPM</option>'}).join('')+'</select></div>'}
 function playlist(){
- stopPlay();var h=btn('‹ Muzyka','home(0)','bare')+'<h2>Zagraj piosenkę</h2><p>Posłuchaj melodii, a potem zagraj na klawiszach we własnym tempie. Liczy się kolejność dźwięków.</p>';
+ stopPlay();var h=btn('‹ Muzyka','home(0)','bare')+'<h2>Zagraj piosenkę</h2><p>W rytmie trafiasz w klawisze, gdy pasek dojdzie do linii, i zbierasz punkty. We własnym tempie liczy się tylko kolejność dźwięków.</p>';
  var order=[];for(var s=4;s<D[2].length;s++)order.push(s);order.push(3);
- order.forEach(function(i){h+='<div class="card"><h3>'+(i==3?'Oda do radości · fragment':D[2][i][0])+'</h3>'+btn('Zagraj  →','start('+i+','+(i==3?3:4)+')','primary')+btn('♩ W rytmie · na punkty','start('+i+','+(D[2][i][1].length-1)+')','choice')+btn('Ucz się po fragmencie','start('+i+',0)','choice')+(S.best&&S.best[2+'-'+i+'-'+(D[2][i][1].length-1)]!=null?'<p class="rscore">Najlepszy wynik w rytmie: '+S.best[2+'-'+i+'-'+(D[2][i][1].length-1)]+'%</p>':'')+'</div>'});show(h)
+ order.forEach(function(i){h+='<div class="card"><h3>'+(i==3?'Oda do radości · fragment':D[2][i][0])+'</h3>'+btn('♩ W rytmie · na punkty','start('+i+','+(D[2][i][1].length-1)+')','primary')+btn('Zagraj we własnym tempie  →','start('+i+','+(i==3?3:4)+')','choice')+btn('Ucz się po fragmencie','start('+i+',0)','choice')+(S.best&&S.best[2+'-'+i+'-'+(D[2][i][1].length-1)]!=null?'<p class="rscore">Najlepszy wynik w rytmie: '+S.best[2+'-'+i+'-'+(D[2][i][1].length-1)]+'%</p>':'')+'</div>'});show(h)
 }
 function nextLesson(){var i=I,j=J+1;if(!D[S.c][i][1][j]){i++;j=0}if(D[S.c][i])start(i,j);else home(0)}
 function gap(sentence){
@@ -145,9 +148,9 @@ function nowT(){return ctx?ctx.currentTime:Date.now()/1000}
 function stopRhythm(){if(!R)return;unraf(R.raf);R.clicks.forEach(function(o){try{o.stop(0)}catch(e){}});R=null}
 function rhythmTask(){
  stopPlay();
- var beats={'1':1,'2':2,'4':4,h:.5,d:1.5,q:.5},at=0,items=[],cells='';
+ var beats={'1':1,'2':2,'3':3,'4':4,h:.5,d:1.5,q:.5},at=0,items=[],cells='';
  for(var k=0;k<Q.length;k++){var len=beats[L[3][k]]||1;items.push({n:+Q[k],at:at,len:len,hit:null});
-  cells+='<div class="rnote" id="rn'+k+'" style="left:'+(at*PX)+'px;width:'+Math.max(24,len*PX-6)+'px;bottom:'+(6+(+Q[k])*11)+'px">'+notes[+Q[k]]+'</div>';at+=len}
+  cells+='<div class="rnote" id="rn'+k+'" style="left:'+(at*PX)+'px;width:'+Math.max(24,len*PX-6)+'px;bottom:'+(2+(+Q[k])*10.5)+'%">'+notes[+Q[k]]+'</div>';at+=len}
  R={items:items,total:at,spb:60/tempo,start:0,next:0,ok:0,raf:0,clicks:[],running:false};
  var h='<div class="row">'+btn('×','home(0)','bare')+'<b id="rcount">0 / '+items.length+'</b></div><h2>'+(I==3?'Oda do radości':D[2][I][0])+' · w rytmie</h2>'+
  '<p id="rstat">Tempo '+tempo+' BPM. Dotknij Start, potem odliczanie 4 uderzeń.</p><div class="rlane"><div class="rline"></div><div class="rtrack" id="rtrack">'+cells+'</div></div><div class="keys">';
