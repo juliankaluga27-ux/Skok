@@ -11,9 +11,9 @@ def sections(name,en=False):
    assert all(len(q)==4 for q in lesson[2])
   out[-1][1].append(lesson)
  return out
-music=[['Poznaj klawisze',[['Pierwsze trzy','C, D i E to trzy kolejne białe klawisze. C znajdziesz po lewej stronie grupy dwóch czarnych.','012'],['Litery i sylaby','Do = C, re = D, mi = E, fa = F, sol = G.','02314'],['Cała oktawa','La = A, si = H. W polskim nazewnictwie H odpowiada angielskiemu B. Wyższe C zamyka oktawę.','567405'],['Bez podpisów','Odszukaj klawisz z pamięci. Skrajne białe klawisze to C oraz wyższe C.','63051427']]],
-['Czytanie nut',[[t,'W kluczu wiolinowym C leży na krótkiej linii pod pięciolinią. D jest tuż nad nią, a E na pierwszej linii od dołu. Każde następne pole lub linia to kolejny biały klawisz.',s] for t,s in [('C, D, E','20102'),('F i G','43234'),('A, H i C','65746'),('Nutowy sprawdzian','26140735')]]],
-['Trenuj słuch',[[t,'Dotknij „Posłuchaj” i znajdź ten sam dźwięk. Możesz powtarzać odsłuch. Zacznij przy małej głośności.',s] for t,s in [('Dwa dźwięki','04044'),('Trzy dźwięki','20402'),('Pięć dźwięków','31042'),('Pełna oktawa','54607213')]]],
+music=[['Poznaj klawisze',[['Pierwsze trzy','C, D i E to trzy kolejne białe klawisze. C znajdziesz po lewej stronie grupy dwóch czarnych.','012'],['Litery i sylaby','Do = C, re = D, mi = E, fa = F, sol = G.','02314'],['Cała oktawa','La = A, si = H. W polskim nazewnictwie H odpowiada angielskiemu B. Wyższe C zamyka oktawę.','567405'],['Bez podpisów','Odszukaj klawisz z pamięci. Skrajne białe klawisze to C oraz wyższe C.','63051427'],['Szybka runda','Wszystkie białe klawisze w rozsypce. Graj spokojnie i dokładnie, liczy się trafienie.','4715206374']]],
+['Czytanie nut',[[t,'W kluczu wiolinowym C leży na krótkiej linii pod pięciolinią. D jest tuż nad nią, a E na pierwszej linii od dołu. Każde następne pole lub linia to kolejny biały klawisz.',s] for t,s in [('C, D, E','20102'),('F i G','43234'),('A, H i C','65746'),('Nutowy sprawdzian','26140735'),('Cała pięciolinia','0246135727531')]]],
+['Trenuj słuch',[[t,'Dotknij „Posłuchaj” i znajdź ten sam dźwięk. Możesz powtarzać odsłuch. Zacznij przy małej głośności.',s] for t,s in [('Dwa dźwięki','04044'),('Trzy dźwięki','20402'),('Pięć dźwięków','31042'),('Pełna oktawa','54607213'),('Duże skoki','07362514')]]],
 ['Zagraj utwór',[[t,'L. van Beethoven, IX Symfonia, op. 125, finał. Temat „Ody do radości” z wydania Schott (1826), uproszczony i przeniesiony do C-dur. Graj we własnym tempie.',s] for t,s in [('Pierwsza fraza','22344321'),('Dokończ temat','0012211'),('Inne zakończenie','0012100'),('Cały fragment','223443210012211223443210012100')]]]]
 import mat
 data=[sections('kurs.txt'),sections('en.txt',True),music,mat.course()]
@@ -39,6 +39,11 @@ songs+=[
  ('Płyń, łódeczko','Amerykański kanon Row, Row, Row Your Boat z XIX w. Melodia w C-dur, w metrum 6/8 zapisana ćwierćnutami i ósemkami.',[('00012','dd1hd'),('23234','1h1h3'),('777444222000','hhhhhhhhhhhh'),('43210','1h1h3')]),
  ('Gdy święci maszerują','Amerykański spiritual When the Saints Go Marching In, tradycyjny. Uproszczona linia melodii w C-dur.',[('02340234','11141114'),('02342021','11122224'),('221002443','111312114'),('2342010','1122224')]),
  ('Przy księżycu','Francuska piosenka Au clair de la lune, XVIII w. Dwa pierwsze wersy w C-dur, bez części środkowej.',[('000121','111122'),('02110','11114'),('000121','111122'),('02110','11114')])]
+# 3.6: nowe piosenki na końcu, żeby postęp w starszych lekcjach się nie przesunął
+songs+=[
+ ('Kołysanka','Johannes Brahms, Wiegenlied op. 49 nr 4, N. Simrock, 1868. Uproszczona linia melodii w C-dur.',[('224224','112112'),('2476554','1121112'),('1231123','1121112'),('1365467','1121113')]),
+ ('Poranek','Edvard Grieg, Peer Gynt, suita nr 1 op. 46, Poranek (1888). Początkowy temat fletu przeniesiony do C-dur.',[('421012','hhhhh2'),('421012','hhhhh2'),('124245','hhhhh2'),('254210','hhhhh2')]),
+ ('Oh! Susanna','Stephen Foster, Oh! Susanna, 1848. Zwrotka w uproszczeniu, w C-dur.',[('0124454201','hh11dh11dh'),('22101','11114'),('0124454201','hh11dh11dh'),('22110','11114')])]
 for title,src,parts in songs:
  songs_ls=[]
  for j,(s,dur) in enumerate(parts):
@@ -78,7 +83,7 @@ sentences=list(dict.fromkeys(q[0] for _,lessons in data[1] for l in lessons[:4] 
 files={s:'audio/en-%s.mp3'%hashlib.sha1(s.encode()).hexdigest()[:12] for s in sentences}
 missing=[s for s,f in files.items() if not Path(f).exists()]
 if missing:raise SystemExit('Brak nagrań dla %d zdań, np. %r. Uruchom: python voice.py KATALOG_MODELU'%(len(missing),missing[0]))
-template=Path('ui.html').read_text().replace('Skok 3.0','Skok '+open('VERSION').read().strip()).replace('DATA_HERE',json.dumps(data,ensure_ascii=False).replace('∕','/')).replace('EXTRA_HERE',Path('extra.js').read_text()+Path('features.js').read_text()).replace('PIANO_HERE',json.dumps([b64encode(Path('audio/piano-%d.mp3'%i).read_bytes()).decode() for i in range(8)]))
+template=Path('ui.html').read_text().replace('Skok 3.0','Skok '+open('VERSION').read().strip()).replace('DATA_HERE',json.dumps(data,ensure_ascii=False).replace('∕','/')).replace('EXTRA_HERE',Path('extra.js').read_text()+Path('features.js').read_text()+Path('straznik.js').read_text().replace('VERSION_HERE',open('VERSION').read().strip())).replace('PIANO_HERE',json.dumps([b64encode(Path('audio/piano-%d.mp3'%i).read_bytes()).decode() for i in range(8)]))
 Path('index.html').write_text(template.replace('AUDIO_HERE',json.dumps(files,ensure_ascii=False)))
 inline={sentence:'data:audio/mpeg;base64,'+b64encode(Path(file).read_bytes()).decode() for sentence,file in files.items()}
 Path('Skok-'+open('VERSION').read().strip()+'.html').write_text(template.replace('AUDIO_HERE',json.dumps(inline,ensure_ascii=False)))

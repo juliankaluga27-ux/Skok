@@ -58,7 +58,7 @@ function jumpIntro(i){
 }
 function beginJump(i){
  S.c=1;
- placement=true;I=i;J=4;P=0;fails=0;miss={};
+ placement=true;straznikRun++;I=i;J=4;P=0;fails=0;miss={};
  var lessons=D[1][i][1].slice(0,4);
  var groups=lessons.map(function(l){return mix(l[2].slice(0,5))});
  Q=[];
@@ -80,8 +80,9 @@ function finishJump(){
   if(D[1][I+1])S.resume=I+1;
   save();
  }
+ var ev=passed?straznikReport('skok',score,10,true,20):null;
  show('<div class="card '+(passed?'good':'bad')+'"><h2>'+score+' / 10</h2><p>'+
- (passed?'Rozdział zaliczony'+(I?' razem z wcześniejszymi':'')+'. Pominięte lekcje pozostają dostępne do ćwiczeń.':'Do zaliczenia potrzeba 8 punktów. Przejrzyj lekcje lub spróbuj ponownie.')+'</p></div>'+
+ (passed?'Rozdział zaliczony'+(I?' razem z wcześniejszymi':'')+'. Pominięte lekcje pozostają dostępne do ćwiczeń.':'Do zaliczenia potrzeba 8 punktów. Przejrzyj lekcje lub spróbuj ponownie.')+'</p></div>'+straznikSlot(ev)+
  (passed&&D[1][I+1]?btn('Przejdź do następnego rozdziału','start('+(I+1)+',0)','primary'):'')+
  (!passed?btn('Spróbuj ponownie','jumpIntro('+I+')','primary'):'')+btn('Wróć do angielskiego','course(1)','choice'));
 }
@@ -144,9 +145,11 @@ function restore(text){
   save();location.reload();
  }catch(e){if(msg)msg.textContent=e.message||'Nie udało się wczytać kopii.'}
 }
-var moduleNames=[['Podstawy','Praktyka'],['Start · A1','Codzienność · A2','Swobodne rozmowy · A2+'],[],['Podstawy · beta']];
+// Moduł to 100 kolejnych lekcji; rozdział należy do modułu, w którym się zaczyna.
+var MODULE=100,moduleNames=[['Jailbreak od podstaw'],['Od A1 do B1'],['Pianino od podstaw'],['Matematyka · beta']];
+function moduleOf(c,i){var n=0;for(var k=0;k<i;k++)n+=D[c][k][1].length;return Math.floor(n/MODULE)}
 function moduleCard(c,m){
  var done=0,total=0;
- D[c].slice(m*5,m*5+5).forEach(function(u,i){u[1].forEach(function(l,j){total++;if(S.d[c+'-'+(m*5+i)+'-'+j]||(c===1&&S.passed[m*5+i]))done++})});
+ D[c].forEach(function(u,i){if(moduleOf(c,i)!==m)return;u[1].forEach(function(l,j){total++;if(S.d[c+'-'+i+'-'+j]||(c===1&&S.passed[i]))done++})});
  return '<div class="module"><small>Moduł '+(m+1)+'</small><h3>'+((moduleNames[c]||[])[m]||'Moduł '+(m+1))+'</h3><p>'+done+' z '+total+' lekcji</p>'+bar(done,total)+'</div>';
 }

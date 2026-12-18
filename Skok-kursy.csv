@@ -719,3 +719,243 @@ Angielski;Przyroda i pogoda;Sprawdzian · Przyroda i pogoda;;wybor;The sun is sh
 Angielski;Przyroda i pogoda;Sprawdzian · Przyroda i pogoda;;wybor;Follow the red trail;Idź czerwonym szlakiem;Temperatura jest poniżej zera;Widok jest niesamowity
 Angielski;Przyroda i pogoda;Sprawdzian · Przyroda i pogoda;;kolejnosc;Nie karm kaczek;Don't feed the ducks;;
 Angielski;Przyroda i pogoda;Sprawdzian · Przyroda i pogoda;;wpisz;Jazda na rowerze jest lepsza niż jazda autem;Cycling is better than driving;;
+Angielski;Dom i mieszkanie;Pokoje i meble;"Next to znaczy obok, a by the window przy oknie. Upstairs to na górze, downstairs na dole.
+The kitchen is next to the living room — Kuchnia jest obok salonu
+There is a sofa by the window — Przy oknie stoi kanapa
+My bedroom is upstairs — Moja sypialnia jest na górze
+We need a new table — Potrzebujemy nowego stołu
+The bathroom is very small — Łazienka jest bardzo mała";wybor;The kitchen is next to the living room;Kuchnia jest obok salonu;Przy oknie stoi kanapa;Moja sypialnia jest na górze
+Angielski;Dom i mieszkanie;Pokoje i meble;;kolejnosc;Przy oknie stoi kanapa;There is a sofa by the window;;
+Angielski;Dom i mieszkanie;Pokoje i meble;;wpisz;Moja sypialnia jest na górze;My bedroom is upstairs;;
+Angielski;Dom i mieszkanie;Pokoje i meble;;kolejnosc;Potrzebujemy nowego stołu;We need a new table;;
+Angielski;Dom i mieszkanie;Pokoje i meble;;wybor;The bathroom is very small;Łazienka jest bardzo mała;Kuchnia jest obok salonu;Przy oknie stoi kanapa
+Angielski;Dom i mieszkanie;Obowiązki domowe;"It's your turn znaczy twoja kolej. Take out to wynieść, a make your bed to pościel łóżko. Still znaczy nadal.
+It's your turn to do the dishes — Twoja kolej na zmywanie
+Take out the rubbish — Wynieś śmieci
+Make your bed — Pościel łóżko
+Who is cooking tonight? — Kto dziś gotuje?
+The floor is still wet — Podłoga jest jeszcze mokra";wybor;It's your turn to do the dishes;Twoja kolej na zmywanie;Wynieś śmieci;Pościel łóżko
+Angielski;Dom i mieszkanie;Obowiązki domowe;;kolejnosc;Wynieś śmieci;Take out the rubbish;;
+Angielski;Dom i mieszkanie;Obowiązki domowe;;wpisz;Pościel łóżko;Make your bed;;
+Angielski;Dom i mieszkanie;Obowiązki domowe;;kolejnosc;Kto dziś gotuje?;Who is cooking tonight?;;
+Angielski;Dom i mieszkanie;Obowiązki domowe;;wybor;The floor is still wet;Podłoga jest jeszcze mokra;Twoja kolej na zmywanie;Wynieś śmieci
+Angielski;Dom i mieszkanie;Wynajem;"Rent to czynsz, a bills to rachunki za media. Included znaczy wliczony. Allowed znaczy dozwolony.
+The flat is available from May — Mieszkanie jest dostępne od maja
+How much is the rent? — Ile wynosi czynsz?
+Are bills included? — Czy rachunki są wliczone?
+Pets are not allowed — Zwierzęta są niedozwolone
+Can I see the flat today? — Czy mogę dziś obejrzeć mieszkanie?";wybor;The flat is available from May;Mieszkanie jest dostępne od maja;Ile wynosi czynsz?;Czy rachunki są wliczone?
+Angielski;Dom i mieszkanie;Wynajem;;kolejnosc;Ile wynosi czynsz?;How much is the rent?;;
+Angielski;Dom i mieszkanie;Wynajem;;wpisz;Czy rachunki są wliczone?;Are bills included?;;
+Angielski;Dom i mieszkanie;Wynajem;;kolejnosc;Zwierzęta są niedozwolone;Pets are not allowed;;
+Angielski;Dom i mieszkanie;Wynajem;;wybor;Can I see the flat today?;Czy mogę dziś obejrzeć mieszkanie?;Mieszkanie jest dostępne od maja;Ile wynosi czynsz?
+Angielski;Dom i mieszkanie;Naprawy;"Leaking znaczy przeciekający. Plumber to hydraulik. Needs changing znaczy wymaga wymiany.
+The tap is leaking — Kran przecieka
+The heating doesn't work — Ogrzewanie nie działa
+We need to call a plumber — Musimy wezwać hydraulika
+The light bulb needs changing — Trzeba wymienić żarówkę
+Can you fix the door? — Czy możesz naprawić drzwi?";wybor;The tap is leaking;Kran przecieka;Ogrzewanie nie działa;Musimy wezwać hydraulika
+Angielski;Dom i mieszkanie;Naprawy;;kolejnosc;Ogrzewanie nie działa;The heating doesn't work;;
+Angielski;Dom i mieszkanie;Naprawy;;wpisz;Musimy wezwać hydraulika;We need to call a plumber;;
+Angielski;Dom i mieszkanie;Naprawy;;kolejnosc;Trzeba wymienić żarówkę;The light bulb needs changing;;
+Angielski;Dom i mieszkanie;Naprawy;;wybor;Can you fix the door?;Czy możesz naprawić drzwi?;Kran przecieka;Ogrzewanie nie działa
+Angielski;Dom i mieszkanie;Sprawdzian · Dom i mieszkanie;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;The kitchen is next to the living room;Kuchnia jest obok salonu;Wynieś śmieci;Czy rachunki są wliczone?
+Angielski;Dom i mieszkanie;Sprawdzian · Dom i mieszkanie;;kolejnosc;Wynieś śmieci;Take out the rubbish;;
+Angielski;Dom i mieszkanie;Sprawdzian · Dom i mieszkanie;;wpisz;Czy rachunki są wliczone?;Are bills included?;;
+Angielski;Dom i mieszkanie;Sprawdzian · Dom i mieszkanie;;kolejnosc;Trzeba wymienić żarówkę;The light bulb needs changing;;
+Angielski;Dom i mieszkanie;Sprawdzian · Dom i mieszkanie;;wybor;My bedroom is upstairs;Moja sypialnia jest na górze;Kuchnia jest obok salonu;Wynieś śmieci
+Angielski;Dom i mieszkanie;Sprawdzian · Dom i mieszkanie;;wybor;Who is cooking tonight?;Kto dziś gotuje?;Kuchnia jest obok salonu;Wynieś śmieci
+Angielski;Dom i mieszkanie;Sprawdzian · Dom i mieszkanie;;kolejnosc;Czy mogę dziś obejrzeć mieszkanie?;Can I see the flat today?;;
+Angielski;Dom i mieszkanie;Sprawdzian · Dom i mieszkanie;;wpisz;Kran przecieka;The tap is leaking;;
+Angielski;Szkoła i nauka;Na lekcji;"At page ten znaczy na stronie dziesiątej. Work in pairs to pracujcie w parach. Repeat znaczy powtórzyć.
+Open your books at page ten — Otwórzcie książki na stronie dziesiątej
+Can I go to the toilet? — Czy mogę wyjść do toalety?
+I don't understand this exercise — Nie rozumiem tego ćwiczenia
+Work in pairs — Pracujcie w parach
+Please repeat the question — Proszę powtórzyć pytanie";wybor;Open your books at page ten;Otwórzcie książki na stronie dziesiątej;Czy mogę wyjść do toalety?;Nie rozumiem tego ćwiczenia
+Angielski;Szkoła i nauka;Na lekcji;;kolejnosc;Czy mogę wyjść do toalety?;Can I go to the toilet?;;
+Angielski;Szkoła i nauka;Na lekcji;;wpisz;Nie rozumiem tego ćwiczenia;I don't understand this exercise;;
+Angielski;Szkoła i nauka;Na lekcji;;kolejnosc;Pracujcie w parach;Work in pairs;;
+Angielski;Szkoła i nauka;Na lekcji;;wybor;Please repeat the question;Proszę powtórzyć pytanie;Otwórzcie książki na stronie dziesiątej;Czy mogę wyjść do toalety?
+Angielski;Szkoła i nauka;Przedmioty;"Subject to przedmiot szkolny. Good at znaczy dobry z czegoś. I find it difficult znaczy wydaje mi się to trudne.
+Maths is my favourite subject — Matematyka to mój ulubiony przedmiot
+We have history on Monday — W poniedziałek mamy historię
+She is good at chemistry — Ona jest dobra z chemii
+I find physics difficult — Fizyka wydaje mi się trudna
+Our art teacher is very kind — Nasz nauczyciel plastyki jest bardzo miły";wybor;Maths is my favourite subject;Matematyka to mój ulubiony przedmiot;W poniedziałek mamy historię;Ona jest dobra z chemii
+Angielski;Szkoła i nauka;Przedmioty;;kolejnosc;W poniedziałek mamy historię;We have history on Monday;;
+Angielski;Szkoła i nauka;Przedmioty;;wpisz;Ona jest dobra z chemii;She is good at chemistry;;
+Angielski;Szkoła i nauka;Przedmioty;;kolejnosc;Fizyka wydaje mi się trudna;I find physics difficult;;
+Angielski;Szkoła i nauka;Przedmioty;;wybor;Our art teacher is very kind;Nasz nauczyciel plastyki jest bardzo miły;Matematyka to mój ulubiony przedmiot;W poniedziałek mamy historię
+Angielski;Szkoła i nauka;Egzaminy;"Pass znaczy zdać, a fail nie zdać. Revise po brytyjsku znaczy powtarzać materiał. Good luck to powodzenia.
+The exam starts at nine — Egzamin zaczyna się o dziewiątej
+I passed my driving test — Zdałem egzamin na prawo jazdy
+She failed the maths test — Ona nie zdała testu z matematyki
+We revised all weekend — Powtarzaliśmy materiał cały weekend
+Good luck with your exam — Powodzenia na egzaminie";wybor;The exam starts at nine;Egzamin zaczyna się o dziewiątej;Zdałem egzamin na prawo jazdy;Ona nie zdała testu z matematyki
+Angielski;Szkoła i nauka;Egzaminy;;kolejnosc;Zdałem egzamin na prawo jazdy;I passed my driving test;;
+Angielski;Szkoła i nauka;Egzaminy;;wpisz;Ona nie zdała testu z matematyki;She failed the maths test;;
+Angielski;Szkoła i nauka;Egzaminy;;kolejnosc;Powtarzaliśmy materiał cały weekend;We revised all weekend;;
+Angielski;Szkoła i nauka;Egzaminy;;wybor;Good luck with your exam;Powodzenia na egzaminie;Egzamin zaczyna się o dziewiątej;Zdałem egzamin na prawo jazdy
+Angielski;Szkoła i nauka;Plany na przyszłość;"Going to university to pójście na studia. Become znaczy zostać kimś. Gap year to rok przerwy przed studiami.
+I want to study medicine — Chcę studiować medycynę
+He is going to university next year — W przyszłym roku idzie na studia
+What do you want to be? — Kim chcesz zostać?
+I'd like to become an engineer — Chciałbym zostać inżynierem
+She is taking a gap year — Ona robi sobie rok przerwy";wybor;I want to study medicine;Chcę studiować medycynę;W przyszłym roku idzie na studia;Kim chcesz zostać?
+Angielski;Szkoła i nauka;Plany na przyszłość;;kolejnosc;W przyszłym roku idzie na studia;He is going to university next year;;
+Angielski;Szkoła i nauka;Plany na przyszłość;;wpisz;Kim chcesz zostać?;What do you want to be?;;
+Angielski;Szkoła i nauka;Plany na przyszłość;;kolejnosc;Chciałbym zostać inżynierem;I'd like to become an engineer;;
+Angielski;Szkoła i nauka;Plany na przyszłość;;wybor;She is taking a gap year;Ona robi sobie rok przerwy;Chcę studiować medycynę;W przyszłym roku idzie na studia
+Angielski;Szkoła i nauka;Sprawdzian · Szkoła i nauka;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Can I go to the toilet?;Czy mogę wyjść do toalety?;Ona jest dobra z chemii;Powtarzaliśmy materiał cały weekend
+Angielski;Szkoła i nauka;Sprawdzian · Szkoła i nauka;;kolejnosc;Ona jest dobra z chemii;She is good at chemistry;;
+Angielski;Szkoła i nauka;Sprawdzian · Szkoła i nauka;;wpisz;Powtarzaliśmy materiał cały weekend;We revised all weekend;;
+Angielski;Szkoła i nauka;Sprawdzian · Szkoła i nauka;;kolejnosc;Ona robi sobie rok przerwy;She is taking a gap year;;
+Angielski;Szkoła i nauka;Sprawdzian · Szkoła i nauka;;wybor;Work in pairs;Pracujcie w parach;Czy mogę wyjść do toalety?;Ona jest dobra z chemii
+Angielski;Szkoła i nauka;Sprawdzian · Szkoła i nauka;;wybor;Our art teacher is very kind;Nasz nauczyciel plastyki jest bardzo miły;Czy mogę wyjść do toalety?;Ona jest dobra z chemii
+Angielski;Szkoła i nauka;Sprawdzian · Szkoła i nauka;;kolejnosc;Egzamin zaczyna się o dziewiątej;The exam starts at nine;;
+Angielski;Szkoła i nauka;Sprawdzian · Szkoła i nauka;;wpisz;W przyszłym roku idzie na studia;He is going to university next year;;
+Angielski;Wolny czas i kultura;Kino i seriale;"What's on pyta o repertuar. Episode to odcinek, a main character to główna postać.
+What's on at the cinema? — Co grają w kinie?
+The film was really boring — Film był naprawdę nudny
+I've seen this episode before — Widziałem już ten odcinek
+Who plays the main character? — Kto gra główną postać?
+Let's watch something funny — Obejrzyjmy coś zabawnego";wybor;What's on at the cinema?;Co grają w kinie?;Film był naprawdę nudny;Widziałem już ten odcinek
+Angielski;Wolny czas i kultura;Kino i seriale;;kolejnosc;Film był naprawdę nudny;The film was really boring;;
+Angielski;Wolny czas i kultura;Kino i seriale;;wpisz;Widziałem już ten odcinek;I've seen this episode before;;
+Angielski;Wolny czas i kultura;Kino i seriale;;kolejnosc;Kto gra główną postać?;Who plays the main character?;;
+Angielski;Wolny czas i kultura;Kino i seriale;;wybor;Let's watch something funny;Obejrzyjmy coś zabawnego;Co grają w kinie?;Film był naprawdę nudny
+Angielski;Wolny czas i kultura;Muzyka i koncerty;"Sold out znaczy wyprzedany. Przed instrumentem dajemy the: play the guitar. Turn down znaczy ściszyć.
+The concert was sold out — Bilety na koncert zostały wyprzedane
+She plays the guitar in a band — Ona gra na gitarze w zespole
+Turn the music down please — Ścisz muzykę, proszę
+I listen to podcasts on the bus — Słucham podcastów w autobusie
+The singer has a beautiful voice — Piosenkarka ma piękny głos";wybor;The concert was sold out;Bilety na koncert zostały wyprzedane;Ona gra na gitarze w zespole;Ścisz muzykę, proszę
+Angielski;Wolny czas i kultura;Muzyka i koncerty;;kolejnosc;Ona gra na gitarze w zespole;She plays the guitar in a band;;
+Angielski;Wolny czas i kultura;Muzyka i koncerty;;wpisz;Ścisz muzykę, proszę;Turn the music down please;;
+Angielski;Wolny czas i kultura;Muzyka i koncerty;;kolejnosc;Słucham podcastów w autobusie;I listen to podcasts on the bus;;
+Angielski;Wolny czas i kultura;Muzyka i koncerty;;wybor;The singer has a beautiful voice;Piosenkarka ma piękny głos;Bilety na koncert zostały wyprzedane;Ona gra na gitarze w zespole
+Angielski;Wolny czas i kultura;Książki;"Novel to powieść. Based on znaczy oparty na. Couldn't put it down mówi, że książka wciągnęła.
+I'm reading a detective story — Czytam powieść kryminalną
+Have you finished the book yet? — Skończyłeś już książkę?
+The library closes at five — Biblioteka zamyka się o piątej
+This novel is based on a true story — Ta powieść jest oparta na prawdziwej historii
+I couldn't put it down — Nie mogłem się od niej oderwać";wybor;I'm reading a detective story;Czytam powieść kryminalną;Skończyłeś już książkę?;Biblioteka zamyka się o piątej
+Angielski;Wolny czas i kultura;Książki;;kolejnosc;Skończyłeś już książkę?;Have you finished the book yet?;;
+Angielski;Wolny czas i kultura;Książki;;wpisz;Biblioteka zamyka się o piątej;The library closes at five;;
+Angielski;Wolny czas i kultura;Książki;;kolejnosc;Ta powieść jest oparta na prawdziwej historii;This novel is based on a true story;;
+Angielski;Wolny czas i kultura;Książki;;wybor;I couldn't put it down;Nie mogłem się od niej oderwać;Czytam powieść kryminalną;Skończyłeś już książkę?
+Angielski;Wolny czas i kultura;Hobby;"Collect znaczy zbierać. Go fishing to iść na ryby. Be into something znaczy interesować się czymś.
+I collect old coins — Zbieram stare monety
+He is learning to paint — On uczy się malować
+We go fishing at weekends — W weekendy jeździmy na ryby
+My hobby takes a lot of time — Moje hobby zajmuje dużo czasu
+She is into photography — Ona interesuje się fotografią";wybor;I collect old coins;Zbieram stare monety;On uczy się malować;W weekendy jeździmy na ryby
+Angielski;Wolny czas i kultura;Hobby;;kolejnosc;On uczy się malować;He is learning to paint;;
+Angielski;Wolny czas i kultura;Hobby;;wpisz;W weekendy jeździmy na ryby;We go fishing at weekends;;
+Angielski;Wolny czas i kultura;Hobby;;kolejnosc;Moje hobby zajmuje dużo czasu;My hobby takes a lot of time;;
+Angielski;Wolny czas i kultura;Hobby;;wybor;She is into photography;Ona interesuje się fotografią;Zbieram stare monety;On uczy się malować
+Angielski;Wolny czas i kultura;Sprawdzian · Wolny czas i kultura;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;I've seen this episode before;Widziałem już ten odcinek;Słucham podcastów w autobusie;Nie mogłem się od niej oderwać
+Angielski;Wolny czas i kultura;Sprawdzian · Wolny czas i kultura;;kolejnosc;Słucham podcastów w autobusie;I listen to podcasts on the bus;;
+Angielski;Wolny czas i kultura;Sprawdzian · Wolny czas i kultura;;wpisz;Nie mogłem się od niej oderwać;I couldn't put it down;;
+Angielski;Wolny czas i kultura;Sprawdzian · Wolny czas i kultura;;kolejnosc;Zbieram stare monety;I collect old coins;;
+Angielski;Wolny czas i kultura;Sprawdzian · Wolny czas i kultura;;wybor;Let's watch something funny;Obejrzyjmy coś zabawnego;Widziałem już ten odcinek;Słucham podcastów w autobusie
+Angielski;Wolny czas i kultura;Sprawdzian · Wolny czas i kultura;;wybor;The concert was sold out;Bilety na koncert zostały wyprzedane;Widziałem już ten odcinek;Słucham podcastów w autobusie
+Angielski;Wolny czas i kultura;Sprawdzian · Wolny czas i kultura;;kolejnosc;Skończyłeś już książkę?;Have you finished the book yet?;;
+Angielski;Wolny czas i kultura;Sprawdzian · Wolny czas i kultura;;wpisz;W weekendy jeździmy na ryby;We go fishing at weekends;;
+Angielski;Gramatyka B1;Strona bierna;"Strona bierna to be i trzecia forma czasownika: was built, is spoken. Używamy jej, gdy ważne jest, co się stało, a nie kto to zrobił.
+The house was built in 1990 — Dom został zbudowany w 1990 roku
+English is spoken all over the world — Po angielsku mówi się na całym świecie
+The letter was sent yesterday — List został wysłany wczoraj
+My bike was stolen — Ukradziono mi rower
+The windows are cleaned every week — Okna są myte co tydzień";wybor;The house was built in 1990;Dom został zbudowany w 1990 roku;Po angielsku mówi się na całym świecie;List został wysłany wczoraj
+Angielski;Gramatyka B1;Strona bierna;;kolejnosc;Po angielsku mówi się na całym świecie;English is spoken all over the world;;
+Angielski;Gramatyka B1;Strona bierna;;wpisz;List został wysłany wczoraj;The letter was sent yesterday;;
+Angielski;Gramatyka B1;Strona bierna;;kolejnosc;Ukradziono mi rower;My bike was stolen;;
+Angielski;Gramatyka B1;Strona bierna;;wybor;The windows are cleaned every week;Okna są myte co tydzień;Dom został zbudowany w 1990 roku;Po angielsku mówi się na całym świecie
+Angielski;Gramatyka B1;Mowa zależna;"W mowie zależnej cofamy czas: is zmienia się w was, a will w would. Po told podajemy osobę, po said nie.
+She said she was tired — Powiedziała, że jest zmęczona
+He told me he would call — Powiedział mi, że zadzwoni
+They asked where I lived — Zapytali, gdzie mieszkam
+I said I didn't know — Powiedziałem, że nie wiem
+She asked if I was ready — Zapytała, czy jestem gotowy";wybor;She said she was tired;Powiedziała, że jest zmęczona;Powiedział mi, że zadzwoni;Zapytali, gdzie mieszkam
+Angielski;Gramatyka B1;Mowa zależna;;kolejnosc;Powiedział mi, że zadzwoni;He told me he would call;;
+Angielski;Gramatyka B1;Mowa zależna;;wpisz;Zapytali, gdzie mieszkam;They asked where I lived;;
+Angielski;Gramatyka B1;Mowa zależna;;kolejnosc;Powiedziałem, że nie wiem;I said I didn't know;;
+Angielski;Gramatyka B1;Mowa zależna;;wybor;She asked if I was ready;Zapytała, czy jestem gotowy;Powiedziała, że jest zmęczona;Powiedział mi, że zadzwoni
+Angielski;Gramatyka B1;Zdania względne;"Who mówi o ludziach, which o rzeczach i zwierzętach, a that o obu. Where znaczy gdzie, a whose czyj.
+This is the man who helped me — To jest mężczyzna, który mi pomógł
+The book that I bought is great — Książka, którą kupiłem, jest świetna
+I know a place where we can eat — Znam miejsce, gdzie możemy zjeść
+She has a dog which loves water — Ona ma psa, który kocha wodę
+The girl whose bag was lost is here — Dziewczyna, której zginęła torba, jest tutaj";wybor;This is the man who helped me;To jest mężczyzna, który mi pomógł;Książka, którą kupiłem, jest świetna;Znam miejsce, gdzie możemy zjeść
+Angielski;Gramatyka B1;Zdania względne;;kolejnosc;Książka, którą kupiłem, jest świetna;The book that I bought is great;;
+Angielski;Gramatyka B1;Zdania względne;;wpisz;Znam miejsce, gdzie możemy zjeść;I know a place where we can eat;;
+Angielski;Gramatyka B1;Zdania względne;;kolejnosc;Ona ma psa, który kocha wodę;She has a dog which loves water;;
+Angielski;Gramatyka B1;Zdania względne;;wybor;The girl whose bag was lost is here;Dziewczyna, której zginęła torba, jest tutaj;To jest mężczyzna, który mi pomógł;Książka, którą kupiłem, jest świetna
+Angielski;Gramatyka B1;Used to;"Used to opisuje dawne nawyki i stany, które się skończyły. W pytaniach i przeczeniach piszemy use to.
+I used to live in Warsaw — Kiedyś mieszkałem w Warszawie
+She used to play the piano — Kiedyś grała na pianinie
+We didn't use to have a car — Kiedyś nie mieliśmy samochodu
+Did you use to wear glasses? — Czy kiedyś nosiłeś okulary?
+There used to be a shop here — Kiedyś był tu sklep";wybor;I used to live in Warsaw;Kiedyś mieszkałem w Warszawie;Kiedyś grała na pianinie;Kiedyś nie mieliśmy samochodu
+Angielski;Gramatyka B1;Used to;;kolejnosc;Kiedyś grała na pianinie;She used to play the piano;;
+Angielski;Gramatyka B1;Used to;;wpisz;Kiedyś nie mieliśmy samochodu;We didn't use to have a car;;
+Angielski;Gramatyka B1;Used to;;kolejnosc;Czy kiedyś nosiłeś okulary?;Did you use to wear glasses?;;
+Angielski;Gramatyka B1;Used to;;wybor;There used to be a shop here;Kiedyś był tu sklep;Kiedyś mieszkałem w Warszawie;Kiedyś grała na pianinie
+Angielski;Gramatyka B1;Sprawdzian · Gramatyka B1;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;My bike was stolen;Ukradziono mi rower;Zapytała, czy jestem gotowy;To jest mężczyzna, który mi pomógł
+Angielski;Gramatyka B1;Sprawdzian · Gramatyka B1;;kolejnosc;Zapytała, czy jestem gotowy;She asked if I was ready;;
+Angielski;Gramatyka B1;Sprawdzian · Gramatyka B1;;wpisz;To jest mężczyzna, który mi pomógł;This is the man who helped me;;
+Angielski;Gramatyka B1;Sprawdzian · Gramatyka B1;;kolejnosc;Kiedyś grała na pianinie;She used to play the piano;;
+Angielski;Gramatyka B1;Sprawdzian · Gramatyka B1;;wybor;The house was built in 1990;Dom został zbudowany w 1990 roku;Ukradziono mi rower;Zapytała, czy jestem gotowy
+Angielski;Gramatyka B1;Sprawdzian · Gramatyka B1;;wybor;He told me he would call;Powiedział mi, że zadzwoni;Ukradziono mi rower;Zapytała, czy jestem gotowy
+Angielski;Gramatyka B1;Sprawdzian · Gramatyka B1;;kolejnosc;Znam miejsce, gdzie możemy zjeść;I know a place where we can eat;;
+Angielski;Gramatyka B1;Sprawdzian · Gramatyka B1;;wpisz;Czy kiedyś nosiłeś okulary?;Did you use to wear glasses?;;
+Angielski;Uczucia i relacje;Uczucia;"Excited about znaczy podekscytowany czymś. Disappointed with to rozczarowany czymś. Proud of to dumny z.
+I'm so excited about the trip — Bardzo się cieszę na tę wycieczkę
+He gets nervous before tests — On denerwuje się przed sprawdzianami
+She was disappointed with the result — Była rozczarowana wynikiem
+Don't be afraid of the dark — Nie bój się ciemności
+I'm proud of you — Jestem z ciebie dumny";wybor;I'm so excited about the trip;Bardzo się cieszę na tę wycieczkę;On denerwuje się przed sprawdzianami;Była rozczarowana wynikiem
+Angielski;Uczucia i relacje;Uczucia;;kolejnosc;On denerwuje się przed sprawdzianami;He gets nervous before tests;;
+Angielski;Uczucia i relacje;Uczucia;;wpisz;Była rozczarowana wynikiem;She was disappointed with the result;;
+Angielski;Uczucia i relacje;Uczucia;;kolejnosc;Nie bój się ciemności;Don't be afraid of the dark;;
+Angielski;Uczucia i relacje;Uczucia;;wybor;I'm proud of you;Jestem z ciebie dumny;Bardzo się cieszę na tę wycieczkę;On denerwuje się przed sprawdzianami
+Angielski;Uczucia i relacje;Przyjaźń;"Count on znaczy liczyć na. Fall out to pokłócić się, a make up pogodzić się. Get on well to dobrze się dogadywać.
+We have been friends for years — Przyjaźnimy się od lat
+You can always count on me — Zawsze możesz na mnie liczyć
+We fell out last week — Pokłóciliśmy się w zeszłym tygodniu
+They made up quickly — Szybko się pogodzili
+I get on well with my sister — Dobrze dogaduję się z siostrą";wybor;We have been friends for years;Przyjaźnimy się od lat;Zawsze możesz na mnie liczyć;Pokłóciliśmy się w zeszłym tygodniu
+Angielski;Uczucia i relacje;Przyjaźń;;kolejnosc;Zawsze możesz na mnie liczyć;You can always count on me;;
+Angielski;Uczucia i relacje;Przyjaźń;;wpisz;Pokłóciliśmy się w zeszłym tygodniu;We fell out last week;;
+Angielski;Uczucia i relacje;Przyjaźń;;kolejnosc;Szybko się pogodzili;They made up quickly;;
+Angielski;Uczucia i relacje;Przyjaźń;;wybor;I get on well with my sister;Dobrze dogaduję się z siostrą;Przyjaźnimy się od lat;Zawsze możesz na mnie liczyć
+Angielski;Uczucia i relacje;Przeprosiny i podziękowania;"Sorry I'm late to przeprosiny za spóźnienie. Never mind znaczy nic nie szkodzi. No problem at all to żaden problem.
+I'm sorry I'm late — Przepraszam za spóźnienie
+It was my fault — To była moja wina
+Never mind — Nic nie szkodzi
+Thank you so much for your help — Bardzo dziękuję za pomoc
+No problem at all — Żaden problem";wybor;I'm sorry I'm late;Przepraszam za spóźnienie;To była moja wina;Nic nie szkodzi
+Angielski;Uczucia i relacje;Przeprosiny i podziękowania;;kolejnosc;To była moja wina;It was my fault;;
+Angielski;Uczucia i relacje;Przeprosiny i podziękowania;;wpisz;Nic nie szkodzi;Never mind;;
+Angielski;Uczucia i relacje;Przeprosiny i podziękowania;;kolejnosc;Bardzo dziękuję za pomoc;Thank you so much for your help;;
+Angielski;Uczucia i relacje;Przeprosiny i podziękowania;;wybor;No problem at all;Żaden problem;Przepraszam za spóźnienie;To była moja wina
+Angielski;Uczucia i relacje;Świętowanie;"Congratulations on mówimy z okazji czyjegoś sukcesu. Have a party znaczy urządzić imprezę. Make a toast to wznieść toast.
+Happy birthday to you — Wszystkiego najlepszego z okazji urodzin
+We're having a party on Saturday — W sobotę urządzamy imprezę
+Congratulations on your new job — Gratulacje z okazji nowej pracy
+Merry Christmas and a Happy New Year — Wesołych Świąt i szczęśliwego Nowego Roku
+Let's make a toast — Wznieśmy toast";wybor;Happy birthday to you;Wszystkiego najlepszego z okazji urodzin;W sobotę urządzamy imprezę;Gratulacje z okazji nowej pracy
+Angielski;Uczucia i relacje;Świętowanie;;kolejnosc;W sobotę urządzamy imprezę;We're having a party on Saturday;;
+Angielski;Uczucia i relacje;Świętowanie;;wpisz;Gratulacje z okazji nowej pracy;Congratulations on your new job;;
+Angielski;Uczucia i relacje;Świętowanie;;kolejnosc;Wesołych Świąt i szczęśliwego Nowego Roku;Merry Christmas and a Happy New Year;;
+Angielski;Uczucia i relacje;Świętowanie;;wybor;Let's make a toast;Wznieśmy toast;Wszystkiego najlepszego z okazji urodzin;W sobotę urządzamy imprezę
+Angielski;Uczucia i relacje;Sprawdzian · Uczucia i relacje;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;I'm proud of you;Jestem z ciebie dumny;Przyjaźnimy się od lat;To była moja wina
+Angielski;Uczucia i relacje;Sprawdzian · Uczucia i relacje;;kolejnosc;Przyjaźnimy się od lat;We have been friends for years;;
+Angielski;Uczucia i relacje;Sprawdzian · Uczucia i relacje;;wpisz;To była moja wina;It was my fault;;
+Angielski;Uczucia i relacje;Sprawdzian · Uczucia i relacje;;kolejnosc;Gratulacje z okazji nowej pracy;Congratulations on your new job;;
+Angielski;Uczucia i relacje;Sprawdzian · Uczucia i relacje;;wybor;He gets nervous before tests;On denerwuje się przed sprawdzianami;Jestem z ciebie dumny;Przyjaźnimy się od lat
+Angielski;Uczucia i relacje;Sprawdzian · Uczucia i relacje;;wybor;We fell out last week;Pokłóciliśmy się w zeszłym tygodniu;Jestem z ciebie dumny;Przyjaźnimy się od lat
+Angielski;Uczucia i relacje;Sprawdzian · Uczucia i relacje;;kolejnosc;Bardzo dziękuję za pomoc;Thank you so much for your help;;
+Angielski;Uczucia i relacje;Sprawdzian · Uczucia i relacje;;wpisz;Wznieśmy toast;Let's make a toast;;

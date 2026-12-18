@@ -187,6 +187,7 @@ function rhythmFinish(){
  var total=R.items.length,ok=R.ok,pct=Math.round(100*ok/total),key=id(I,J);stopRhythm();locked=true;
  S.best=S.best||{};var best=Math.max(pct,S.best[key]||0);S.best[key]=best;var pass=pct>=50,x=pass?5+Math.round(pct/10):0;
  if(pass){S.d[key]=1;delete S.errors[key]}else S.errors[key]=1;S.x+=x;S.days[day(0)]=(S.days[day(0)]||0)+x;save();
- show('<div class="hero">'+art+'<small>W rytmie</small><h1>'+pct+'%</h1><p>Trafione '+ok+' z '+total+' · najlepszy wynik '+best+'%'+(x?'<br>+'+x+' XP':'')+'</p></div><p>'+(pct>=90?'Świetny rytm!':pass?'Dobrze. Spróbuj zbliżyć się do 100%.':'Do zaliczenia potrzeba 50%. Zwolnij tempo i spróbuj ponownie.')+'</p>'+
+ var ev=pass?straznikReport('lesson',ok,total,true,x):null;
+ show('<div class="hero">'+art+'<small>W rytmie</small><h1>'+pct+'%</h1><p>Trafione '+ok+' z '+total+' · najlepszy wynik '+best+'%'+(x?'<br>+'+x+' XP':'')+'</p></div>'+straznikSlot(ev)+'<p>'+(pct>=90?'Świetny rytm!':pass?'Dobrze. Spróbuj zbliżyć się do 100%.':'Do zaliczenia potrzeba 50%. Zwolnij tempo i spróbuj ponownie.')+'</p>'+
  btn('Spróbuj ponownie','start('+I+','+J+')','primary')+btn('Wróć do piosenek','playlist()','choice'));
 }

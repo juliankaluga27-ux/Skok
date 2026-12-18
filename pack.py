@@ -26,7 +26,7 @@ for wide in [False,True]:
    body+=pack('16s16s'+q*2,section.encode(),name.encode(),base+pos,count)+ints(pos,3 if wide else 2,0,0,0x80000400 if section=='__text' else 0,0,0)+(ints(0) if wide else b'')
   return cmd(25 if wide else 1,body)
  libs=['/usr/lib/libSystem.B.dylib','/usr/lib/libobjc.A.dylib']+['/System/Library/Frameworks/'+n+'.framework/'+n for n in ['UIKit','Foundation','WebKit','AVFoundation']]
- imports=[(2,s) for s in ['objc_getClass','sel_registerName','objc_msgSend','objc_allocateClassPair','class_addMethod','objc_registerClassPair']]+[(3,'UIApplicationMain')]+([] if wide else [(2,'objc_msgSend_stret')])
+ imports=[(2,s) for s in ['objc_getClass','sel_registerName','objc_msgSend','objc_allocateClassPair','class_addMethod','objc_registerClassPair']]+[(3,'UIApplicationMain')]+([] if wide else [(2,'objc_msgSend_stret')])+[(1,'dlsym')]
  bind=b'\x72\x00\x51';strings=b'\0';symbols=b''
  for ordinal,s in imports:
   name=z('_'+s)
@@ -34,7 +34,7 @@ for wide in [False,True]:
   symbols+=pack('IBBH'+q,len(strings),1,0,ordinal<<8,0);strings+=name
  bind=pad(bind+b'\0')
  link=0xc000;st=link+len(bind);strtab=pad(strings);end=bind+symbols+strtab
- commands=[seg('__PAGEZERO',0,base,0,0,0),seg('__TEXT',base,0x8000,0,0x8000,5,'__text',0x4000,len(code)),seg('__DATA',base+0x8000,0x4000,0x8000,0x4000,3,'__data',0x8000,(len(imports)+1)*w),seg('__LINKEDIT',base+link,0x4000,link,len(end),1),
+ commands=[seg('__PAGEZERO',0,base,0,0,0),seg('__TEXT',base,0x8000,0,0x8000,5,'__text',0x4000,len(code)),seg('__DATA',base+0x8000,0x4000,0x8000,0x4000,3,'__data',0x8000,(len(imports)+5)*w),seg('__LINKEDIT',base+link,0x4000,link,len(end),1),
  cmd(0x80000022,ints(0,0,link,len(bind),0,0,0,0,0,0)),cmd(2,ints(st,len(imports),st+len(symbols),len(strtab))),cmd(11,ints(0,0,0,0,0,len(imports),*([0]*12))),
  cmd(14,ints(12)+z('/usr/lib/dyld')),cmd(27,uuid.uuid4().bytes),cmd(37,ints(ver,sdk)),cmd(0x80000028,pack('QQ',0x4000,0))]
  commands.extend(cmd(12,ints(24,2,65536,65536)+z(l)) for l in libs)

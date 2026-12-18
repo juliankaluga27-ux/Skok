@@ -93,7 +93,7 @@ def images():
 
 
 DESCRIPTION = ('Skok to kursy offline: angielski z dyktandami czytanymi przez dwóch lektorów US English, '
-               '75 lekcji w trzech modułach, nauka gry na pianinie z 10 piosenkami i trybem W rytmie oraz matematyka (beta). '
+               '100 lekcji od A1 do B1, nauka gry na pianinie z 13 piosenkami i trybem W rytmie oraz matematyka (beta, 100 lekcji). Nagrody za naukę w Strażniku. '
                'Postęp zapisuje się w pliku i zostaje po aktualizacji. Własne lekcje dodasz z pliku CSV.')
 
 
@@ -200,7 +200,7 @@ def main():
     notes = changelog.split('\n')[0].lstrip('- ')
     app = {
         'name': 'Skok', 'bundleIdentifier': info['CFBundleIdentifier'], 'developerName': 'Skok',
-        'subtitle': 'Angielski i pianino offline', 'localizedDescription': DESCRIPTION,
+        'subtitle': 'Angielski, pianino i matematyka offline', 'localizedDescription': DESCRIPTION,
         'iconURL': BASE + 'icon.png', 'tintColor': TINT.lstrip('#'), 'category': 'education',
         'versions': [{'version': info['CFBundleShortVersionString'], 'buildVersion': info['CFBundleVersion'],
                       'date': STAMP, 'localizedDescription': notes, 'downloadURL': ipa_url,

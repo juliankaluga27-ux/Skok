@@ -8,26 +8,39 @@ for ipa in glob.glob('Skok-*.ipa'):
  pc,sp,lr,r=(b.UC_ARM64_REG_PC,b.UC_ARM64_REG_SP,b.UC_ARM64_REG_LR,b.UC_ARM64_REG_X0) if wide else (a.UC_ARM_REG_PC,a.UC_ARM_REG_SP,a.UC_ARM_REG_LR,a.UC_ARM_REG_R0)
  vm.mem_map(0x100000,0x50000);vm.mem_write(0x100000,buf);vm.reg_write(sp,0x14f000)
  for i,x in enumerate(obj.bindings):vm.mem_write(0x108000+i*w,(0x120000+4*i).to_bytes(w,'little'))
- methods={};calls=[]
+ methods={};calls=[];straznik=[False];STRET=None if wide else 7;DLSYM=7 if wide else 8
  def read(p):return bytes(vm.mem_read(p,120)).split(b'\0')[0].decode()
  def hook(vm,addr,size,data):
   i=(addr-0x120000)//4
   arg=[vm.reg_read(r+n) for n in range(4)]
   if i==4:methods[read(arg[1])]=arg[2]
   if i==2:calls.append(read(arg[1]))
-  yes=i==2 and calls[-1] in ('respondsToSelector:','isKindOfClass:')
-  if i==7:vm.mem_write(arg[0],struct.pack('ffff',0,0,320,480))
+  yes=i==2 and (calls[-1] in ('respondsToSelector:','isKindOfClass:','writeToURL:atomically:encoding:error:') or straznik[0] and calls[-1]=='isEqualToString:')
+  if i==STRET:vm.mem_write(arg[0],struct.pack('ffff',0,0,320,480))
+  if i==DLSYM:calls.append('dlsym:'+read(arg[1]));vm.reg_write(r,0);vm.reg_write(pc,vm.reg_read(lr));return
   if i==6:vm.emu_stop();return
-  vm.reg_write(r,arg[0] if i==1 else 1 if yes else 0x130000);vm.reg_write(pc,vm.reg_read(lr))
- vm.hook_add(u.UC_HOOK_CODE,hook,begin=0x120000,end=0x120020)
+  no=i==2 and calls[-1]=='isEqualToString:' and not yes
+  vm.reg_write(r,arg[0] if i==1 else 1 if yes else 0 if no else 0x130000);vm.reg_write(pc,vm.reg_read(lr))
+ vm.hook_add(u.UC_HOOK_CODE,hook,begin=0x120000,end=0x120040)
  vm.emu_start(0x104000,0x140000,count=10000)
  vm.reg_write(lr,0x140000);vm.emu_start(methods['application:didFinishLaunchingWithOptions:'],0x140000,count=10000)
  assert calls[-1]=='loadFileURL:allowingReadAccessToURL:'
+ assert calls.count('addScriptMessageHandler:name:')==2 and calls.count('addUserScript:')==2,calls
  for need in ['setCategory:withOptions:error:','setMediaTypesRequiringUserActionForPlayback:','addScriptMessageHandler:name:','stringWithContentsOfURL:encoding:error:','addUserScript:','setAutoresizingMask:']:assert need in calls,need
  launch=len(calls)
  vm.reg_write(lr,0x140000);vm.emu_start(methods['userContentController:didReceiveScriptMessage:'],0x140000,count=10000)
  assert calls[launch:][-1]=='writeToURL:atomically:encoding:error:',calls[launch:]
  print(ipa,'start:',len(calls[:launch]),'wywolan, zapis postepu:',calls[launch:])
+ # Straznik: zdarzenia trafiaja do osobnego pliku, potem powiadomienie i zegar sprawdzania nagrod
+ straznik[0]=True;mark=len(calls)
+ vm.reg_write(lr,0x140000);vm.emu_start(methods['userContentController:didReceiveScriptMessage:'],0x140000,count=10000)
+ got=calls[mark:]
+ assert got.index('writeToURL:atomically:encoding:error:')<got.index('dlsym:notify_post')<got.index('scheduledTimerWithTimeInterval:target:selector:userInfo:repeats:'),got
+ assert 'straznik-zdarzenia.json' not in got
+ mark=len(calls)
+ vm.reg_write(lr,0x140000);vm.emu_start(methods['straznikTick:'],0x140000,count=10000)
+ assert 'stringWithContentsOfURL:encoding:error:' in calls[mark:],calls[mark:]
+ print(ipa,'Straznik:',got)
 
 # Signed packages: every DEB and the .tipa carry a valid ad hoc signature of the right kind,
 # sit at the path their jailbreak type expects and declare the matching architecture.

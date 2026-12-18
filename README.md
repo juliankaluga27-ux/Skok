@@ -1,5 +1,5 @@
-# Skok 3.5 beta
-Kurs angielskiego ma 75 lekcji i sprawdzianów w 15 rozdziałach, podzielonych na trzy moduły po 25 lekcji: Start · A1, Codzienność · A2 i Swobodne rozmowy · A2+. Do tego dochodzi 77 lekcji muzyki z 10 piosenkami i kurs matematyki w becie (jeden moduł, 25 lekcji).
+# Skok 3.6 beta
+Każdy kurs jest podzielony na moduły po 100 lekcji. Angielski ma 100 lekcji i sprawdzianów w 20 rozdziałach (moduł Od A1 do B1), matematyka w becie 100 lekcji w 20 rozdziałach, a muzyka 98 lekcji z 13 piosenkami. Skok współpracuje ze Strażnikiem, który daje dodatkowe minuty na iPadzie za naukę.
 
 ## Zapis postępu
 Aplikacja na iOS zapisuje postęp, XP i zaimportowane kursy w pliku skok-postep.json w folderze Dokumenty. Plik zostaje po aktualizacji, także po zmianie wariantu paczki. Na iOS 11 i nowszych widać go w aplikacji Pliki w folderze Na moim iPhonie › Skok, a na iOS 9–10 w iTunes w zakładce Udostępnianie plików. Przy instalacji z Cydii lub Sileo plik trafia do /var/mobile/Documents. Odinstalowanie aplikacji z kontenerem usuwa plik, dlatego w Profil › Ustawienia › Kopia postępu możesz zapisać kopię i wczytać ją później, także na innym urządzeniu albo w przeglądarce.
@@ -19,7 +19,7 @@ Nagrania czytają dwa neuronowe głosy US English z modelu Kokoro (licencja Apac
 - dwa dyktanda: wybierz Odtwórz lub Wolniej i wpisz usłyszane zdanie,
 - Posłuchaj i wybierz znaczenie: zdanie słychać tylko z nagrania, a odpowiedź wybierasz z trzech polskich tłumaczeń.
 
-Moduł 3 obejmuje rozumienie rozmów, zakupy i jedzenie, zdrowie, pracę i technologię oraz przyrodę i pogodę. Przy wpisywaniu odpowiedzi jedna literówka jest uznawana. Aplikacja pokazuje wtedy poprawną pisownię. Dotyczy to odpowiedzi od czterech znaków.
+Kurs prowadzi od powitań do poziomu B1. Ostatnie rozdziały to dom i mieszkanie, szkoła i nauka, wolny czas i kultura, gramatyka B1 (strona bierna, mowa zależna, zdania względne, used to) oraz uczucia i relacje. Przy wpisywaniu odpowiedzi jedna literówka jest uznawana. Aplikacja pokazuje wtedy poprawną pisownię. Dotyczy to odpowiedzi od czterech znaków.
 
 Przy testach na przeskoczenie potrzeba 8 z 10 poprawnych odpowiedzi przy jednej próbie na zadanie. Zaliczenie zalicza ten rozdział i wszystkie wcześniejsze, otwiera kolejny i kieruje tam przycisk Kontynuuj. Pominięte lekcje pozostają dostępne do ćwiczeń.
 
@@ -36,9 +36,20 @@ Muzyka jest zawsze widoczna na ścieżce nauki. Klawisze grają nagrane próbki 
 - Row, Row, Row Your Boat, amerykański kanon z XIX wieku, metrum 6/8 zapisane ćwierćnutami i ósemkami.
 - When the Saints Go Marching In, tradycyjny spiritual.
 - Au clair de la lune, francuska piosenka z XVIII wieku, dwa pierwsze wersy bez części środkowej.
+- Wiegenlied op. 49 nr 4 Johannesa Brahmsa, N. Simrock 1868.
+- Poranek z suity Peer Gynt nr 1 op. 46 Edvarda Griega, 1888, początkowy temat fletu w C-dur.
+- Oh! Susanna Stephena Fostera, 1848, zwrotka.
 
 ## Matematyka · beta
-Kurs jest włączony od razu, a w Profil › Ustawienia można go ukryć przełącznikiem Matematyka · beta. Pierwszy moduł ma 25 lekcji w pięciu rozdziałach: dodawanie i odejmowanie, mnożenie i dzielenie, kolejność działań, ułamki oraz procenty i życie codzienne (zakupy, czas). Każdy rozdział kończy sprawdzian. Zadania i odpowiedzi wylicza skrypt mat.py, więc wyniki są zawsze poprawne. W zadaniach z wpisywaniem liczy się dokładna liczba: 1,5 i 1.5 są uznawane, literówki nie. Na iOS 12.2 i nowszych pojawia się klawiatura numeryczna.
+Kurs jest włączony od razu, a w Profil › Ustawienia można go ukryć przełącznikiem Matematyka · beta. Moduł ma 100 lekcji w 20 rozdziałach: od dodawania i tabliczki mnożenia przez kolejność działań, ułamki zwykłe i dziesiętne, procenty, liczby ujemne, podzielność (NWD i NWW), jednostki, obwód i pole, kąty, proste równania, potęgi i pierwiastki, średnią i medianę po zadania tekstowe. Liczby ujemne są zawsze w zadaniach z wyborem, bo klawiatura liczbowa iOS nie ma minusa. Każdy rozdział kończy sprawdzian. Zadania i odpowiedzi wylicza skrypt mat.py, więc wyniki są zawsze poprawne. W zadaniach z wpisywaniem liczy się dokładna liczba: 1,5 i 1.5 są uznawane, literówki nie. Na iOS 12.2 i nowszych pojawia się klawiatura numeryczna.
+
+## Strażnik
+Strażnik to tweak kontroli rodzicielskiej na iPadzie z jailbreakiem (repozytorium juliankaluga27-ux/Straznik, od wersji 1.7.0). Za naukę w Skoku daje dziecku dodatkowe minuty. Skok tylko zgłasza zdarzenia i pokazuje nagrody, a liczbę minut, limity i zasady ustala admin w Strażniku.
+
+- Zdarzenia: po każdym ukończeniu Skok dopisuje zdarzenie do pliku `straznik-zdarzenia.json` (format `straznik-events-1`) w tym samym folderze Dokumenty co `skok-postep.json`. Typy to `lesson` (zwykła lekcja w dowolnym kursie, W rytmie od 50%), `exam` (sprawdzian rozdziału, `passed` tylko od 80% poprawnych za pierwszym razem) i `skok` (zdany test na przeskoczenie). Plik trzyma ostatnie 100 zdarzeń. Każde ukończenie ma nowe `id`, także powtórka lekcji. Zdarzenie powstaje dopiero po zapisaniu postępu.
+- Zapis: strona wysyła cały plik przez `webkit.messageHandlers.straznik`, a kod natywny zapisuje go atomowo i wysyła powiadomienie Darwin `pl.juliankaluga.straznik/skok`. Bez powiadomienia Strażnik i tak sprawdza plik co 3 sekundy.
+- Nagrody: Strażnik odpowiada w `straznik-nagrody.json` (format `straznik-rewards-1`). Przy starcie Skok wczytuje go jako `window.STRAZNIK_NAGRODY`, a po zgłoszeniu sprawdza go co sekundę przez 8 sekund i przekazuje zmiany do `straznikUpdate`. Na ekranie wyniku pojawia się „🛡 Strażnik sprawdza…”, a potem „🛡 Strażnik: +5 min”, „Dzisiejsze nagrody już zebrane” albo „Za powtórkę dziś bez nagrody”. Pozostałe statusy niczego nie pokazują. W Profilu karta „🛡 Nagrody Strażnika” pokazuje dzisiejsze minuty z limitem i zasady.
+- Gdy pliku nagród nie ma albo nagrody są wyłączone, integracji nie widać. W wersji w przeglądarce Skok niczego nie zgłasza. Format `skok-postep.json` i kopia postępu się nie zmieniły (lista zdarzeń jest osobno w localStorage).
 
 ## Urządzenia i ekran
 Aplikacja działa w pionie i w poziomie. Na iPadzie obsługuje wszystkie cztery orientacje. Na iPhonie w poziomie tekst nie powiększa się po obrocie, treść omija wycięcie ekranu, a dolny pasek jest niższy. Układ mieści się na ekranach od iPhone'a 5 i iPoda touch 5 w poziomie (568 × 320) po duże iPady. Na urządzeniach bez iOS 9 lub bez jailbreaku otwórz wersję w przeglądarce: https://juliankaluga27-ux.github.io/Skok/Skok.html. Na Androidzie, komputerze i w Safari możesz dodać ją do ekranu głównego. Działa wtedy jak aplikacja, również offline.

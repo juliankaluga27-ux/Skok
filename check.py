@@ -39,7 +39,7 @@ with sync_playwright() as pw:
  page.fill('#entry','good morning')
  page.get_by_text('Sprawdź',exact=True).click()
  assert page.get_by_text('Brawo!').is_visible()
- assert page.evaluate('Object.keys(audioFiles).length')==300
+ assert page.evaluate('Object.keys(audioFiles).length')==400
  page.evaluate('home(0);goLesson(6,0)')
  assert page.get_by_text('Test na przeskoczenie',exact=True).is_visible()
  page.get_by_text('Zacznij test').click()
@@ -95,15 +95,17 @@ with sync_playwright() as pw:
  page.evaluate('ask()');page.fill('#entry','zupelnie co innego')
  page.get_by_text('Sprawdź',exact=True).click()
  assert page.get_by_text('Poprawnie:',exact=False).first.is_visible() and not page.get_by_text('literówka').is_visible()
- # Moduły po 25 lekcji i przeskok, który zalicza też wcześniejsze rozdziały
+ # Moduły po 100 lekcji i przeskok, który zalicza też wcześniejsze rozdziały
  page.evaluate("localStorage.clear();S={c:1,x:0,d:{},days:{},errors:{},passed:{}};save();home(0)")
- assert page.locator('.module').count()==3 and 'moduł 3' in page.locator('main').inner_text().lower()
- assert page.locator('.module').first.inner_text().count('0 z 25')==1
+ assert page.locator('.module').count()==1 and 'Od A1 do B1' in page.locator('.module').inner_text()
+ page.evaluate('MODULE=25;home(0)');assert page.locator('.module').count()==4 and 'moduł 4' in page.locator('main').inner_text().lower()
+ page.evaluate('MODULE=100;home(0)')
+ assert page.locator('.module').first.inner_text().count('0 z 100')==1
  page.evaluate('beginJump(7)')
  for n in range(10):page.evaluate('(' + solve + ')(true)')
  assert page.evaluate('S.passed[0]&&S.passed[3]&&S.passed[6]&&S.passed[7]&&!S.passed[8]')
  page.evaluate('home(0)')
- assert '25 z 25' in page.locator('.module').first.inner_text()
+ assert '40 z 100' in page.locator('.module').first.inner_text()
  # Muzyka: tryb W rytmie z procentem poprawności
  page.evaluate("S.c=2;save();start(4,5);begin()")
  assert page.locator('.rnote').count()==page.evaluate('Q.length') and page.locator('.rline').count()==1
@@ -128,11 +130,11 @@ with sync_playwright() as pw:
  page.locator('.keys button').nth(0).click()
  assert page.locator('#played').inner_text()=='G C'
  page.evaluate('playlist()')
- assert page.get_by_role('button',name='Zagraj we własnym tempie  →',exact=True).count()==11 and 'Gdy święci maszerują' in page.locator('main').inner_text()
+ assert page.get_by_role('button',name='Zagraj we własnym tempie  →',exact=True).count()==14 and 'Gdy święci maszerują' in page.locator('main').inner_text()
  assert page.locator('.card .primary').first.inner_text().strip().endswith('W rytmie · na punkty')
  # Matematyka beta: moduł 25 lekcji, dokładne liczby bez tolerancji literówek
  page.evaluate("course(3)")
- assert page.locator('.module').count()==1 and '0 z 25' in page.locator('.module').inner_text() and 'beta' in page.locator('.hero').inner_text().lower()
+ assert page.locator('.module').count()==1 and '0 z 100' in page.locator('.module').inner_text() and 'beta' in page.locator('.hero').inner_text().lower()
  page.evaluate("start(3,3);begin();P=1;ask()")
  assert page.evaluate('mode')=='wpisz' and page.get_by_text('Wpisz odpowiedź').is_visible()
  assert page.locator('#entry').get_attribute('inputmode')=='decimal'
@@ -178,5 +180,67 @@ with sync_playwright() as pw:
  p2.get_by_role('button',name='Wczytaj',exact=True).click()
  p2.wait_for_load_state()
  assert p2.evaluate('S.x')==777 or p2.evaluate('localStorage.skok1').find('777')>=0
- print('Matematyka beta, migracja CSV, Literówka, moduły, przeskok wstecz, rytm i procent, zapis w pliku, kopia, pianino, wolna gra, poziom, audio, nowe zadania, ustawienia, test 7/10 i 8/10, zapis postępu, muzyka i CSV: OK')
+ # Strażnik: bez integracji (przeglądarka) nic nie widać i nie ma błędów
+ page.goto(Path('index.html').resolve().as_uri())
+ page.evaluate("course(1);start(0,0);begin();finish()")
+ assert page.locator('.straznik').count()==0 and page.evaluate('straznikEvents().length')==0
+ page.evaluate('home(2)');assert 'Nagrody Strażnika' not in page.locator('main').inner_text()
+ # Strażnik: podłożony plik nagród i przechwycone zdarzenia
+ import json,datetime
+ today=datetime.date.today().isoformat()
+ rewards={'format':'straznik-rewards-1','updated':1,'enabled':True,'child':'Zosia','rules':{'lesson':5,'exam':15,'skok':20,'perfect':0,'repeat':False},'today':{'day':today,'earned':25,'max':60},'results':{}}
+ ctx3=browser.new_context(viewport={'width':320,'height':650})
+ ctx3.add_init_script("window.sent=[];window.webkit={messageHandlers:{straznik:{postMessage:function(m){window.sent.push(m)}}}};window.STRAZNIK_NAGRODY="+json.dumps(rewards)+";")
+ p3=ctx3.new_page();p3.on('pageerror',lambda e: errors.append(str(e)));p3.on('console',lambda m: m.type=='error' and errors.append(m.text))
+ p3.goto(Path('index.html').resolve().as_uri())
+ def last():return json.loads(p3.evaluate('sent[sent.length-1]'))
+ p3.evaluate("course(1);start(0,0);begin();miss={};fails=0;finish();finish()")
+ assert p3.evaluate('sent.length')==1,'podwójne zgłoszenie'
+ f=last();e=f['events'][-1]
+ assert f['format']=='straznik-events-1' and f['app']=='Skok' and f['version']==open('VERSION').read().strip()
+ assert e['type']=='lesson' and e['course']=='en' and e['key']=='1-0-0' and e['perfect'] and e['passed'] and e['xp']==15 and len(e['id'])<=80 and e['id'].startswith('skok-')
+ assert p3.evaluate("JSON.parse(localStorage.skok1).d['1-0-0']")==1  # postęp zapisany przed zdarzeniem
+ assert p3.get_by_text('🛡 Strażnik sprawdza…').is_visible()
+ p3.evaluate("straznikUpdate(%s)"%json.dumps(dict(rewards,results={e['id']:{'minutes':5,'status':'ok','at':2}})))
+ assert p3.get_by_text('🛡 Strażnik: +5 min').is_visible()
+ # Powtórz lekcję: nowe ukończenie, nowe id, status repeat
+ p3.get_by_text('Powtórz lekcję').click();p3.evaluate("begin();miss={};fails=0;finish()")
+ f=last();e2=f['events'][-1]
+ assert len(f['events'])==2 and e2['id']!=e['id'] and e2['key']=='1-0-0'
+ p3.evaluate("straznikUpdate(%s)"%json.dumps(dict(rewards,results={e2['id']:{'minutes':0,'status':'repeat','at':3}})))
+ assert p3.get_by_text('Za powtórkę dziś bez nagrody').is_visible()
+ # Sprawdzian poniżej 80% za pierwszym razem: passed false; status limit
+ p3.evaluate("start(0,4);begin();miss={0:1,1:1,2:1};fails=3;finish()")
+ e3=last()['events'][-1]
+ assert e3['type']=='exam' and e3['passed'] is False and e3['correct']==e3['total']-3 and not e3['perfect']
+ p3.evaluate("straznikUpdate(%s)"%json.dumps(dict(rewards,results={e3['id']:{'minutes':0,'status':'limit','at':4}})))
+ assert p3.get_by_text('Dzisiejsze nagrody już zebrane').is_visible()
+ p3.evaluate("start(0,4);begin();miss={};fails=0;finish()")
+ e4=last()['events'][-1];assert e4['type']=='exam' and e4['passed'] is True
+ p3.evaluate("straznikUpdate(%s)"%json.dumps(dict(rewards,results={e4['id']:{'minutes':0,'status':'off','at':5}})))
+ assert p3.locator('.straznik').count()==0
+ # Matematyka, muzyka W rytmie i zdany przeskok
+ p3.evaluate("course(3);start(0,0);begin();miss={};fails=0;finish()");assert last()['events'][-1]['course']=='math'
+ p3.evaluate("course(2);start(4,5);begin();rStart()")
+ p3.evaluate("""(function(){for(var k=0;k<R.items.length;k++){R.start=nowT()-R.items[k].at*R.spb;rkey(R.items[k].n)}R.start=nowT()-(R.total+2)*R.spb})()""")
+ p3.wait_for_selector('.hero h1')
+ m=last()['events'][-1];assert m['type']=='lesson' and m['course']=='music' and m['perfect']
+ n=p3.evaluate('sent.length')
+ p3.evaluate("beginJump(2)")
+ for k in range(10):p3.evaluate('(' + solve + ')(false)')
+ assert p3.evaluate('sent.length')==n,'niezdany przeskok nie jest zgłaszany'
+ p3.evaluate("beginJump(2)")
+ for k in range(10):p3.evaluate('(' + solve + ')(true)')
+ j=last()['events'][-1];assert j['type']=='skok' and j['correct']==10 and j['key']=='1-2-4'
+ # Bez odpowiedzi przez 8 sekund napis znika
+ assert p3.locator('.straznik').count()==1;p3.wait_for_timeout(8300);assert p3.locator('.straznik').count()==0
+ # Profil: karta nagród z zasadami z pliku
+ p3.evaluate('home(2)');t=p3.locator('main').inner_text()
+ assert 'Nagrody Strażnika' in t and 'Dziś: 25 z 60 min' in t and 'Lekcja +5 min · Egzamin +15 min · Skok +20 min' in t,t
+ # Najwyżej 100 zdarzeń, a skok-postep.json bez nowych pól
+ p3.evaluate("for(var k=0;k<105;k++){straznikRun++;straznikReport('lesson',1,1,true,15)}")
+ assert len(last()['events'])==100 and p3.evaluate('straznikEvents().length')==100
+ assert 'straznik' not in p3.evaluate('backup()').lower().replace('"csv"','')
+ p3.evaluate("STRAZNIK_NAGRODY=null;home(2)");assert 'Nagrody Strażnika' not in p3.locator('main').inner_text()
+ print('Strażnik (zdarzenia, nagrody ok/limit/repeat, karta), Matematyka beta, migracja CSV, Literówka, moduły, przeskok wstecz, rytm i procent, zapis w pliku, kopia, pianino, wolna gra, poziom, audio, nowe zadania, ustawienia, test 7/10 i 8/10, zapis postępu, muzyka i CSV: OK')
  assert not errors,errors
