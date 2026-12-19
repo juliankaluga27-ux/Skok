@@ -14,7 +14,7 @@ with sync_playwright() as pw:
  assert 'Jailbreak' not in page.locator('main').inner_text()
  page.get_by_text('Ustawienia').click()
  assert 'Matematyka · beta' in page.locator('main').inner_text() and 'Muzyka · beta' not in page.locator('main').inner_text()
- page.get_by_role('switch').click()
+ page.locator('[onclick="toggleMath()"]').click()
  page.get_by_text('Nauka',exact=True).click()
  assert page.get_by_role('button',name='Muzyka',exact=True).count()==1 and page.get_by_role('button',name='Matematyka',exact=True).count()==0
  page.get_by_text('Muzyka',exact=True).click()
@@ -242,5 +242,17 @@ with sync_playwright() as pw:
  assert len(last()['events'])==100 and p3.evaluate('straznikEvents().length')==100
  assert 'straznik' not in p3.evaluate('backup()').lower().replace('"csv"','')
  p3.evaluate("STRAZNIK_NAGRODY=null;home(2)");assert 'Nagrody Strażnika' not in p3.locator('main').inner_text()
+ # Wyłączanie zadań ze słuchu: ustawienie i przycisk w trakcie lekcji
+ L="Q.filter(function(q){return q[2]==='sluch'||q[2]==='rozumienie'}).length"
+ page.goto(Path('index.html').resolve().as_uri())
+ page.evaluate("course(1);start(0,0)");assert page.evaluate(L)>=2
+ page.evaluate("P=Q.map(function(q){return q[2]}).indexOf('sluch');ask()")
+ page.get_by_text('Nie mogę teraz słuchać',exact=False).click()
+ assert page.evaluate(L)==0 and page.evaluate('mode')=='wpisz'
+ page.evaluate("home(2)");page.get_by_text('Ustawienia').click();page.locator('[onclick="toggleListen()"]').click()
+ assert page.evaluate('S.listen')==False and 'Wyłączone' in page.locator('main').inner_text()
+ page.evaluate("course(1);start(0,4)");assert page.evaluate(L)==0 and page.evaluate('Q.length')==11 and 'jedenaście zadań bez' in page.locator('main').inner_text()
+ page.evaluate("beginJump(2)");assert page.evaluate(L)==0 and page.evaluate('Q.length')==10
+ page.evaluate("toggleListen();course(1);start(0,1)");assert page.evaluate('S.listen')==True and page.evaluate(L)>=2
  print('Strażnik (zdarzenia, nagrody ok/limit/repeat, karta), Matematyka beta, migracja CSV, Literówka, moduły, przeskok wstecz, rytm i procent, zapis w pliku, kopia, pianino, wolna gra, poziom, audio, nowe zadania, ustawienia, test 7/10 i 8/10, zapis postępu, muzyka i CSV: OK')
  assert not errors,errors

@@ -21,7 +21,7 @@ function tapLogo(){
  }
 }
 function settings(){
- show(btn('‹ Profil','home(2)','bare')+'<h2>Ustawienia</h2><div class="card"><h3>Funkcje eksperymentalne</h3><div class="row"><b>Matematyka · beta</b><button role="switch" aria-checked="'+visible(3)+'" onclick="toggleMath()">'+(visible(3)?'Włączona':'Wyłączona')+'</button></div><p class="muted">Pierwszy moduł: 25 lekcji od dodawania do procentów.</p></div>'+backupCard()+
+ show(btn('‹ Profil','home(2)','bare')+'<h2>Ustawienia</h2><div class="card"><h3>Lekcje</h3><div class="row"><b>Zadania ze słuchu</b><button role="switch" aria-checked="'+(S.listen!==false)+'" onclick="toggleListen()">'+(S.listen!==false?'Włączone':'Wyłączone')+'</button></div><p class="muted">Wyłączone zastępują dyktanda i rozumienie ze słuchu zadaniami pisemnymi, np. gdy nie masz słuchawek.</p></div><div class="card"><h3>Funkcje eksperymentalne</h3><div class="row"><b>Matematyka · beta</b><button role="switch" aria-checked="'+visible(3)+'" onclick="toggleMath()">'+(visible(3)?'Włączona':'Wyłączona')+'</button></div><p class="muted">Pierwszy moduł: 25 lekcji od dodawania do procentów.</p></div>'+backupCard()+
  (S.secret?btn('Ukryj kurs jailbreaku','hideSecret()','choice'):'')+nav(-1));
 }
 function toggleMath(){
@@ -53,19 +53,19 @@ function goLesson(i,j){
 }
 function jumpIntro(i){
  placement=false;
- show(btn('‹ Angielski','course(1)','bare')+'<h2>Test na przeskoczenie</h2><div class="card"><h3>'+D[1][i][0]+'</h3><p>Zdobądź co najmniej 8 z 10 punktów, aby zaliczyć rozdział i otworzyć następny. Każde zadanie ma jedną próbę. Przygotuj dźwięk do dwóch zadań ze słuchu.</p></div>'+
+ show(btn('‹ Angielski','course(1)','bare')+'<h2>Test na przeskoczenie</h2><div class="card"><h3>'+D[1][i][0]+'</h3><p>Zdobądź co najmniej 8 z 10 punktów, aby zaliczyć rozdział i otworzyć następny. Każde zadanie ma jedną próbę.'+(listening()?' Przygotuj dźwięk do dwóch zadań ze słuchu.':'')+'</p></div>'+
  btn('Zacznij test','beginJump('+i+')','primary')+btn('Wróć na ścieżkę','course(1)','choice'));
 }
 function beginJump(i){
  S.c=1;
- placement=true;straznikRun++;I=i;J=4;P=0;fails=0;miss={};
+ placement=true;straznikRun++;skipListen=false;I=i;J=4;P=0;fails=0;miss={};
  var lessons=D[1][i][1].slice(0,4);
  var groups=lessons.map(function(l){return mix(l[2].slice(0,5))});
  Q=[];
  for(var k=0;k<8;k++)Q.push(groups[k%4].pop().concat([k%4===0?'luka':k%4===1?'kolejnosc':k%4===2?'wpisz':'wybor']));
  var oral=groups.map(function(g){return g.pop()});
- Q.splice(3,0,oral[0].concat(['sluch']));
- Q.splice(8,0,oral[2].concat(['rozumienie']));
+ Q.splice(3,0,oral[0].concat([listenMode('sluch')]));
+ Q.splice(8,0,oral[2].concat([listenMode('rozumienie')]));
  L=['Test na przeskoczenie','',Q];
  ask();
 }
@@ -95,9 +95,20 @@ function playEnglish(slow){
  var started=dictation.play();
  if(started&&started.catch)started.catch(function(){if(status)status.textContent='Sprawdź dźwięk i dotknij Odtwórz ponownie.'});
 }
+// Zadania ze słuchu można wyłączyć na stałe (Ustawienia) albo na resztę lekcji przyciskiem „Nie mogę teraz słuchać”.
+var skipListen=false;
+function listening(){return S.listen!==false&&!skipListen}
+function listenMode(m){return listening()||(m!=='sluch'&&m!=='rozumienie')?m:m==='sluch'?'wpisz':'slowo'}
+function cantListenButton(){return btn('🔇 Nie mogę teraz słuchać','cantListen()','bare')}
+function cantListen(){
+ skipListen=true;dictation.pause();
+ for(var k=P;k<Q.length;k++)if(Q[k][2]==='sluch'||Q[k][2]==='rozumienie')Q[k]=Q[k].slice(0,2).concat([listenMode(Q[k][2])]);
+ ask();
+}
+function toggleListen(){S.listen=S.listen===false;skipListen=false;save();settings()}
 function listeningTask(){
  return '<h2>Zapisz to, co słyszysz</h2><div class="row voice">'+btn('▶ Odtwórz','playEnglish(false)','hint')+btn('Wolniej','playEnglish(true)')+'</div><p id="voiceStatus" role="status"></p>'+
- '<form onsubmit="typed();return false"><input id="entry" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Odpowiedź po angielsku" placeholder="Wpisz po angielsku"><button class="primary">Sprawdź</button></form>';
+ '<form onsubmit="typed();return false"><input id="entry" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Odpowiedź po angielsku" placeholder="Wpisz po angielsku"><button class="primary">Sprawdź</button></form>'+cantListenButton();
 }
 function melodyStrip(){
  var cells='';

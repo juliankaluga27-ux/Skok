@@ -131,7 +131,7 @@ function wordTask(a){
 function meaningTask(a){
  answerText=a[1];
  options=mix([a[1]].concat(others(a,function(b){return b[1]})));
- return '<h2>Posłuchaj i wybierz znaczenie</h2><div class="row voice">'+btn('▶ Odtwórz','playEnglish(false)','hint')+btn('Wolniej','playEnglish(true)')+'</div><p id="voiceStatus" role="status"></p>'+choices();
+ return '<h2>Posłuchaj i wybierz znaczenie</h2><div class="row voice">'+btn('▶ Odtwórz','playEnglish(false)','hint')+btn('Wolniej','playEnglish(true)')+'</div><p id="voiceStatus" role="status"></p>'+choices()+cantListenButton();
 }
 var played=[];
 function freePlay(){
