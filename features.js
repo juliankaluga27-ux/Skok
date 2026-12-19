@@ -157,10 +157,11 @@ function restore(text){
  }catch(e){if(msg)msg.textContent=e.message||'Nie udało się wczytać kopii.'}
 }
 // Moduł to 100 kolejnych lekcji; rozdział należy do modułu, w którym się zaczyna.
-var MODULE=100,moduleNames=[['Jailbreak od podstaw'],['Od A1 do B1'],['Pianino od podstaw'],['Matematyka · beta']];
-function moduleOf(c,i){var n=0;for(var k=0;k<i;k++)n+=D[c][k][1].length;return Math.floor(n/MODULE)}
+var MODULE=100,LEVELS=[0,5,10,20],moduleNames=[['Jailbreak od podstaw'],['Pre A1 · Pierwsze kroki','A1 · Start','A2 · Codzienność','B1 · Swobodne rozmowy'],['Pianino od podstaw','Więcej piosenek'],['Matematyka · beta']];
+// Angielski dzieli się na poziomy CEFR (rozdziały od LEVELS), pozostałe kursy na moduły po 100 lekcji
+function moduleOf(c,i){if(c===1){var m=0;for(var k=1;k<LEVELS.length;k++)if(i>=LEVELS[k])m=k;return m}var n=0;for(var k=0;k<i;k++)n+=D[c][k][1].length;return Math.floor(n/MODULE)}
 function moduleCard(c,m){
  var done=0,total=0;
  D[c].forEach(function(u,i){if(moduleOf(c,i)!==m)return;u[1].forEach(function(l,j){total++;if(S.d[c+'-'+i+'-'+j]||(c===1&&S.passed[i]))done++})});
- return '<div class="module"><small>Moduł '+(m+1)+'</small><h3>'+((moduleNames[c]||[])[m]||'Moduł '+(m+1))+'</h3><p>'+done+' z '+total+' lekcji</p>'+bar(done,total)+'</div>';
+ return '<div class="module"><small>'+(c===1?'Poziom '+(m+1)+' z '+LEVELS.length:'Moduł '+(m+1))+'</small><h3>'+((moduleNames[c]||[])[m]||'Moduł '+(m+1))+'</h3><p>'+done+' z '+total+' lekcji</p>'+bar(done,total)+'</div>';
 }

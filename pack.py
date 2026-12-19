@@ -2,9 +2,9 @@ import struct,uuid,plistlib,zipfile,io
 from pathlib import Path
 from PIL import Image
 V=Path('VERSION').read_text().strip()
-# Numer kompilacji rośnie z każdą wersją, także poprawkową (3.6 -> 9, 3.6.1 -> 361)
+# Numer kompilacji rośnie z każdą wersją, także poprawkową (3.6.1 -> 361, 3.7 -> 370)
 parts=[int(x) for x in V.split('.')]+[0]
-BUILD=str(parts[0]+parts[1]) if len(V.split('.'))==2 else str(parts[0]*100+parts[1]*10+parts[2])
+BUILD=str(parts[0]*100+parts[1]*10+(parts[2] if len(parts)>2 else 0))
 def pack(fmt,*args):return struct.pack('<'+fmt,*args)
 def ints(*args):return pack('I'*len(args),*args)
 def pad(s,k=8):return s+b'\0'*(-len(s)%k)

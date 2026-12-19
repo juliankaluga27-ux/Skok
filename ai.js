@@ -36,7 +36,7 @@ function aiCard(){
  return '<div class="card"><h3>Utwórz kurs z AI · eksperyment</h3><p class="muted">Klucz zostaje tylko na tym urządzeniu. Temat trafia bezpośrednio do wybranego dostawcy, a koszt nalicza Twoje konto u niego.</p>'+
  '<label>Dostawca<select id="aiP" onchange="aiSwitch()">'+opt('openrouter','OpenRouter · wszystkie modele',c.p==='openrouter')+opt('claude','Claude API (Anthropic)',c.p==='claude')+'</select></label>'+
  '<label>Klucz API<input id="aiKey" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="'+(c.p==='claude'?'sk-ant-…':'sk-or-…')+'" value="'+escapeText(c.keys[c.p]||'')+'" onchange="aiKeep()"></label>'+
- '<label>Model<select id="aiModel" onchange="aiKeep()">'+list.map(function(m){return opt(m,m,m===cur)}).join('')+'</select></label>'+btn('Wczytaj listę modeli','aiModels()','bare')+
+ '<label>Model<select id="aiModel" onchange="aiKeep()">'+list.map(function(m){return opt(m,m,m===cur)}).join('')+'</select></label>'+'<div>'+btn('Wczytaj listę modeli','aiModels()','bare')+'</div>'+
  '<label>Temat kursu<input id="aiTopic" maxlength="200" placeholder="np. hiszpański w podróży, układ słoneczny"></label>'+
  '<label>Poziom<select id="aiLevel">'+['Pre A1 · zupełny start','A1 · początkujący','A2 · podstawowy','B1 · średni','Dla dzieci 7–10 lat','Szkoła podstawowa','Liceum'].map(function(l,i){return opt(l,l,i===1)}).join('')+'</select></label>'+
  '<label>Rozmiar<select id="aiSize">'+opt('1','1 rozdział · 4 lekcje',true)+opt('2','2 rozdziały · 8 lekcji')+opt('3','3 rozdziały · 12 lekcji')+'</select></label>'+

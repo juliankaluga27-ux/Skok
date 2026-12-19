@@ -1,5 +1,5 @@
-# Skok 3.6.1 beta
-Każdy kurs jest podzielony na moduły po 100 lekcji. Angielski ma 100 lekcji i sprawdzianów w 20 rozdziałach (moduł Od A1 do B1), matematyka w becie 100 lekcji w 20 rozdziałach, a muzyka 98 lekcji z 13 piosenkami. Skok współpracuje ze Strażnikiem, który daje dodatkowe minuty na iPadzie za naukę.
+# Skok 3.7 beta
+Angielski ma 150 lekcji i sprawdzianów w 30 rozdziałach, podzielonych na poziomy Pre A1, A1, A2 i B1. Matematyka w becie ma 100 lekcji w 20 rozdziałach, a muzyka 116 lekcji z 16 piosenkami. Pozostałe kursy dzielą się na moduły po 100 lekcji. Skok współpracuje ze Strażnikiem, który daje dodatkowe minuty na iPadzie za naukę.
 
 ## Zapis postępu
 Aplikacja na iOS zapisuje postęp, XP i zaimportowane kursy w pliku skok-postep.json w folderze Dokumenty. Plik zostaje po aktualizacji, także po zmianie wariantu paczki. Na iOS 11 i nowszych widać go w aplikacji Pliki w folderze Na moim iPhonie › Skok, a na iOS 9–10 w iTunes w zakładce Udostępnianie plików. Przy instalacji z Cydii lub Sileo plik trafia do /var/mobile/Documents. Odinstalowanie aplikacji z kontenerem usuwa plik, dlatego w Profil › Ustawienia › Kopia postępu możesz zapisać kopię i wczytać ją później, także na innym urządzeniu albo w przeglądarce.
@@ -19,7 +19,15 @@ Nagrania czytają dwa neuronowe głosy US English z modelu Kokoro (licencja Apac
 - dwa dyktanda: wybierz Odtwórz lub Wolniej i wpisz usłyszane zdanie,
 - Posłuchaj i wybierz znaczenie: zdanie słychać tylko z nagrania, a odpowiedź wybierasz z trzech polskich tłumaczeń.
 
-Kurs prowadzi od powitań do poziomu B1. Ostatnie rozdziały to dom i mieszkanie, szkoła i nauka, wolny czas i kultura, gramatyka B1 (strona bierna, mowa zależna, zdania względne, used to) oraz uczucia i relacje. Przy wpisywaniu odpowiedzi jedna literówka jest uznawana. Aplikacja pokazuje wtedy poprawną pisownię. Dotyczy to odpowiedzi od czterech znaków.
+Kurs ma cztery poziomy CEFR:
+- Pre A1 · Pierwsze kroki (5 rozdziałów): pierwsze słowa, ja i ty, w klasie, jedzenie i picie, ciało i ubrania. Krótkie wyrażenia dla zupełnie początkujących i dzieci.
+- A1 · Start (5 rozdziałów): od powitań po miasto i podróże.
+- A2 · Codzienność (10 rozdziałów): od gramatyki w praktyce po przyrodę i pogodę.
+- B1 · Swobodne rozmowy (10 rozdziałów): dom, szkoła, kultura, gramatyka B1 w dwóch częściach (strona bierna, mowa zależna, zdania względne, used to, present perfect continuous, drugi tryb warunkowy, must/might/can't, wish), uczucia, media, środowisko, podróże oraz praca i przyszłość.
+
+Przy aktualizacji z wersji 3.6 lub starszej postęp przesuwa się o pięć nowych rozdziałów Pre A1, a jeśli był już jakiś postęp w angielskim, poziom Pre A1 jest od razu zaliczony.
+
+Zadania ze słuchu można wyłączyć w Profil › Ustawienia › Zadania ze słuchu, np. gdy nie masz słuchawek. Dyktanda zamieniają się wtedy w tłumaczenie, a rozumienie ze słuchu w wybór słowa. Przycisk „Nie mogę teraz słuchać” robi to samo tylko w bieżącej lekcji. Przy wpisywaniu odpowiedzi jedna literówka jest uznawana. Aplikacja pokazuje wtedy poprawną pisownię. Dotyczy to odpowiedzi od czterech znaków.
 
 Przy testach na przeskoczenie potrzeba 8 z 10 poprawnych odpowiedzi przy jednej próbie na zadanie. Zaliczenie zalicza ten rozdział i wszystkie wcześniejsze, otwiera kolejny i kieruje tam przycisk Kontynuuj. Pominięte lekcje pozostają dostępne do ćwiczeń.
 
@@ -39,9 +47,20 @@ Muzyka jest zawsze widoczna na ścieżce nauki. Klawisze grają nagrane próbki 
 - Wiegenlied op. 49 nr 4 Johannesa Brahmsa, N. Simrock 1868.
 - Poranek z suity Peer Gynt nr 1 op. 46 Edvarda Griega, 1888, początkowy temat fletu w C-dur.
 - Oh! Susanna Stephena Fostera, 1848, zwrotka.
+- Old MacDonald Had a Farm, amerykańska piosenka ludowa.
+- This Old Man, angielska wyliczanka, English Folk-Songs for Schools 1906.
+- Kum ba yah, spiritual spisany w latach 20. XX wieku.
 
 ## Matematyka · beta
 Kurs jest włączony od razu, a w Profil › Ustawienia można go ukryć przełącznikiem Matematyka · beta. Moduł ma 100 lekcji w 20 rozdziałach: od dodawania i tabliczki mnożenia przez kolejność działań, ułamki zwykłe i dziesiętne, procenty, liczby ujemne, podzielność (NWD i NWW), jednostki, obwód i pole, kąty, proste równania, potęgi i pierwiastki, średnią i medianę po zadania tekstowe. Liczby ujemne są zawsze w zadaniach z wyborem, bo klawiatura liczbowa iOS nie ma minusa. Każdy rozdział kończy sprawdzian. Zadania i odpowiedzi wylicza skrypt mat.py, więc wyniki są zawsze poprawne. W zadaniach z wpisywaniem liczy się dokładna liczba: 1,5 i 1.5 są uznawane, literówki nie. Na iOS 12.2 i nowszych pojawia się klawiatura numeryczna.
+
+## Kursy z AI · eksperyment
+Po włączeniu w Profil › Ustawienia › Kursy z AI w Moich kursach CSV pojawia się karta Utwórz kurs z AI. Wybierz dostawcę, wpisz własny klucz API, model, temat i poziom, a Skok poprosi model o kurs w formacie CSV i zaimportuje go jak zwykły plik.
+- OpenRouter: wszystkie modele z listy openrouter.ai (Wczytaj listę modeli), klucz sk-or-….
+- Claude API (Anthropic): domyślnie claude-opus-5-5, do wyboru też Sonnet i Haiku albo pełna lista z /v1/models. Zapytania mają włączoną zapasową obsługę odmów po stronie serwera (fallbacks: default).
+- Prompt systemowy (AI_SYSTEM w ai.js) opisuje dokładnie format CSV Skoka, typy zadań i zasady treści dla dzieci.
+- Klucz API zostaje tylko w pamięci tej aplikacji na urządzeniu (localStorage skokAI). Nie trafia do skok-postep.json ani do kopii postępu. Temat kursu jest wysyłany bezpośrednio do wybranego dostawcy, a koszt nalicza Twoje konto u niego.
+- Gdy model zwróci niepoprawny plik, trafia on do pola tekstowego, gdzie można go poprawić i zaimportować ręcznie.
 
 ## Strażnik
 Strażnik to tweak kontroli rodzicielskiej na iPadzie z jailbreakiem (repozytorium juliankaluga27-ux/Straznik, od wersji 1.7.0). Za naukę w Skoku daje dziecku dodatkowe minuty. Skok tylko zgłasza zdarzenia i pokazuje nagrody, a liczbę minut, limity i zasady ustala admin w Strażniku.

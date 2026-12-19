@@ -31,7 +31,7 @@ with sync_playwright() as pw:
  page.reload()
  assert page.evaluate('S.secret&&S.math===false')
  page.get_by_text('Angielski',exact=True).click()
- page.evaluate('start(0,0);begin();P=5;ask()')
+ page.evaluate('start(5,0);begin();P=5;ask()')
  assert page.get_by_text('Zapisz to, co słyszysz').is_visible()
  assert 'Good morning' not in page.locator('main').inner_text()
  page.get_by_text('Odtwórz',exact=False).click()
@@ -39,8 +39,8 @@ with sync_playwright() as pw:
  page.fill('#entry','good morning')
  page.get_by_text('Sprawdź',exact=True).click()
  assert page.get_by_text('Brawo!').is_visible()
- assert page.evaluate('Object.keys(audioFiles).length')==400
- page.evaluate('home(0);goLesson(6,0)')
+ assert page.evaluate('Object.keys(audioFiles).length')==600
+ page.evaluate('home(0);goLesson(11,0)')
  assert page.get_by_text('Test na przeskoczenie',exact=True).is_visible()
  page.get_by_text('Zacznij test').click()
  solve="""function(correct){
@@ -54,16 +54,16 @@ with sync_playwright() as pw:
  page.evaluate('(' + solve + ')(false)')
  for n in range(1,10):page.evaluate('(' + solve + ')('+str(n>=3).lower()+')')
  assert page.get_by_text('7 / 10').is_visible()
- assert not page.evaluate('unlocked(7)')
- page.evaluate('beginJump(6)')
+ assert not page.evaluate('unlocked(12)')
+ page.evaluate('beginJump(11)')
  for n in range(10):page.evaluate('(' + solve + ')('+str(n>=2).lower()+')')
  assert page.get_by_text('8 / 10').is_visible()
  page.reload()
- assert page.evaluate('unlocked(7)&&isSkipped(6,0)')
- assert page.evaluate('!S.d["1-6-0"]')
- page.evaluate('course(1);goLesson(7,0)')
+ assert page.evaluate('unlocked(12)&&isSkipped(11,0)')
+ assert page.evaluate('!S.d["1-11-0"]')
+ page.evaluate('course(1);goLesson(12,0)')
  assert page.get_by_text('Trenuj dopasowywanie').is_visible()
- page.evaluate('course(1);start(11,0);begin();P=3;ask()')
+ page.evaluate('course(1);start(16,0);begin();P=3;ask()')
  assert page.get_by_text('Wybierz brakujące słowo').is_visible()
  assert page.evaluate('options.length==3&&options.indexOf(answerText)>=0&&document.querySelector("main .card b").textContent.indexOf("_____")>=0')
  page.get_by_role('button',name=page.evaluate('answerText'),exact=True).click()
@@ -87,7 +87,7 @@ with sync_playwright() as pw:
  page.wait_for_function('dictation.currentTime>0.02')
  # Jedna literówka jest akceptowana, dwie już nie
  page.goto(Path('index.html').resolve().as_uri())
- page.evaluate("course(1);start(0,1);begin();P=4;ask()")
+ page.evaluate("course(1);start(5,1);begin();P=4;ask()")
  assert page.evaluate('mode')=='wpisz'
  page.fill('#entry',page.evaluate('answerText').replace('a','e',1) if 'a' in page.evaluate('answerText') else page.evaluate('answerText')+'x')
  page.get_by_text('Sprawdź',exact=True).click()
@@ -97,15 +97,20 @@ with sync_playwright() as pw:
  assert page.get_by_text('Poprawnie:',exact=False).first.is_visible() and not page.get_by_text('literówka').is_visible()
  # Moduły po 100 lekcji i przeskok, który zalicza też wcześniejsze rozdziały
  page.evaluate("localStorage.clear();S={c:1,x:0,d:{},days:{},errors:{},passed:{}};save();home(0)")
- assert page.locator('.module').count()==1 and 'Od A1 do B1' in page.locator('.module').inner_text()
- page.evaluate('MODULE=25;home(0)');assert page.locator('.module').count()==4 and 'moduł 4' in page.locator('main').inner_text().lower()
- page.evaluate('MODULE=100;home(0)')
- assert page.locator('.module').first.inner_text().count('0 z 100')==1
- page.evaluate('beginJump(7)')
+ mods=[page.locator('.module').nth(k).inner_text() for k in range(page.locator('.module').count())]
+ assert len(mods)==4 and 'Pre A1' in mods[0] and '0 z 25' in mods[0] and 'A1 · Start' in mods[1] and 'A2' in mods[2] and '0 z 50' in mods[2] and 'B1' in mods[3] and '0 z 50' in mods[3],mods
+ assert page.evaluate('D[1].length')==30 and page.evaluate('D[1][0][0]')=='Pierwsze słowa'
+ page.evaluate('beginJump(12)')
  for n in range(10):page.evaluate('(' + solve + ')(true)')
- assert page.evaluate('S.passed[0]&&S.passed[3]&&S.passed[6]&&S.passed[7]&&!S.passed[8]')
+ assert page.evaluate('S.passed[0]&&S.passed[3]&&S.passed[11]&&S.passed[12]&&!S.passed[13]')
  page.evaluate('home(0)')
- assert '40 z 100' in page.locator('.module').first.inner_text()
+ assert '25 z 25' in page.locator('.module').nth(1).inner_text() and '15 z 50' in page.locator('.module').nth(2).inner_text()
+ # 3.7: migracja postępu z angielskiego o 5 rozdziałów i zaliczenie poziomu Pre A1
+ page.evaluate("localStorage.skok1=JSON.stringify({c:1,x:5,d:{'1-2-1':1,'2-3-0':1},days:{},errors:{'1-0-0':2},best:{'1-1-1':90},passed:{0:true,3:true},resume:3,v2:true,v35:true})")
+ page.reload()
+ assert page.evaluate("S.d['1-7-1']===1&&!S.d['1-2-1']&&S.d['2-3-0']===1&&S.errors['1-5-0']===2&&S.best['1-6-1']===90&&S.passed[5]&&S.passed[8]&&S.passed[0]&&S.passed[4]&&!S.passed[6]&&S.resume===8&&S.v37")
+ page.evaluate("localStorage.skok1=JSON.stringify({c:1,x:0,d:{},days:{},errors:{},v2:true,v35:true})");page.reload()
+ assert page.evaluate("S.v37&&!(S.passed&&S.passed[0])")
  # Muzyka: tryb W rytmie z procentem poprawności
  page.evaluate("S.c=2;save();start(4,5);begin()")
  assert page.locator('.rnote').count()==page.evaluate('Q.length') and page.locator('.rline').count()==1
@@ -130,7 +135,7 @@ with sync_playwright() as pw:
  page.locator('.keys button').nth(0).click()
  assert page.locator('#played').inner_text()=='G C'
  page.evaluate('playlist()')
- assert page.get_by_role('button',name='Zagraj we własnym tempie  →',exact=True).count()==14 and 'Gdy święci maszerują' in page.locator('main').inner_text()
+ assert page.get_by_role('button',name='Zagraj we własnym tempie  →',exact=True).count()==17 and 'Kumbaja' in page.locator('main').inner_text() and 'Gdy święci maszerują' in page.locator('main').inner_text()
  assert page.locator('.card .primary').first.inner_text().strip().endswith('W rytmie · na punkty')
  # Matematyka beta: moduł 25 lekcji, dokładne liczby bez tolerancji literówek
  page.evaluate("course(3)")
@@ -152,7 +157,7 @@ with sync_playwright() as pw:
  # Kursy CSV z wersji 3.4 przesuwają się z numeru 3 na 4 razem z postępem
  page.evaluate("localStorage.skokCSV=JSON.stringify([['Test',[['R',[['L','T',[['q','a','b','c','wybor']]]]]]]]);localStorage.skok1=JSON.stringify({c:3,x:5,d:{'3-0-0':1,'1-0-0':1},days:{},errors:{'3-1-0':1},v2:true,secret:false})")
  page.reload()
- assert page.evaluate("S.c===4&&S.d['4-0-0']===1&&S.d['1-0-0']===1&&!S.d['3-0-0']&&S.errors['4-1-0']===1")
+ assert page.evaluate("S.c===4&&S.d['4-0-0']===1&&S.d['1-5-0']===1&&!S.d['3-0-0']&&S.errors['4-1-0']===1")
  page.evaluate("localStorage.clear();S={c:2,x:0,d:{},days:{},errors:{},v2:true,v35:true};save();home(0)")
  # Pion i poziom: klawiatura mieści się na ekranie telefonu w poziomie
  page.set_viewport_size({'width':568,'height':320})

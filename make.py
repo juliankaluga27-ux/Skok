@@ -44,6 +44,11 @@ songs+=[
  ('Kołysanka','Johannes Brahms, Wiegenlied op. 49 nr 4, N. Simrock, 1868. Uproszczona linia melodii w C-dur.',[('224224','112112'),('2476554','1121112'),('1231123','1121112'),('1365467','1121113')]),
  ('Poranek','Edvard Grieg, Peer Gynt, suita nr 1 op. 46, Poranek (1888). Początkowy temat fletu przeniesiony do C-dur.',[('421012','hhhhh2'),('421012','hhhhh2'),('124245','hhhhh2'),('254210','hhhhh2')]),
  ('Oh! Susanna','Stephen Foster, Oh! Susanna, 1848. Zwrotka w uproszczeniu, w C-dur.',[('0124454201','hh11dh11dh'),('22101','11114'),('0124454201','hh11dh11dh'),('22110','11114')])]
+# 3.7: kolejne piosenki, znów na końcu listy
+songs+=[
+ ('Stary MacDonald','Amerykańska piosenka ludowa Old MacDonald Had a Farm, znana od początku XX w. Uproszczona linia melodii w C-dur.',[('0004554','1111112'),('22110','11114'),('0004554','1111112'),('22110','11114')]),
+ ('Ten staruszek','Angielska wyliczanka This Old Man, wydana m.in. w English Folk-Songs for Schools (1906). Uproszczona linia melodii w C-dur.',[('424424','112112'),('5432123','1111112'),('234000001234','hh11hhhhhhh2'),('4113210','1111114')]),
+ ('Kumbaja','Spiritual Kum ba yah, spisany w latach 20. XX w. Uproszczona linia melodii w C-dur.',[('02444554','hh111112'),('02444321','hh111112'),('02444554','hh111112'),('320110','111114')])]
 for title,src,parts in songs:
  songs_ls=[]
  for j,(s,dur) in enumerate(parts):

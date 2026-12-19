@@ -15,6 +15,8 @@ from pathlib import Path
 
 VOICES = ['af_heart', 'am_michael']
 SPEED = 0.92
+# Krótkie zwroty, które pierwszy głos czytał niewyraźnie (sprawdzone przez Whisper), czyta drugi
+RETAKE = {'It is red', 'three books', 'a big school bag', 'Do you like cake?'}
 AUDIO = Path('audio')
 
 
@@ -45,7 +47,7 @@ def main(model_dir):
         target = filename(sentence)
         if target.exists():
             continue
-        samples, rate = tts.create(sentence, voice=VOICES[k % 2], speed=SPEED, lang='en-us')
+        samples, rate = tts.create(sentence, voice=VOICES[(k + (sentence in RETAKE)) % 2], speed=SPEED, lang='en-us')
         with tempfile.NamedTemporaryFile(suffix='.wav') as wav:
             soundfile.write(wav.name, samples, rate)
             subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', wav.name,
@@ -53,7 +55,7 @@ def main(model_dir):
                                    'silenceremove=start_periods=1:start_threshold=-50dB,areverse,'
                                    'adelay=120,apad=pad_dur=0.25,loudnorm=I=-18:TP=-2',
                             '-ar', '24000', '-ac', '1', '-b:a', '40k', str(target)], check=True)
-        print(target, VOICES[k % 2], sentence)
+        print(target, VOICES[(k + (sentence in RETAKE)) % 2], sentence)
     keep = {filename(s) for s in wanted}
     for old in AUDIO.glob('en-*.mp3'):
         if old not in keep:

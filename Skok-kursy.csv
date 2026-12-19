@@ -1,4 +1,244 @@
 ﻿kurs;rozdzial;lekcja;teoria;typ;polecenie;odpowiedz;opcja2;opcja3
+Angielski;Pierwsze słowa;Kolory;"Kolor stoi przed rzeczą: a red car. Gdy mówisz It is, kolor może stać sam: It is red.
+It is red — To jest czerwone
+a blue car — niebieski samochód
+a green apple — zielone jabłko
+My bag is black — Moja torba jest czarna
+I like yellow — Lubię żółty";wybor;It is red;To jest czerwone;niebieski samochód;zielone jabłko
+Angielski;Pierwsze słowa;Kolory;;kolejnosc;niebieski samochód;a blue car;;
+Angielski;Pierwsze słowa;Kolory;;wpisz;zielone jabłko;a green apple;;
+Angielski;Pierwsze słowa;Kolory;;kolejnosc;Moja torba jest czarna;My bag is black;;
+Angielski;Pierwsze słowa;Kolory;;wybor;I like yellow;Lubię żółty;To jest czerwone;niebieski samochód
+Angielski;Pierwsze słowa;Liczby;"Gdy rzeczy jest więcej niż jedna, dodaj -s: two dogs, three books. Wiek podajesz z I am: I am ten.
+one cat — jeden kot
+two dogs — dwa psy
+three books — trzy książki
+I am ten — Mam dziesięć lat
+five apples — pięć jabłek";wybor;one cat;jeden kot;dwa psy;trzy książki
+Angielski;Pierwsze słowa;Liczby;;kolejnosc;dwa psy;two dogs;;
+Angielski;Pierwsze słowa;Liczby;;wpisz;trzy książki;three books;;
+Angielski;Pierwsze słowa;Liczby;;kolejnosc;Mam dziesięć lat;I am ten;;
+Angielski;Pierwsze słowa;Liczby;;wybor;five apples;pięć jabłek;jeden kot;dwa psy
+Angielski;Pierwsze słowa;Rodzina;"Mum i dad to mama i tata, a grandma i grandpa babcia i dziadek. My znaczy mój, moja albo moje.
+This is my mum — To jest moja mama
+This is my dad — To jest mój tata
+my little sister — moja młodsza siostra
+my grandma and grandpa — moja babcia i dziadek
+I love my family — Kocham moją rodzinę";wybor;This is my mum;To jest moja mama;To jest mój tata;moja młodsza siostra
+Angielski;Pierwsze słowa;Rodzina;;kolejnosc;To jest mój tata;This is my dad;;
+Angielski;Pierwsze słowa;Rodzina;;wpisz;moja młodsza siostra;my little sister;;
+Angielski;Pierwsze słowa;Rodzina;;kolejnosc;moja babcia i dziadek;my grandma and grandpa;;
+Angielski;Pierwsze słowa;Rodzina;;wybor;I love my family;Kocham moją rodzinę;To jest moja mama;To jest mój tata
+Angielski;Pierwsze słowa;Zwierzęta;"Big znaczy duży, a small mały. Can mówi, co ktoś umie: The bird can fly.
+a big dog — duży pies
+a small cat — mały kot
+The bird can fly — Ptak umie latać
+I have a fish — Mam rybkę
+Horses are big — Konie są duże";wybor;a big dog;duży pies;mały kot;Ptak umie latać
+Angielski;Pierwsze słowa;Zwierzęta;;kolejnosc;mały kot;a small cat;;
+Angielski;Pierwsze słowa;Zwierzęta;;wpisz;Ptak umie latać;The bird can fly;;
+Angielski;Pierwsze słowa;Zwierzęta;;kolejnosc;Mam rybkę;I have a fish;;
+Angielski;Pierwsze słowa;Zwierzęta;;wybor;Horses are big;Konie są duże;duży pies;mały kot
+Angielski;Pierwsze słowa;Sprawdzian · Pierwsze słowa;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;It is red;To jest czerwone;dwa psy;moja młodsza siostra
+Angielski;Pierwsze słowa;Sprawdzian · Pierwsze słowa;;kolejnosc;dwa psy;two dogs;;
+Angielski;Pierwsze słowa;Sprawdzian · Pierwsze słowa;;wpisz;moja młodsza siostra;my little sister;;
+Angielski;Pierwsze słowa;Sprawdzian · Pierwsze słowa;;kolejnosc;Mam rybkę;I have a fish;;
+Angielski;Pierwsze słowa;Sprawdzian · Pierwsze słowa;;wybor;a green apple;zielone jabłko;To jest czerwone;dwa psy
+Angielski;Pierwsze słowa;Sprawdzian · Pierwsze słowa;;wybor;I am ten;Mam dziesięć lat;To jest czerwone;dwa psy
+Angielski;Pierwsze słowa;Sprawdzian · Pierwsze słowa;;kolejnosc;Kocham moją rodzinę;I love my family;;
+Angielski;Pierwsze słowa;Sprawdzian · Pierwsze słowa;;wpisz;duży pies;a big dog;;
+Angielski;Ja i ty;Tak i nie;"Yes, please przyjmuje propozycję, a No, thank you grzecznie odmawia. I don't know znaczy nie wiem.
+Yes, please — Tak, poproszę
+No, thank you — Nie, dziękuję
+Yes, I am — Tak, jestem
+No, I'm not — Nie, nie jestem
+I don't know — Nie wiem";wybor;Yes, please;Tak, poproszę;Nie, dziękuję;Tak, jestem
+Angielski;Ja i ty;Tak i nie;;kolejnosc;Nie, dziękuję;No, thank you;;
+Angielski;Ja i ty;Tak i nie;;wpisz;Tak, jestem;Yes, I am;;
+Angielski;Ja i ty;Tak i nie;;kolejnosc;Nie, nie jestem;No, I'm not;;
+Angielski;Ja i ty;Tak i nie;;wybor;I don't know;Nie wiem;Tak, poproszę;Nie, dziękuję
+Angielski;Ja i ty;To jest;"This wskazuje coś blisko, that coś dalej. Gdy rzeczy jest więcej, mów these are.
+This is a pen — To jest długopis
+That is a door — Tamto to drzwi
+It is a house — To jest dom
+These are my socks — To są moje skarpetki
+What is this? — Co to jest?";wybor;This is a pen;To jest długopis;Tamto to drzwi;To jest dom
+Angielski;Ja i ty;To jest;;kolejnosc;Tamto to drzwi;That is a door;;
+Angielski;Ja i ty;To jest;;wpisz;To jest dom;It is a house;;
+Angielski;Ja i ty;To jest;;kolejnosc;To są moje skarpetki;These are my socks;;
+Angielski;Ja i ty;To jest;;wybor;What is this?;Co to jest?;To jest długopis;Tamto to drzwi
+Angielski;Ja i ty;Gdzie jest;"On znaczy na, under pod, a in w. O miejsce pytasz Where is…?
+Where is the ball? — Gdzie jest piłka?
+It's on the table — Jest na stole
+It's under the bed — Jest pod łóżkiem
+The cat is in the box — Kot jest w pudełku
+Where are you? — Gdzie jesteś?";wybor;Where is the ball?;Gdzie jest piłka?;Jest na stole;Jest pod łóżkiem
+Angielski;Ja i ty;Gdzie jest;;kolejnosc;Jest na stole;It's on the table;;
+Angielski;Ja i ty;Gdzie jest;;wpisz;Jest pod łóżkiem;It's under the bed;;
+Angielski;Ja i ty;Gdzie jest;;kolejnosc;Kot jest w pudełku;The cat is in the box;;
+Angielski;Ja i ty;Gdzie jest;;wybor;Where are you?;Gdzie jesteś?;Gdzie jest piłka?;Jest na stole
+Angielski;Ja i ty;Mój i twój;"My znaczy mój, your twój, his jego, a her jej. To słowo stoi zawsze przed rzeczą.
+my book — moja książka
+your pen — twój długopis
+his ball — jego piłka
+her doll — jej lalka
+Is this your bag? — Czy to twoja torba?";wybor;my book;moja książka;twój długopis;jego piłka
+Angielski;Ja i ty;Mój i twój;;kolejnosc;twój długopis;your pen;;
+Angielski;Ja i ty;Mój i twój;;wpisz;jego piłka;his ball;;
+Angielski;Ja i ty;Mój i twój;;kolejnosc;jej lalka;her doll;;
+Angielski;Ja i ty;Mój i twój;;wybor;Is this your bag?;Czy to twoja torba?;moja książka;twój długopis
+Angielski;Ja i ty;Sprawdzian · Ja i ty;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;No, thank you;Nie, dziękuję;To jest dom;Kot jest w pudełku
+Angielski;Ja i ty;Sprawdzian · Ja i ty;;kolejnosc;To jest dom;It is a house;;
+Angielski;Ja i ty;Sprawdzian · Ja i ty;;wpisz;Kot jest w pudełku;The cat is in the box;;
+Angielski;Ja i ty;Sprawdzian · Ja i ty;;kolejnosc;Czy to twoja torba?;Is this your bag?;;
+Angielski;Ja i ty;Sprawdzian · Ja i ty;;wybor;No, I'm not;Nie, nie jestem;Nie, dziękuję;To jest dom
+Angielski;Ja i ty;Sprawdzian · Ja i ty;;wybor;What is this?;Co to jest?;Nie, dziękuję;To jest dom
+Angielski;Ja i ty;Sprawdzian · Ja i ty;;kolejnosc;Gdzie jest piłka?;Where is the ball?;;
+Angielski;Ja i ty;Sprawdzian · Ja i ty;;wpisz;twój długopis;your pen;;
+Angielski;W klasie;Przybory;"Przed słowem zaczynającym się samogłoską piszemy an: an orange eraser. W pozostałych przypadkach a.
+a red pencil — czerwony ołówek
+my new ruler — moja nowa linijka
+an orange eraser — pomarańczowa gumka
+a big school bag — duży plecak
+I have a notebook — Mam zeszyt";wybor;a red pencil;czerwony ołówek;moja nowa linijka;pomarańczowa gumka
+Angielski;W klasie;Przybory;;kolejnosc;moja nowa linijka;my new ruler;;
+Angielski;W klasie;Przybory;;wpisz;pomarańczowa gumka;an orange eraser;;
+Angielski;W klasie;Przybory;;kolejnosc;duży plecak;a big school bag;;
+Angielski;W klasie;Przybory;;wybor;I have a notebook;Mam zeszyt;czerwony ołówek;moja nowa linijka
+Angielski;W klasie;Polecenia;"Polecenie zaczyna się od czasownika: Open, Sit down, Listen. Dodaj please, żeby brzmiało uprzejmie.
+Open your book — Otwórz książkę
+Close the window — Zamknij okno
+Sit down, please — Usiądź, proszę
+Stand up — Wstań
+Listen and repeat — Posłuchaj i powtórz";wybor;Open your book;Otwórz książkę;Zamknij okno;Usiądź, proszę
+Angielski;W klasie;Polecenia;;kolejnosc;Zamknij okno;Close the window;;
+Angielski;W klasie;Polecenia;;wpisz;Usiądź, proszę;Sit down, please;;
+Angielski;W klasie;Polecenia;;kolejnosc;Wstań;Stand up;;
+Angielski;W klasie;Polecenia;;wybor;Listen and repeat;Posłuchaj i powtórz;Otwórz książkę;Zamknij okno
+Angielski;W klasie;Pytania w klasie;"Can I…? to prośba o pozwolenie. What does it mean? pyta o znaczenie słowa.
+Can I open the window? — Czy mogę otworzyć okno?
+How do you say it in English? — Jak to powiedzieć po angielsku?
+What does it mean? — Co to znaczy?
+Can I have a pencil? — Czy mogę dostać ołówek?
+Can you say it again? — Czy możesz powtórzyć?";wybor;Can I open the window?;Czy mogę otworzyć okno?;Jak to powiedzieć po angielsku?;Co to znaczy?
+Angielski;W klasie;Pytania w klasie;;kolejnosc;Jak to powiedzieć po angielsku?;How do you say it in English?;;
+Angielski;W klasie;Pytania w klasie;;wpisz;Co to znaczy?;What does it mean?;;
+Angielski;W klasie;Pytania w klasie;;kolejnosc;Czy mogę dostać ołówek?;Can I have a pencil?;;
+Angielski;W klasie;Pytania w klasie;;wybor;Can you say it again?;Czy możesz powtórzyć?;Czy mogę otworzyć okno?;Jak to powiedzieć po angielsku?
+Angielski;W klasie;Kształty i rozmiary;"Long znaczy długi, a short krótki. Heavy to ciężki, a light lekki.
+a big circle — duże koło
+a small square — mały kwadrat
+a long pencil — długi ołówek
+a short ruler — krótka linijka
+The box is heavy — Pudełko jest ciężkie";wybor;a big circle;duże koło;mały kwadrat;długi ołówek
+Angielski;W klasie;Kształty i rozmiary;;kolejnosc;mały kwadrat;a small square;;
+Angielski;W klasie;Kształty i rozmiary;;wpisz;długi ołówek;a long pencil;;
+Angielski;W klasie;Kształty i rozmiary;;kolejnosc;krótka linijka;a short ruler;;
+Angielski;W klasie;Kształty i rozmiary;;wybor;The box is heavy;Pudełko jest ciężkie;duże koło;mały kwadrat
+Angielski;W klasie;Sprawdzian · W klasie;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;an orange eraser;pomarańczowa gumka;Wstań;Czy możesz powtórzyć?
+Angielski;W klasie;Sprawdzian · W klasie;;kolejnosc;Wstań;Stand up;;
+Angielski;W klasie;Sprawdzian · W klasie;;wpisz;Czy możesz powtórzyć?;Can you say it again?;;
+Angielski;W klasie;Sprawdzian · W klasie;;kolejnosc;duże koło;a big circle;;
+Angielski;W klasie;Sprawdzian · W klasie;;wybor;I have a notebook;Mam zeszyt;pomarańczowa gumka;Wstań
+Angielski;W klasie;Sprawdzian · W klasie;;wybor;Open your book;Otwórz książkę;pomarańczowa gumka;Wstań
+Angielski;W klasie;Sprawdzian · W klasie;;kolejnosc;Jak to powiedzieć po angielsku?;How do you say it in English?;;
+Angielski;W klasie;Sprawdzian · W klasie;;wpisz;długi ołówek;a long pencil;;
+Angielski;Jedzenie i picie;Owoce;"Gdy mówisz o owocach ogólnie, użyj liczby mnogiej: I like bananas.
+I like bananas — Lubię banany
+Oranges are sweet — Pomarańcze są słodkie
+I want a pear — Chcę gruszkę
+Strawberries are red — Truskawki są czerwone
+a bunch of grapes — kiść winogron";wybor;I like bananas;Lubię banany;Pomarańcze są słodkie;Chcę gruszkę
+Angielski;Jedzenie i picie;Owoce;;kolejnosc;Pomarańcze są słodkie;Oranges are sweet;;
+Angielski;Jedzenie i picie;Owoce;;wpisz;Chcę gruszkę;I want a pear;;
+Angielski;Jedzenie i picie;Owoce;;kolejnosc;Truskawki są czerwone;Strawberries are red;;
+Angielski;Jedzenie i picie;Owoce;;wybor;a bunch of grapes;kiść winogron;Lubię banany;Pomarańcze są słodkie
+Angielski;Jedzenie i picie;Napoje;"A glass of to szklanka, a a cup of filiżanka lub kubek. I'm thirsty znaczy chce mi się pić.
+a glass of milk — szklanka mleka
+a cup of tea — filiżanka herbaty
+I'm thirsty — Chce mi się pić
+Water, please — Wodę, proszę
+I like orange juice — Lubię sok pomarańczowy";wybor;a glass of milk;szklanka mleka;filiżanka herbaty;Chce mi się pić
+Angielski;Jedzenie i picie;Napoje;;kolejnosc;filiżanka herbaty;a cup of tea;;
+Angielski;Jedzenie i picie;Napoje;;wpisz;Chce mi się pić;I'm thirsty;;
+Angielski;Jedzenie i picie;Napoje;;kolejnosc;Wodę, proszę;Water, please;;
+Angielski;Jedzenie i picie;Napoje;;wybor;I like orange juice;Lubię sok pomarańczowy;szklanka mleka;filiżanka herbaty
+Angielski;Jedzenie i picie;Lubię i nie lubię;"I like znaczy lubię, a I don't like nie lubię. Na Do you like…? odpowiesz Yes, I do albo No, I don't.
+I like pizza — Lubię pizzę
+I don't like fish — Nie lubię ryb
+Do you like cake? — Czy lubisz ciasto?
+Yes, I do — Tak, lubię
+My favourite food is pasta — Moje ulubione jedzenie to makaron";wybor;I like pizza;Lubię pizzę;Nie lubię ryb;Czy lubisz ciasto?
+Angielski;Jedzenie i picie;Lubię i nie lubię;;kolejnosc;Nie lubię ryb;I don't like fish;;
+Angielski;Jedzenie i picie;Lubię i nie lubię;;wpisz;Czy lubisz ciasto?;Do you like cake?;;
+Angielski;Jedzenie i picie;Lubię i nie lubię;;kolejnosc;Tak, lubię;Yes, I do;;
+Angielski;Jedzenie i picie;Lubię i nie lubię;;wybor;My favourite food is pasta;Moje ulubione jedzenie to makaron;Lubię pizzę;Nie lubię ryb
+Angielski;Jedzenie i picie;Posiłki;"Breakfast to śniadanie, lunch obiad w środku dnia, a dinner kolacja. Hungry znaczy głodny.
+breakfast at eight — śniadanie o ósmej
+I eat lunch at school — Jem obiad w szkole
+We eat dinner at six — Jemy kolację o szóstej
+I'm hungry — Jestem głodny
+Enjoy your meal — Smacznego";wybor;breakfast at eight;śniadanie o ósmej;Jem obiad w szkole;Jemy kolację o szóstej
+Angielski;Jedzenie i picie;Posiłki;;kolejnosc;Jem obiad w szkole;I eat lunch at school;;
+Angielski;Jedzenie i picie;Posiłki;;wpisz;Jemy kolację o szóstej;We eat dinner at six;;
+Angielski;Jedzenie i picie;Posiłki;;kolejnosc;Jestem głodny;I'm hungry;;
+Angielski;Jedzenie i picie;Posiłki;;wybor;Enjoy your meal;Smacznego;śniadanie o ósmej;Jem obiad w szkole
+Angielski;Jedzenie i picie;Sprawdzian · Jedzenie i picie;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Strawberries are red;Truskawki są czerwone;Lubię sok pomarańczowy;Lubię pizzę
+Angielski;Jedzenie i picie;Sprawdzian · Jedzenie i picie;;kolejnosc;Lubię sok pomarańczowy;I like orange juice;;
+Angielski;Jedzenie i picie;Sprawdzian · Jedzenie i picie;;wpisz;Lubię pizzę;I like pizza;;
+Angielski;Jedzenie i picie;Sprawdzian · Jedzenie i picie;;kolejnosc;Jem obiad w szkole;I eat lunch at school;;
+Angielski;Jedzenie i picie;Sprawdzian · Jedzenie i picie;;wybor;I like bananas;Lubię banany;Truskawki są czerwone;Lubię sok pomarańczowy
+Angielski;Jedzenie i picie;Sprawdzian · Jedzenie i picie;;wybor;a cup of tea;filiżanka herbaty;Truskawki są czerwone;Lubię sok pomarańczowy
+Angielski;Jedzenie i picie;Sprawdzian · Jedzenie i picie;;kolejnosc;Czy lubisz ciasto?;Do you like cake?;;
+Angielski;Jedzenie i picie;Sprawdzian · Jedzenie i picie;;wpisz;Jestem głodny;I'm hungry;;
+Angielski;Ciało i ubrania;Ciało;"Touch znaczy dotknij. Ręce to hands, stopy feet, a oczy eyes. Hair to włosy i nie dodajemy -s.
+Touch your nose — Dotknij nosa
+I have two hands — Mam dwie ręce
+She has long hair — Ona ma długie włosy
+My feet are cold — Moje stopy są zimne
+Open your eyes — Otwórz oczy";wybor;Touch your nose;Dotknij nosa;Mam dwie ręce;Ona ma długie włosy
+Angielski;Ciało i ubrania;Ciało;;kolejnosc;Mam dwie ręce;I have two hands;;
+Angielski;Ciało i ubrania;Ciało;;wpisz;Ona ma długie włosy;She has long hair;;
+Angielski;Ciało i ubrania;Ciało;;kolejnosc;Moje stopy są zimne;My feet are cold;;
+Angielski;Ciało i ubrania;Ciało;;wybor;Open your eyes;Otwórz oczy;Dotknij nosa;Mam dwie ręce
+Angielski;Ciało i ubrania;Ubrania;"Put on znaczy załóż. Shoes to buty, a dress sukienka. Kolor stoi przed ubraniem: a red hat.
+a red hat — czerwona czapka
+my new shoes — moje nowe buty
+Put on your coat — Załóż płaszcz
+a white T-shirt — biała koszulka
+I like your dress — Podoba mi się twoja sukienka";wybor;a red hat;czerwona czapka;moje nowe buty;Załóż płaszcz
+Angielski;Ciało i ubrania;Ubrania;;kolejnosc;moje nowe buty;my new shoes;;
+Angielski;Ciało i ubrania;Ubrania;;wpisz;Załóż płaszcz;Put on your coat;;
+Angielski;Ciało i ubrania;Ubrania;;kolejnosc;biała koszulka;a white T-shirt;;
+Angielski;Ciało i ubrania;Ubrania;;wybor;I like your dress;Podoba mi się twoja sukienka;czerwona czapka;moje nowe buty
+Angielski;Ciało i ubrania;Jak się czujesz;"I'm to skrót od I am. Happy znaczy szczęśliwy, sad smutny, a tired zmęczony.
+I'm happy — Jestem szczęśliwy
+I'm sad — Jest mi smutno
+I'm tired — Jestem zmęczony
+Are you OK? — Wszystko w porządku?
+I feel good — Czuję się dobrze";wybor;I'm happy;Jestem szczęśliwy;Jest mi smutno;Jestem zmęczony
+Angielski;Ciało i ubrania;Jak się czujesz;;kolejnosc;Jest mi smutno;I'm sad;;
+Angielski;Ciało i ubrania;Jak się czujesz;;wpisz;Jestem zmęczony;I'm tired;;
+Angielski;Ciało i ubrania;Jak się czujesz;;kolejnosc;Wszystko w porządku?;Are you OK?;;
+Angielski;Ciało i ubrania;Jak się czujesz;;wybor;I feel good;Czuję się dobrze;Jestem szczęśliwy;Jest mi smutno
+Angielski;Ciało i ubrania;Pogoda i ubranie;"O pogodzie mówimy z It's: It's sunny, It's cold. It's raining znaczy, że właśnie pada deszcz.
+It's sunny — Jest słonecznie
+It's cold today — Dziś jest zimno
+It's raining — Pada deszcz
+Take your gloves — Weź rękawiczki
+Wear a warm scarf — Załóż ciepły szalik";wybor;It's sunny;Jest słonecznie;Dziś jest zimno;Pada deszcz
+Angielski;Ciało i ubrania;Pogoda i ubranie;;kolejnosc;Dziś jest zimno;It's cold today;;
+Angielski;Ciało i ubrania;Pogoda i ubranie;;wpisz;Pada deszcz;It's raining;;
+Angielski;Ciało i ubrania;Pogoda i ubranie;;kolejnosc;Weź rękawiczki;Take your gloves;;
+Angielski;Ciało i ubrania;Pogoda i ubranie;;wybor;Wear a warm scarf;Załóż ciepły szalik;Jest słonecznie;Dziś jest zimno
+Angielski;Ciało i ubrania;Sprawdzian · Ciało i ubrania;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Open your eyes;Otwórz oczy;czerwona czapka;Jest mi smutno
+Angielski;Ciało i ubrania;Sprawdzian · Ciało i ubrania;;kolejnosc;czerwona czapka;a red hat;;
+Angielski;Ciało i ubrania;Sprawdzian · Ciało i ubrania;;wpisz;Jest mi smutno;I'm sad;;
+Angielski;Ciało i ubrania;Sprawdzian · Ciało i ubrania;;kolejnosc;Pada deszcz;It's raining;;
+Angielski;Ciało i ubrania;Sprawdzian · Ciało i ubrania;;wybor;I have two hands;Mam dwie ręce;Otwórz oczy;czerwona czapka
+Angielski;Ciało i ubrania;Sprawdzian · Ciało i ubrania;;wybor;Put on your coat;Załóż płaszcz;Otwórz oczy;czerwona czapka
+Angielski;Ciało i ubrania;Sprawdzian · Ciało i ubrania;;kolejnosc;Wszystko w porządku?;Are you OK?;;
+Angielski;Ciało i ubrania;Sprawdzian · Ciało i ubrania;;wpisz;Załóż ciepły szalik;Wear a warm scarf;;
 Angielski;Pierwsze rozmowy;Powitania;"Good morning powiedz rano, a good evening wieczorem na powitanie. Good night to pożegnanie przed snem.
 Hello — Cześć
 Good morning — Dzień dobry rano
@@ -959,3 +1199,243 @@ Angielski;Uczucia i relacje;Sprawdzian · Uczucia i relacje;;wybor;He gets nervo
 Angielski;Uczucia i relacje;Sprawdzian · Uczucia i relacje;;wybor;We fell out last week;Pokłóciliśmy się w zeszłym tygodniu;Jestem z ciebie dumny;Przyjaźnimy się od lat
 Angielski;Uczucia i relacje;Sprawdzian · Uczucia i relacje;;kolejnosc;Bardzo dziękuję za pomoc;Thank you so much for your help;;
 Angielski;Uczucia i relacje;Sprawdzian · Uczucia i relacje;;wpisz;Wznieśmy toast;Let's make a toast;;
+Angielski;Media i wiadomości;Wiadomości;"News to słowo niepoliczalne: the news is. According to znaczy według, a biased stronniczy.
+Did you hear the news? — Słyszałeś wiadomości?
+It was on the front page — To było na pierwszej stronie
+The article was quite biased — Artykuł był dość stronniczy
+I read about it online — Czytałem o tym w internecie
+According to the report, prices will rise — Według raportu ceny wzrosną";wybor;Did you hear the news?;Słyszałeś wiadomości?;To było na pierwszej stronie;Artykuł był dość stronniczy
+Angielski;Media i wiadomości;Wiadomości;;kolejnosc;To było na pierwszej stronie;It was on the front page;;
+Angielski;Media i wiadomości;Wiadomości;;wpisz;Artykuł był dość stronniczy;The article was quite biased;;
+Angielski;Media i wiadomości;Wiadomości;;kolejnosc;Czytałem o tym w internecie;I read about it online;;
+Angielski;Media i wiadomości;Wiadomości;;wybor;According to the report, prices will rise;Według raportu ceny wzrosną;Słyszałeś wiadomości?;To było na pierwszej stronie
+Angielski;Media i wiadomości;Bezpieczeństwo w sieci;"Share znaczy udostępniać. Turn out to be to okazać się. Reliable znaczy wiarygodny.
+Never share your password — Nigdy nie udostępniaj swojego hasła
+Don't click on suspicious links — Nie klikaj w podejrzane linki
+Check if the source is reliable — Sprawdź, czy źródło jest wiarygodne
+This story turned out to be fake — Ta historia okazała się fałszywa
+Think before you post — Pomyśl, zanim coś opublikujesz";wybor;Never share your password;Nigdy nie udostępniaj swojego hasła;Nie klikaj w podejrzane linki;Sprawdź, czy źródło jest wiarygodne
+Angielski;Media i wiadomości;Bezpieczeństwo w sieci;;kolejnosc;Nie klikaj w podejrzane linki;Don't click on suspicious links;;
+Angielski;Media i wiadomości;Bezpieczeństwo w sieci;;wpisz;Sprawdź, czy źródło jest wiarygodne;Check if the source is reliable;;
+Angielski;Media i wiadomości;Bezpieczeństwo w sieci;;kolejnosc;Ta historia okazała się fałszywa;This story turned out to be fake;;
+Angielski;Media i wiadomości;Bezpieczeństwo w sieci;;wybor;Think before you post;Pomyśl, zanim coś opublikujesz;Nigdy nie udostępniaj swojego hasła;Nie klikaj w podejrzane linki
+Angielski;Media i wiadomości;Wyrażanie opinii;"In my opinion i I'm not sure I agree łagodnie wyrażają zdanie. On the other hand wprowadza drugi argument.
+In my opinion, it's a good idea — Moim zdaniem to dobry pomysł
+I'm not sure I agree — Nie jestem pewien, czy się zgadzam
+That's a fair point — To słuszna uwaga
+On the other hand, it's expensive — Z drugiej strony jest drogie
+I couldn't agree more — Całkowicie się zgadzam";wybor;In my opinion, it's a good idea;Moim zdaniem to dobry pomysł;Nie jestem pewien, czy się zgadzam;To słuszna uwaga
+Angielski;Media i wiadomości;Wyrażanie opinii;;kolejnosc;Nie jestem pewien, czy się zgadzam;I'm not sure I agree;;
+Angielski;Media i wiadomości;Wyrażanie opinii;;wpisz;To słuszna uwaga;That's a fair point;;
+Angielski;Media i wiadomości;Wyrażanie opinii;;kolejnosc;Z drugiej strony jest drogie;On the other hand, it's expensive;;
+Angielski;Media i wiadomości;Wyrażanie opinii;;wybor;I couldn't agree more;Całkowicie się zgadzam;Moim zdaniem to dobry pomysł;Nie jestem pewien, czy się zgadzam
+Angielski;Media i wiadomości;Reklamy;"Advert to reklama, a catchy chwytliwy. Too good to be true znaczy zbyt piękne, żeby było prawdziwe.
+The advert was really catchy — Reklama była naprawdę chwytliwa
+Don't believe everything you see — Nie wierz we wszystko, co widzisz
+They want us to buy more — Chcą, żebyśmy kupowali więcej
+It sounds too good to be true — To brzmi zbyt pięknie, żeby było prawdziwe
+Compare prices before you buy — Porównaj ceny, zanim kupisz";wybor;The advert was really catchy;Reklama była naprawdę chwytliwa;Nie wierz we wszystko, co widzisz;Chcą, żebyśmy kupowali więcej
+Angielski;Media i wiadomości;Reklamy;;kolejnosc;Nie wierz we wszystko, co widzisz;Don't believe everything you see;;
+Angielski;Media i wiadomości;Reklamy;;wpisz;Chcą, żebyśmy kupowali więcej;They want us to buy more;;
+Angielski;Media i wiadomości;Reklamy;;kolejnosc;To brzmi zbyt pięknie, żeby było prawdziwe;It sounds too good to be true;;
+Angielski;Media i wiadomości;Reklamy;;wybor;Compare prices before you buy;Porównaj ceny, zanim kupisz;Reklama była naprawdę chwytliwa;Nie wierz we wszystko, co widzisz
+Angielski;Media i wiadomości;Sprawdzian · Media i wiadomości;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Did you hear the news?;Słyszałeś wiadomości?;Nie klikaj w podejrzane linki;To słuszna uwaga
+Angielski;Media i wiadomości;Sprawdzian · Media i wiadomości;;kolejnosc;Nie klikaj w podejrzane linki;Don't click on suspicious links;;
+Angielski;Media i wiadomości;Sprawdzian · Media i wiadomości;;wpisz;To słuszna uwaga;That's a fair point;;
+Angielski;Media i wiadomości;Sprawdzian · Media i wiadomości;;kolejnosc;To brzmi zbyt pięknie, żeby było prawdziwe;It sounds too good to be true;;
+Angielski;Media i wiadomości;Sprawdzian · Media i wiadomości;;wybor;The article was quite biased;Artykuł był dość stronniczy;Słyszałeś wiadomości?;Nie klikaj w podejrzane linki
+Angielski;Media i wiadomości;Sprawdzian · Media i wiadomości;;wybor;This story turned out to be fake;Ta historia okazała się fałszywa;Słyszałeś wiadomości?;Nie klikaj w podejrzane linki
+Angielski;Media i wiadomości;Sprawdzian · Media i wiadomości;;kolejnosc;Całkowicie się zgadzam;I couldn't agree more;;
+Angielski;Media i wiadomości;Sprawdzian · Media i wiadomości;;wpisz;Reklama była naprawdę chwytliwa;The advert was really catchy;;
+Angielski;Środowisko;Recykling;"Recycle to przetwarzać, reuse używać ponownie, a reduce ograniczać. Litter to śmieci rzucone byle gdzie.
+We should recycle plastic bottles — Powinniśmy oddawać plastikowe butelki do recyklingu
+Put the glass in the green bin — Wrzuć szkło do zielonego pojemnika
+Try to reduce waste — Staraj się ograniczać odpady
+This bag can be reused — Tej torby można używać wielokrotnie
+Don't throw litter on the ground — Nie wyrzucaj śmieci na ziemię";wybor;We should recycle plastic bottles;Powinniśmy oddawać plastikowe butelki do recyklingu;Wrzuć szkło do zielonego pojemnika;Staraj się ograniczać odpady
+Angielski;Środowisko;Recykling;;kolejnosc;Wrzuć szkło do zielonego pojemnika;Put the glass in the green bin;;
+Angielski;Środowisko;Recykling;;wpisz;Staraj się ograniczać odpady;Try to reduce waste;;
+Angielski;Środowisko;Recykling;;kolejnosc;Tej torby można używać wielokrotnie;This bag can be reused;;
+Angielski;Środowisko;Recykling;;wybor;Don't throw litter on the ground;Nie wyrzucaj śmieci na ziemię;Powinniśmy oddawać plastikowe butelki do recyklingu;Wrzuć szkło do zielonego pojemnika
+Angielski;Środowisko;Klimat;"Getting hotter opisuje zmianę: coraz gorętsze. Have become to stały się, w czasie present perfect.
+The climate is changing fast — Klimat szybko się zmienia
+Summers are getting hotter — Lata są coraz gorętsze
+The ice is melting — Lód się topi
+Floods have become more common — Powodzie stały się częstsze
+We need to act now — Musimy działać teraz";wybor;The climate is changing fast;Klimat szybko się zmienia;Lata są coraz gorętsze;Lód się topi
+Angielski;Środowisko;Klimat;;kolejnosc;Lata są coraz gorętsze;Summers are getting hotter;;
+Angielski;Środowisko;Klimat;;wpisz;Lód się topi;The ice is melting;;
+Angielski;Środowisko;Klimat;;kolejnosc;Powodzie stały się częstsze;Floods have become more common;;
+Angielski;Środowisko;Klimat;;wybor;We need to act now;Musimy działać teraz;Klimat szybko się zmienia;Lata są coraz gorętsze
+Angielski;Środowisko;Oszczędzanie energii;"Turn off znaczy wyłączyć, a unplug wyjąć z gniazdka. Po instead of czasownik ma końcówkę -ing.
+Turn off the lights when you leave — Wyłączaj światło, gdy wychodzisz
+Take a shorter shower — Bierz krótszy prysznic
+We cycle to school instead of driving — Jeździmy do szkoły rowerem zamiast samochodem
+Solar panels save money — Panele słoneczne pozwalają oszczędzać pieniądze
+Unplug the charger — Wyjmij ładowarkę z gniazdka";wybor;Turn off the lights when you leave;Wyłączaj światło, gdy wychodzisz;Bierz krótszy prysznic;Jeździmy do szkoły rowerem zamiast samochodem
+Angielski;Środowisko;Oszczędzanie energii;;kolejnosc;Bierz krótszy prysznic;Take a shorter shower;;
+Angielski;Środowisko;Oszczędzanie energii;;wpisz;Jeździmy do szkoły rowerem zamiast samochodem;We cycle to school instead of driving;;
+Angielski;Środowisko;Oszczędzanie energii;;kolejnosc;Panele słoneczne pozwalają oszczędzać pieniądze;Solar panels save money;;
+Angielski;Środowisko;Oszczędzanie energii;;wybor;Unplug the charger;Wyjmij ładowarkę z gniazdka;Wyłączaj światło, gdy wychodzisz;Bierz krótszy prysznic
+Angielski;Środowisko;Przyroda w niebezpieczeństwie;"Endangered to zagrożony wyginięciem. Are being cut down to strona bierna w czasie teraźniejszym ciągłym.
+Many species are endangered — Wiele gatunków jest zagrożonych
+Forests are being cut down — Lasy są wycinane
+The river is polluted — Rzeka jest zanieczyszczona
+Bees are very important — Pszczoły są bardzo ważne
+We must protect wildlife — Musimy chronić dziką przyrodę";wybor;Many species are endangered;Wiele gatunków jest zagrożonych;Lasy są wycinane;Rzeka jest zanieczyszczona
+Angielski;Środowisko;Przyroda w niebezpieczeństwie;;kolejnosc;Lasy są wycinane;Forests are being cut down;;
+Angielski;Środowisko;Przyroda w niebezpieczeństwie;;wpisz;Rzeka jest zanieczyszczona;The river is polluted;;
+Angielski;Środowisko;Przyroda w niebezpieczeństwie;;kolejnosc;Pszczoły są bardzo ważne;Bees are very important;;
+Angielski;Środowisko;Przyroda w niebezpieczeństwie;;wybor;We must protect wildlife;Musimy chronić dziką przyrodę;Wiele gatunków jest zagrożonych;Lasy są wycinane
+Angielski;Środowisko;Sprawdzian · Środowisko;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Put the glass in the green bin;Wrzuć szkło do zielonego pojemnika;Lód się topi;Panele słoneczne pozwalają oszczędzać pieniądze
+Angielski;Środowisko;Sprawdzian · Środowisko;;kolejnosc;Lód się topi;The ice is melting;;
+Angielski;Środowisko;Sprawdzian · Środowisko;;wpisz;Panele słoneczne pozwalają oszczędzać pieniądze;Solar panels save money;;
+Angielski;Środowisko;Sprawdzian · Środowisko;;kolejnosc;Musimy chronić dziką przyrodę;We must protect wildlife;;
+Angielski;Środowisko;Sprawdzian · Środowisko;;wybor;This bag can be reused;Tej torby można używać wielokrotnie;Wrzuć szkło do zielonego pojemnika;Lód się topi
+Angielski;Środowisko;Sprawdzian · Środowisko;;wybor;We need to act now;Musimy działać teraz;Wrzuć szkło do zielonego pojemnika;Lód się topi
+Angielski;Środowisko;Sprawdzian · Środowisko;;kolejnosc;Wyłączaj światło, gdy wychodzisz;Turn off the lights when you leave;;
+Angielski;Środowisko;Sprawdzian · Środowisko;;wpisz;Lasy są wycinane;Forests are being cut down;;
+Angielski;Gramatyka B1 · część 2;Present perfect continuous;"Have been i czasownik z -ing opisuje czynność, która trwa do teraz. For podaje, jak długo, a since od kiedy.
+I've been waiting for an hour — Czekam od godziny
+She has been learning English since May — Uczy się angielskiego od maja
+How long have you been living here? — Jak długo tu mieszkasz?
+It has been raining all day — Pada przez cały dzień
+They've been playing for two hours — Grają od dwóch godzin";wybor;I've been waiting for an hour;Czekam od godziny;Uczy się angielskiego od maja;Jak długo tu mieszkasz?
+Angielski;Gramatyka B1 · część 2;Present perfect continuous;;kolejnosc;Uczy się angielskiego od maja;She has been learning English since May;;
+Angielski;Gramatyka B1 · część 2;Present perfect continuous;;wpisz;Jak długo tu mieszkasz?;How long have you been living here?;;
+Angielski;Gramatyka B1 · część 2;Present perfect continuous;;kolejnosc;Pada przez cały dzień;It has been raining all day;;
+Angielski;Gramatyka B1 · część 2;Present perfect continuous;;wybor;They've been playing for two hours;Grają od dwóch godzin;Czekam od godziny;Uczy się angielskiego od maja
+Angielski;Gramatyka B1 · część 2;Drugi tryb warunkowy;"Drugi tryb warunkowy opisuje sytuacje nierealne: if i czas przeszły, potem would. Mówimy If I were you.
+If I had more time, I would travel — Gdybym miał więcej czasu, podróżowałbym
+If I were you, I would apologise — Na twoim miejscu bym przeprosił
+What would you do if you won? — Co byś zrobił, gdybyś wygrał?
+She would help if she could — Pomogłaby, gdyby mogła
+If it were cheaper, I'd buy it — Gdyby było tańsze, kupiłbym to";wybor;If I had more time, I would travel;Gdybym miał więcej czasu, podróżowałbym;Na twoim miejscu bym przeprosił;Co byś zrobił, gdybyś wygrał?
+Angielski;Gramatyka B1 · część 2;Drugi tryb warunkowy;;kolejnosc;Na twoim miejscu bym przeprosił;If I were you, I would apologise;;
+Angielski;Gramatyka B1 · część 2;Drugi tryb warunkowy;;wpisz;Co byś zrobił, gdybyś wygrał?;What would you do if you won?;;
+Angielski;Gramatyka B1 · część 2;Drugi tryb warunkowy;;kolejnosc;Pomogłaby, gdyby mogła;She would help if she could;;
+Angielski;Gramatyka B1 · część 2;Drugi tryb warunkowy;;wybor;If it were cheaper, I'd buy it;Gdyby było tańsze, kupiłbym to;Gdybym miał więcej czasu, podróżowałbym;Na twoim miejscu bym przeprosił
+Angielski;Gramatyka B1 · część 2;Domysły: must, might, can't;"Must znaczy na pewno tak, might może, a can't na pewno nie. Po nich stoi czasownik bez to.
+He must be tired — On musi być zmęczony
+She might be at home — Może jest w domu
+That can't be true — To nie może być prawda
+They might come later — Może przyjdą później
+You must be joking — Chyba żartujesz";wybor;He must be tired;On musi być zmęczony;Może jest w domu;To nie może być prawda
+Angielski;Gramatyka B1 · część 2;Domysły: must, might, can't;;kolejnosc;Może jest w domu;She might be at home;;
+Angielski;Gramatyka B1 · część 2;Domysły: must, might, can't;;wpisz;To nie może być prawda;That can't be true;;
+Angielski;Gramatyka B1 · część 2;Domysły: must, might, can't;;kolejnosc;Może przyjdą później;They might come later;;
+Angielski;Gramatyka B1 · część 2;Domysły: must, might, can't;;wybor;You must be joking;Chyba żartujesz;On musi być zmęczony;Może jest w domu
+Angielski;Gramatyka B1 · część 2;Wish;"Po wish używamy czasu przeszłego, gdy żałujemy czegoś teraz: I wish I had. Mówimy też I wish it were.
+I wish I had a dog — Szkoda, że nie mam psa
+I wish it were summer — Chciałbym, żeby było lato
+She wishes she could sing — Żałuje, że nie umie śpiewać
+I wish you were here — Szkoda, że cię tu nie ma
+Do you ever wish you were taller? — Czy czasem chciałbyś być wyższy?";wybor;I wish I had a dog;Szkoda, że nie mam psa;Chciałbym, żeby było lato;Żałuje, że nie umie śpiewać
+Angielski;Gramatyka B1 · część 2;Wish;;kolejnosc;Chciałbym, żeby było lato;I wish it were summer;;
+Angielski;Gramatyka B1 · część 2;Wish;;wpisz;Żałuje, że nie umie śpiewać;She wishes she could sing;;
+Angielski;Gramatyka B1 · część 2;Wish;;kolejnosc;Szkoda, że cię tu nie ma;I wish you were here;;
+Angielski;Gramatyka B1 · część 2;Wish;;wybor;Do you ever wish you were taller?;Czy czasem chciałbyś być wyższy?;Szkoda, że nie mam psa;Chciałbym, żeby było lato
+Angielski;Gramatyka B1 · część 2;Sprawdzian · Gramatyka B1 · część 2;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;How long have you been living here?;Jak długo tu mieszkasz?;Pomogłaby, gdyby mogła;Chyba żartujesz
+Angielski;Gramatyka B1 · część 2;Sprawdzian · Gramatyka B1 · część 2;;kolejnosc;Pomogłaby, gdyby mogła;She would help if she could;;
+Angielski;Gramatyka B1 · część 2;Sprawdzian · Gramatyka B1 · część 2;;wpisz;Chyba żartujesz;You must be joking;;
+Angielski;Gramatyka B1 · część 2;Sprawdzian · Gramatyka B1 · część 2;;kolejnosc;Szkoda, że nie mam psa;I wish I had a dog;;
+Angielski;Gramatyka B1 · część 2;Sprawdzian · Gramatyka B1 · część 2;;wybor;They've been playing for two hours;Grają od dwóch godzin;Jak długo tu mieszkasz?;Pomogłaby, gdyby mogła
+Angielski;Gramatyka B1 · część 2;Sprawdzian · Gramatyka B1 · część 2;;wybor;If I had more time, I would travel;Gdybym miał więcej czasu, podróżowałbym;Jak długo tu mieszkasz?;Pomogłaby, gdyby mogła
+Angielski;Gramatyka B1 · część 2;Sprawdzian · Gramatyka B1 · część 2;;kolejnosc;Może jest w domu;She might be at home;;
+Angielski;Gramatyka B1 · część 2;Sprawdzian · Gramatyka B1 · część 2;;wpisz;Żałuje, że nie umie śpiewać;She wishes she could sing;;
+Angielski;Podróże bez stresu;Na lotnisku;"Delayed znaczy opóźniony. Gate to bramka, boarding wejście na pokład, a connection przesiadka.
+Where is the check-in desk? — Gdzie jest stanowisko odprawy?
+My flight has been delayed — Mój lot jest opóźniony
+Boarding starts at gate five — Wejście na pokład zaczyna się przy bramce piątej
+Can I take this bag on board? — Czy mogę wziąć tę torbę na pokład?
+I missed my connection — Spóźniłem się na przesiadkę";wybor;Where is the check-in desk?;Gdzie jest stanowisko odprawy?;Mój lot jest opóźniony;Wejście na pokład zaczyna się przy bramce piątej
+Angielski;Podróże bez stresu;Na lotnisku;;kolejnosc;Mój lot jest opóźniony;My flight has been delayed;;
+Angielski;Podróże bez stresu;Na lotnisku;;wpisz;Wejście na pokład zaczyna się przy bramce piątej;Boarding starts at gate five;;
+Angielski;Podróże bez stresu;Na lotnisku;;kolejnosc;Czy mogę wziąć tę torbę na pokład?;Can I take this bag on board?;;
+Angielski;Podróże bez stresu;Na lotnisku;;wybor;I missed my connection;Spóźniłem się na przesiadkę;Gdzie jest stanowisko odprawy?;Mój lot jest opóźniony
+Angielski;Podróże bez stresu;W hotelu;"Reservation to rezerwacja, a checkout wymeldowanie. Could I…? to uprzejma prośba.
+I have a reservation for two nights — Mam rezerwację na dwie noce
+Can I have the key, please? — Czy mogę prosić o klucz?
+The air conditioning doesn't work — Klimatyzacja nie działa
+Could I have a late checkout? — Czy mogę wymeldować się później?
+What time is checkout? — O której trzeba się wymeldować?";wybor;I have a reservation for two nights;Mam rezerwację na dwie noce;Czy mogę prosić o klucz?;Klimatyzacja nie działa
+Angielski;Podróże bez stresu;W hotelu;;kolejnosc;Czy mogę prosić o klucz?;Can I have the key, please?;;
+Angielski;Podróże bez stresu;W hotelu;;wpisz;Klimatyzacja nie działa;The air conditioning doesn't work;;
+Angielski;Podróże bez stresu;W hotelu;;kolejnosc;Czy mogę wymeldować się później?;Could I have a late checkout?;;
+Angielski;Podróże bez stresu;W hotelu;;wybor;What time is checkout?;O której trzeba się wymeldować?;Mam rezerwację na dwie noce;Czy mogę prosić o klucz?
+Angielski;Podróże bez stresu;Kłopoty w podróży;"I've lost to present perfect, bo skutek trwa teraz. Make a complaint znaczy złożyć reklamację.
+I've lost my passport — Zgubiłem paszport
+My luggage didn't arrive — Mój bagaż nie dotarł
+Who should I contact? — Z kim powinienem się skontaktować?
+I'd like to make a complaint — Chciałbym złożyć reklamację
+Could you call a taxi for me? — Czy mógłby pan zamówić dla mnie taksówkę?";wybor;I've lost my passport;Zgubiłem paszport;Mój bagaż nie dotarł;Z kim powinienem się skontaktować?
+Angielski;Podróże bez stresu;Kłopoty w podróży;;kolejnosc;Mój bagaż nie dotarł;My luggage didn't arrive;;
+Angielski;Podróże bez stresu;Kłopoty w podróży;;wpisz;Z kim powinienem się skontaktować?;Who should I contact?;;
+Angielski;Podróże bez stresu;Kłopoty w podróży;;kolejnosc;Chciałbym złożyć reklamację;I'd like to make a complaint;;
+Angielski;Podróże bez stresu;Kłopoty w podróży;;wybor;Could you call a taxi for me?;Czy mógłby pan zamówić dla mnie taksówkę?;Zgubiłem paszport;Mój bagaż nie dotarł
+Angielski;Podróże bez stresu;Opisywanie miejsc;"Worth i czasownik z -ing znaczy warty zrobienia. Crowded to zatłoczony, a breathtaking zapierający dech.
+The old town is worth seeing — Stare miasto jest warte zobaczenia
+It was more crowded than I expected — Było tłoczniej, niż się spodziewałem
+The view was breathtaking — Widok zapierał dech w piersiach
+It's a peaceful little village — To spokojna mała wioska
+I'd definitely go back there — Na pewno bym tam wrócił";wybor;The old town is worth seeing;Stare miasto jest warte zobaczenia;Było tłoczniej, niż się spodziewałem;Widok zapierał dech w piersiach
+Angielski;Podróże bez stresu;Opisywanie miejsc;;kolejnosc;Było tłoczniej, niż się spodziewałem;It was more crowded than I expected;;
+Angielski;Podróże bez stresu;Opisywanie miejsc;;wpisz;Widok zapierał dech w piersiach;The view was breathtaking;;
+Angielski;Podróże bez stresu;Opisywanie miejsc;;kolejnosc;To spokojna mała wioska;It's a peaceful little village;;
+Angielski;Podróże bez stresu;Opisywanie miejsc;;wybor;I'd definitely go back there;Na pewno bym tam wrócił;Stare miasto jest warte zobaczenia;Było tłoczniej, niż się spodziewałem
+Angielski;Podróże bez stresu;Sprawdzian · Podróże bez stresu;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Can I take this bag on board?;Czy mogę wziąć tę torbę na pokład?;O której trzeba się wymeldować?;Zgubiłem paszport
+Angielski;Podróże bez stresu;Sprawdzian · Podróże bez stresu;;kolejnosc;O której trzeba się wymeldować?;What time is checkout?;;
+Angielski;Podróże bez stresu;Sprawdzian · Podróże bez stresu;;wpisz;Zgubiłem paszport;I've lost my passport;;
+Angielski;Podróże bez stresu;Sprawdzian · Podróże bez stresu;;kolejnosc;Było tłoczniej, niż się spodziewałem;It was more crowded than I expected;;
+Angielski;Podróże bez stresu;Sprawdzian · Podróże bez stresu;;wybor;Where is the check-in desk?;Gdzie jest stanowisko odprawy?;Czy mogę wziąć tę torbę na pokład?;O której trzeba się wymeldować?
+Angielski;Podróże bez stresu;Sprawdzian · Podróże bez stresu;;wybor;Can I have the key, please?;Czy mogę prosić o klucz?;Czy mogę wziąć tę torbę na pokład?;O której trzeba się wymeldować?
+Angielski;Podróże bez stresu;Sprawdzian · Podróże bez stresu;;kolejnosc;Z kim powinienem się skontaktować?;Who should I contact?;;
+Angielski;Podróże bez stresu;Sprawdzian · Podróże bez stresu;;wpisz;To spokojna mała wioska;It's a peaceful little village;;
+Angielski;Praca i przyszłość;Rozmowa o pracę;"Strengths to mocne strony. Work well in a team znaczy dobrze pracować w zespole. Abroad to za granicą.
+Tell me about yourself — Proszę opowiedzieć o sobie
+Why do you want this job? — Dlaczego chce pan tej pracy?
+I work well in a team — Dobrze pracuję w zespole
+What are your strengths? — Jakie są pana mocne strony?
+Do you have any questions? — Czy ma pan jakieś pytania?";wybor;Tell me about yourself;Proszę opowiedzieć o sobie;Dlaczego chce pan tej pracy?;Dobrze pracuję w zespole
+Angielski;Praca i przyszłość;Rozmowa o pracę;;kolejnosc;Dlaczego chce pan tej pracy?;Why do you want this job?;;
+Angielski;Praca i przyszłość;Rozmowa o pracę;;wpisz;Dobrze pracuję w zespole;I work well in a team;;
+Angielski;Praca i przyszłość;Rozmowa o pracę;;kolejnosc;Jakie są pana mocne strony?;What are your strengths?;;
+Angielski;Praca i przyszłość;Rozmowa o pracę;;wybor;Do you have any questions?;Czy ma pan jakieś pytania?;Proszę opowiedzieć o sobie;Dlaczego chce pan tej pracy?
+Angielski;Praca i przyszłość;Umiejętności;"Good at i czasownik z -ing mówi, w czym ktoś jest dobry. Learn to code znaczy uczyć się programować.
+I'm good at solving problems — Dobrze rozwiązuję problemy
+She can speak three languages — Ona mówi w trzech językach
+I'm learning to code — Uczę się programować
+He is very organised — On jest bardzo dobrze zorganizowany
+I'd like to improve my writing — Chciałbym poprawić swoje pisanie";wybor;I'm good at solving problems;Dobrze rozwiązuję problemy;Ona mówi w trzech językach;Uczę się programować
+Angielski;Praca i przyszłość;Umiejętności;;kolejnosc;Ona mówi w trzech językach;She can speak three languages;;
+Angielski;Praca i przyszłość;Umiejętności;;wpisz;Uczę się programować;I'm learning to code;;
+Angielski;Praca i przyszłość;Umiejętności;;kolejnosc;On jest bardzo dobrze zorganizowany;He is very organised;;
+Angielski;Praca i przyszłość;Umiejętności;;wybor;I'd like to improve my writing;Chciałbym poprawić swoje pisanie;Dobrze rozwiązuję problemy;Ona mówi w trzech językach
+Angielski;Praca i przyszłość;Plany na przyszłość;"Going to wyraża zamiar. Will be working opisuje czynność w trakcie w przyszłości, a will have finished coś zakończonego do danego czasu.
+I'm going to study medicine — Zamierzam studiować medycynę
+This time next year I'll be working — O tej porze w przyszłym roku będę pracować
+I hope to travel the world — Mam nadzieję zwiedzić świat
+By 2030 I will have finished school — Do 2030 roku skończę szkołę
+I'd like to work abroad — Chciałbym pracować za granicą";wybor;I'm going to study medicine;Zamierzam studiować medycynę;O tej porze w przyszłym roku będę pracować;Mam nadzieję zwiedzić świat
+Angielski;Praca i przyszłość;Plany na przyszłość;;kolejnosc;O tej porze w przyszłym roku będę pracować;This time next year I'll be working;;
+Angielski;Praca i przyszłość;Plany na przyszłość;;wpisz;Mam nadzieję zwiedzić świat;I hope to travel the world;;
+Angielski;Praca i przyszłość;Plany na przyszłość;;kolejnosc;Do 2030 roku skończę szkołę;By 2030 I will have finished school;;
+Angielski;Praca i przyszłość;Plany na przyszłość;;wybor;I'd like to work abroad;Chciałbym pracować za granicą;Zamierzam studiować medycynę;O tej porze w przyszłym roku będę pracować
+Angielski;Praca i przyszłość;Pieniądze;"Save up for znaczy oszczędzać na coś. Afford to móc sobie pozwolić. Go up znaczy rosnąć, a earn zarabiać.
+I'm saving up for a new laptop — Oszczędzam na nowy laptop
+Prices have gone up — Ceny poszły w górę
+It's not worth the money — To nie jest warte tych pieniędzy
+I can't afford it — Nie stać mnie na to
+She earns a good salary — Ona dobrze zarabia";wybor;I'm saving up for a new laptop;Oszczędzam na nowy laptop;Ceny poszły w górę;To nie jest warte tych pieniędzy
+Angielski;Praca i przyszłość;Pieniądze;;kolejnosc;Ceny poszły w górę;Prices have gone up;;
+Angielski;Praca i przyszłość;Pieniądze;;wpisz;To nie jest warte tych pieniędzy;It's not worth the money;;
+Angielski;Praca i przyszłość;Pieniądze;;kolejnosc;Nie stać mnie na to;I can't afford it;;
+Angielski;Praca i przyszłość;Pieniądze;;wybor;She earns a good salary;Ona dobrze zarabia;Oszczędzam na nowy laptop;Ceny poszły w górę
+Angielski;Praca i przyszłość;Sprawdzian · Praca i przyszłość;Przypomnij sobie cztery lekcje. Spróbuj rozwiązać osiem zadań bez podpowiedzi. Na końcu zobaczysz wynik pierwszych prób.;wybor;Do you have any questions?;Czy ma pan jakieś pytania?;Dobrze rozwiązuję problemy;O tej porze w przyszłym roku będę pracować
+Angielski;Praca i przyszłość;Sprawdzian · Praca i przyszłość;;kolejnosc;Dobrze rozwiązuję problemy;I'm good at solving problems;;
+Angielski;Praca i przyszłość;Sprawdzian · Praca i przyszłość;;wpisz;O tej porze w przyszłym roku będę pracować;This time next year I'll be working;;
+Angielski;Praca i przyszłość;Sprawdzian · Praca i przyszłość;;kolejnosc;To nie jest warte tych pieniędzy;It's not worth the money;;
+Angielski;Praca i przyszłość;Sprawdzian · Praca i przyszłość;;wybor;Why do you want this job?;Dlaczego chce pan tej pracy?;Czy ma pan jakieś pytania?;Dobrze rozwiązuję problemy
+Angielski;Praca i przyszłość;Sprawdzian · Praca i przyszłość;;wybor;I'm learning to code;Uczę się programować;Czy ma pan jakieś pytania?;Dobrze rozwiązuję problemy
+Angielski;Praca i przyszłość;Sprawdzian · Praca i przyszłość;;kolejnosc;Do 2030 roku skończę szkołę;By 2030 I will have finished school;;
+Angielski;Praca i przyszłość;Sprawdzian · Praca i przyszłość;;wpisz;Ona dobrze zarabia;She earns a good salary;;

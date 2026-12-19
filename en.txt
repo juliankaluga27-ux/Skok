@@ -1,3 +1,28 @@
+#Pierwsze słowa
+Kolory|It is red=To jest czerwone|a blue car=niebieski samochód|a green apple=zielone jabłko|My bag is black=Moja torba jest czarna|I like yellow=Lubię żółty
+Liczby|one cat=jeden kot|two dogs=dwa psy|three books=trzy książki|I am ten=Mam dziesięć lat|five apples=pięć jabłek
+Rodzina|This is my mum=To jest moja mama|This is my dad=To jest mój tata|my little sister=moja młodsza siostra|my grandma and grandpa=moja babcia i dziadek|I love my family=Kocham moją rodzinę
+Zwierzęta|a big dog=duży pies|a small cat=mały kot|The bird can fly=Ptak umie latać|I have a fish=Mam rybkę|Horses are big=Konie są duże
+#Ja i ty
+Tak i nie|Yes, please=Tak, poproszę|No, thank you=Nie, dziękuję|Yes, I am=Tak, jestem|No, I'm not=Nie, nie jestem|I don't know=Nie wiem
+To jest|This is a pen=To jest długopis|That is a door=Tamto to drzwi|It is a house=To jest dom|These are my socks=To są moje skarpetki|What is this?=Co to jest?
+Gdzie jest|Where is the ball?=Gdzie jest piłka?|It's on the table=Jest na stole|It's under the bed=Jest pod łóżkiem|The cat is in the box=Kot jest w pudełku|Where are you?=Gdzie jesteś?
+Mój i twój|my book=moja książka|your pen=twój długopis|his ball=jego piłka|her doll=jej lalka|Is this your bag?=Czy to twoja torba?
+#W klasie
+Przybory|a red pencil=czerwony ołówek|my new ruler=moja nowa linijka|an orange eraser=pomarańczowa gumka|a big school bag=duży plecak|I have a notebook=Mam zeszyt
+Polecenia|Open your book=Otwórz książkę|Close the window=Zamknij okno|Sit down, please=Usiądź, proszę|Stand up=Wstań|Listen and repeat=Posłuchaj i powtórz
+Pytania w klasie|Can I open the window?=Czy mogę otworzyć okno?|How do you say it in English?=Jak to powiedzieć po angielsku?|What does it mean?=Co to znaczy?|Can I have a pencil?=Czy mogę dostać ołówek?|Can you say it again?=Czy możesz powtórzyć?
+Kształty i rozmiary|a big circle=duże koło|a small square=mały kwadrat|a long pencil=długi ołówek|a short ruler=krótka linijka|The box is heavy=Pudełko jest ciężkie
+#Jedzenie i picie
+Owoce|I like bananas=Lubię banany|Oranges are sweet=Pomarańcze są słodkie|I want a pear=Chcę gruszkę|Strawberries are red=Truskawki są czerwone|a bunch of grapes=kiść winogron
+Napoje|a glass of milk=szklanka mleka|a cup of tea=filiżanka herbaty|I'm thirsty=Chce mi się pić|Water, please=Wodę, proszę|I like orange juice=Lubię sok pomarańczowy
+Lubię i nie lubię|I like pizza=Lubię pizzę|I don't like fish=Nie lubię ryb|Do you like cake?=Czy lubisz ciasto?|Yes, I do=Tak, lubię|My favourite food is pasta=Moje ulubione jedzenie to makaron
+Posiłki|breakfast at eight=śniadanie o ósmej|I eat lunch at school=Jem obiad w szkole|We eat dinner at six=Jemy kolację o szóstej|I'm hungry=Jestem głodny|Enjoy your meal=Smacznego
+#Ciało i ubrania
+Ciało|Touch your nose=Dotknij nosa|I have two hands=Mam dwie ręce|She has long hair=Ona ma długie włosy|My feet are cold=Moje stopy są zimne|Open your eyes=Otwórz oczy
+Ubrania|a red hat=czerwona czapka|my new shoes=moje nowe buty|Put on your coat=Załóż płaszcz|a white T-shirt=biała koszulka|I like your dress=Podoba mi się twoja sukienka
+Jak się czujesz|I'm happy=Jestem szczęśliwy|I'm sad=Jest mi smutno|I'm tired=Jestem zmęczony|Are you OK?=Wszystko w porządku?|I feel good=Czuję się dobrze
+Pogoda i ubranie|It's sunny=Jest słonecznie|It's cold today=Dziś jest zimno|It's raining=Pada deszcz|Take your gloves=Weź rękawiczki|Wear a warm scarf=Załóż ciepły szalik
 #Pierwsze rozmowy
 Powitania|Hello=Cześć|Good morning=Dzień dobry rano|Good evening=Dobry wieczór|See you soon=Do zobaczenia wkrótce|Good night=Dobranoc
 O sobie|My name is Alex=Mam na imię Alex|I live in Poland=Mieszkam w Polsce|I am a student=Jestem uczniem|I have a brother=Mam brata|I like music=Lubię muzykę
@@ -98,3 +123,28 @@ Uczucia|I'm so excited about the trip=Bardzo się cieszę na tę wycieczkę|He g
 Przyjaźń|We have been friends for years=Przyjaźnimy się od lat|You can always count on me=Zawsze możesz na mnie liczyć|We fell out last week=Pokłóciliśmy się w zeszłym tygodniu|They made up quickly=Szybko się pogodzili|I get on well with my sister=Dobrze dogaduję się z siostrą
 Przeprosiny i podziękowania|I'm sorry I'm late=Przepraszam za spóźnienie|It was my fault=To była moja wina|Never mind=Nic nie szkodzi|Thank you so much for your help=Bardzo dziękuję za pomoc|No problem at all=Żaden problem
 Świętowanie|Happy birthday to you=Wszystkiego najlepszego z okazji urodzin|We're having a party on Saturday=W sobotę urządzamy imprezę|Congratulations on your new job=Gratulacje z okazji nowej pracy|Merry Christmas and a Happy New Year=Wesołych Świąt i szczęśliwego Nowego Roku|Let's make a toast=Wznieśmy toast
+#Media i wiadomości
+Wiadomości|Did you hear the news?=Słyszałeś wiadomości?|It was on the front page=To było na pierwszej stronie|The article was quite biased=Artykuł był dość stronniczy|I read about it online=Czytałem o tym w internecie|According to the report, prices will rise=Według raportu ceny wzrosną
+Bezpieczeństwo w sieci|Never share your password=Nigdy nie udostępniaj swojego hasła|Don't click on suspicious links=Nie klikaj w podejrzane linki|Check if the source is reliable=Sprawdź, czy źródło jest wiarygodne|This story turned out to be fake=Ta historia okazała się fałszywa|Think before you post=Pomyśl, zanim coś opublikujesz
+Wyrażanie opinii|In my opinion, it's a good idea=Moim zdaniem to dobry pomysł|I'm not sure I agree=Nie jestem pewien, czy się zgadzam|That's a fair point=To słuszna uwaga|On the other hand, it's expensive=Z drugiej strony jest drogie|I couldn't agree more=Całkowicie się zgadzam
+Reklamy|The advert was really catchy=Reklama była naprawdę chwytliwa|Don't believe everything you see=Nie wierz we wszystko, co widzisz|They want us to buy more=Chcą, żebyśmy kupowali więcej|It sounds too good to be true=To brzmi zbyt pięknie, żeby było prawdziwe|Compare prices before you buy=Porównaj ceny, zanim kupisz
+#Środowisko
+Recykling|We should recycle plastic bottles=Powinniśmy oddawać plastikowe butelki do recyklingu|Put the glass in the green bin=Wrzuć szkło do zielonego pojemnika|Try to reduce waste=Staraj się ograniczać odpady|This bag can be reused=Tej torby można używać wielokrotnie|Don't throw litter on the ground=Nie wyrzucaj śmieci na ziemię
+Klimat|The climate is changing fast=Klimat szybko się zmienia|Summers are getting hotter=Lata są coraz gorętsze|The ice is melting=Lód się topi|Floods have become more common=Powodzie stały się częstsze|We need to act now=Musimy działać teraz
+Oszczędzanie energii|Turn off the lights when you leave=Wyłączaj światło, gdy wychodzisz|Take a shorter shower=Bierz krótszy prysznic|We cycle to school instead of driving=Jeździmy do szkoły rowerem zamiast samochodem|Solar panels save money=Panele słoneczne pozwalają oszczędzać pieniądze|Unplug the charger=Wyjmij ładowarkę z gniazdka
+Przyroda w niebezpieczeństwie|Many species are endangered=Wiele gatunków jest zagrożonych|Forests are being cut down=Lasy są wycinane|The river is polluted=Rzeka jest zanieczyszczona|Bees are very important=Pszczoły są bardzo ważne|We must protect wildlife=Musimy chronić dziką przyrodę
+#Gramatyka B1 · część 2
+Present perfect continuous|I've been waiting for an hour=Czekam od godziny|She has been learning English since May=Uczy się angielskiego od maja|How long have you been living here?=Jak długo tu mieszkasz?|It has been raining all day=Pada przez cały dzień|They've been playing for two hours=Grają od dwóch godzin
+Drugi tryb warunkowy|If I had more time, I would travel=Gdybym miał więcej czasu, podróżowałbym|If I were you, I would apologise=Na twoim miejscu bym przeprosił|What would you do if you won?=Co byś zrobił, gdybyś wygrał?|She would help if she could=Pomogłaby, gdyby mogła|If it were cheaper, I'd buy it=Gdyby było tańsze, kupiłbym to
+Domysły: must, might, can't|He must be tired=On musi być zmęczony|She might be at home=Może jest w domu|That can't be true=To nie może być prawda|They might come later=Może przyjdą później|You must be joking=Chyba żartujesz
+Wish|I wish I had a dog=Szkoda, że nie mam psa|I wish it were summer=Chciałbym, żeby było lato|She wishes she could sing=Żałuje, że nie umie śpiewać|I wish you were here=Szkoda, że cię tu nie ma|Do you ever wish you were taller?=Czy czasem chciałbyś być wyższy?
+#Podróże bez stresu
+Na lotnisku|Where is the check-in desk?=Gdzie jest stanowisko odprawy?|My flight has been delayed=Mój lot jest opóźniony|Boarding starts at gate five=Wejście na pokład zaczyna się przy bramce piątej|Can I take this bag on board?=Czy mogę wziąć tę torbę na pokład?|I missed my connection=Spóźniłem się na przesiadkę
+W hotelu|I have a reservation for two nights=Mam rezerwację na dwie noce|Can I have the key, please?=Czy mogę prosić o klucz?|The air conditioning doesn't work=Klimatyzacja nie działa|Could I have a late checkout?=Czy mogę wymeldować się później?|What time is checkout?=O której trzeba się wymeldować?
+Kłopoty w podróży|I've lost my passport=Zgubiłem paszport|My luggage didn't arrive=Mój bagaż nie dotarł|Who should I contact?=Z kim powinienem się skontaktować?|I'd like to make a complaint=Chciałbym złożyć reklamację|Could you call a taxi for me?=Czy mógłby pan zamówić dla mnie taksówkę?
+Opisywanie miejsc|The old town is worth seeing=Stare miasto jest warte zobaczenia|It was more crowded than I expected=Było tłoczniej, niż się spodziewałem|The view was breathtaking=Widok zapierał dech w piersiach|It's a peaceful little village=To spokojna mała wioska|I'd definitely go back there=Na pewno bym tam wrócił
+#Praca i przyszłość
+Rozmowa o pracę|Tell me about yourself=Proszę opowiedzieć o sobie|Why do you want this job?=Dlaczego chce pan tej pracy?|I work well in a team=Dobrze pracuję w zespole|What are your strengths?=Jakie są pana mocne strony?|Do you have any questions?=Czy ma pan jakieś pytania?
+Umiejętności|I'm good at solving problems=Dobrze rozwiązuję problemy|She can speak three languages=Ona mówi w trzech językach|I'm learning to code=Uczę się programować|He is very organised=On jest bardzo dobrze zorganizowany|I'd like to improve my writing=Chciałbym poprawić swoje pisanie
+Plany na przyszłość|I'm going to study medicine=Zamierzam studiować medycynę|This time next year I'll be working=O tej porze w przyszłym roku będę pracować|I hope to travel the world=Mam nadzieję zwiedzić świat|By 2030 I will have finished school=Do 2030 roku skończę szkołę|I'd like to work abroad=Chciałbym pracować za granicą
+Pieniądze|I'm saving up for a new laptop=Oszczędzam na nowy laptop|Prices have gone up=Ceny poszły w górę|It's not worth the money=To nie jest warte tych pieniędzy|I can't afford it=Nie stać mnie na to|She earns a good salary=Ona dobrze zarabia

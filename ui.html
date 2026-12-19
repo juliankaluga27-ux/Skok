@@ -25,6 +25,10 @@ var fromFile=window.SKOK_SAVED;if(fromFile&&fromFile.state&&(fromFile.t||0)>=(S.
 if(!S.v2){S.c=1;S.v2=true}
 // 3.5: Matematyka zajmuje kurs 3, więc kursy CSV przesuwają się o jeden
 if(!S.v35){var shiftKeys=function(o){var n={};for(var k in o||{}){var p=k.split('-');if(p.length===3&&+p[0]>=3)p[0]=+p[0]+1;n[p.join('-')]=o[k]}return n};S.d=shiftKeys(S.d);S.errors=shiftKeys(S.errors);if(S.best)S.best=shiftKeys(S.best);if(S.c>=3)S.c++;S.v35=true}
+// 3.7: angielski dostaje 5 rozdziałów Pre A1 na początku, więc dotychczasowe rozdziały przesuwają się o 5
+if(!S.v37){var had=false,en5=function(o){var n={};for(var k in o||{}){var p=k.split('-');if(p.length===3&&p[0]==='1'){p[1]=+p[1]+5;had=true}n[p.join('-')]=o[k]}return n};S.d=en5(S.d);S.errors=en5(S.errors);if(S.best)S.best=en5(S.best);
+ if(S.passed){var np={};for(var k in S.passed)np[+k+5]=S.passed[k];S.passed=np;had=had||Object.keys(np).length>0}
+ if(typeof S.resume==='number')S.resume+=5;if(had){S.passed=S.passed||{};for(var k=0;k<5;k++)S.passed[k]=true}S.v37=true}
 function nativeSave(){try{return window.webkit.messageHandlers.skok}catch(e){return null}}
 function backup(){var lib=[];try{lib=JSON.parse(localStorage.getItem('skokCSV'))||[]}catch(e){}return JSON.stringify({app:'Skok',v:1,t:S.t||0,state:S,csv:lib})}
 function save(){S.t=Date.now();try{localStorage.skok1=JSON.stringify(S)}catch(e){saved=!!nativeSave()}var n=nativeSave();if(n)try{n.postMessage(backup())}catch(e){}}
