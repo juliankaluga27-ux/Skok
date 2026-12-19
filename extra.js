@@ -36,16 +36,16 @@ function csvMenu(){
  stopPlay();
  var h=btn('‹ Nauka','home(0)','bare')+'<h2>Moje kursy CSV</h2>';
  library.forEach(function(a,i){h+=btn(escapeText(a[0])+'  →','course('+(4+i)+')','choice')});
- h+='<div class="card"><h3>Dodaj kurs</h3><p>Wybierz plik UTF-8 lub wklej tabelę z nagłówkiem. Użyj średników lub przecinków.</p><input type="file" id="upload" onchange="readFile(this)"><textarea id="paste" rows="5" placeholder="Wklej CSV tutaj"></textarea><div id="msg" role="status"></div>'+btn('Importuj kursy','importText()','primary')+'</div><p>Kolumny w kolejności</p><div class="card">kurs;rozdzial;lekcja;teoria;typ;polecenie;odpowiedz;opcja2;opcja3</div><p>Typy zadań to wybor, wpisz i kolejnosc. Przy wyborze podaj dwa błędne warianty. Teorię wystarczy podać przy pierwszym zadaniu lekcji. Kursy przechowywane są lokalnie.</p>';
+ h+='<div class="card"><h3>Dodaj kurs</h3><p>Wybierz plik UTF-8 lub wklej tabelę z nagłówkiem. Użyj średników lub przecinków.</p><input type="file" id="upload" onchange="readFile(this)"><textarea id="paste" rows="5" placeholder="Wklej CSV tutaj"></textarea><div id="msg" role="status"></div>'+btn('Importuj kursy','importText()','primary')+'</div>'+(S.ai?aiCard():'')+'<p>Kolumny w kolejności</p><div class="card">kurs;rozdzial;lekcja;teoria;typ;polecenie;odpowiedz;opcja2;opcja3</div><p>Typy zadań to wybor, wpisz i kolejnosc. Przy wyborze podaj dwa błędne warianty. Teorię wystarczy podać przy pierwszym zadaniu lekcji. Kursy przechowywane są lokalnie.</p>';
  show(h)
 }
 function readFile(input){if(!input.files.length)return;var reader=new FileReader(),el=document.getElementById('paste'),msg=document.getElementById('msg');reader.onload=function(){el.value=reader.result;msg.textContent='Plik wczytany. Wybierz Importuj kursy.'};reader.onerror=function(){msg.textContent='Nie można odczytać pliku. Wklej tekst.'};reader.readAsText(input.files[0],'UTF-8')}
+function addCourses(items){var newLib=library.slice(),first=4+library.length;
+ items.forEach(function(a){var original=a[0],n=1;while(newLib.some(function(b){return b[0]===a[0]}))a[0]=original+' ('+(++n)+')';newLib.push(a)});
+ localStorage.setItem('skokCSV',JSON.stringify(newLib));library=newLib;save();refresh();course(first)}
 function importText(){
  var msg=document.getElementById('msg');
- try{var items=parseCSV(document.getElementById('paste').value),newLib=library.slice(),first=4+library.length;
- items.forEach(function(a){var original=a[0],n=1;while(newLib.some(function(b){return b[0]===a[0]}))a[0]=original+' ('+(++n)+')';newLib.push(a)});
- localStorage.setItem('skokCSV',JSON.stringify(newLib));library=newLib;save();refresh();course(first)
- }catch(e){msg.textContent=e.message||'Nie udało się zapisać kursu.'}
+ try{addCourses(parseCSV(document.getElementById('paste').value))}catch(e){msg.textContent=e.message||'Nie udało się zapisać kursu.'}
 }
 function normalize(s){return s.toLowerCase().replace(/[’‘]/g,"'").replace(/[.!?,]/g,'').trim().replace(/\s+/g,' ')}
 function dist(a,b){if(Math.abs(a.length-b.length)>1)return 2;var p=[],i,j;for(j=0;j<=b.length;j++)p[j]=j;for(i=1;i<=a.length;i++){var prev=p[0];p[0]=i;for(j=1;j<=b.length;j++){var keep=p[j];p[j]=Math.min(p[j]+1,p[j-1]+1,prev+(a.charAt(i-1)==b.charAt(j-1)?0:1));prev=keep}}return p[b.length]}

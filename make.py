@@ -83,7 +83,7 @@ sentences=list(dict.fromkeys(q[0] for _,lessons in data[1] for l in lessons[:4] 
 files={s:'audio/en-%s.mp3'%hashlib.sha1(s.encode()).hexdigest()[:12] for s in sentences}
 missing=[s for s,f in files.items() if not Path(f).exists()]
 if missing:raise SystemExit('Brak nagrań dla %d zdań, np. %r. Uruchom: python voice.py KATALOG_MODELU'%(len(missing),missing[0]))
-template=Path('ui.html').read_text().replace('Skok 3.0','Skok '+open('VERSION').read().strip()).replace('DATA_HERE',json.dumps(data,ensure_ascii=False).replace('∕','/')).replace('EXTRA_HERE',Path('extra.js').read_text()+Path('features.js').read_text()+Path('straznik.js').read_text().replace('VERSION_HERE',open('VERSION').read().strip())).replace('PIANO_HERE',json.dumps([b64encode(Path('audio/piano-%d.mp3'%i).read_bytes()).decode() for i in range(8)]))
+template=Path('ui.html').read_text().replace('Skok 3.0','Skok '+open('VERSION').read().strip()).replace('DATA_HERE',json.dumps(data,ensure_ascii=False).replace('∕','/')).replace('EXTRA_HERE',Path('extra.js').read_text()+Path('features.js').read_text()+Path('ai.js').read_text()+Path('straznik.js').read_text().replace('VERSION_HERE',open('VERSION').read().strip())).replace('PIANO_HERE',json.dumps([b64encode(Path('audio/piano-%d.mp3'%i).read_bytes()).decode() for i in range(8)]))
 Path('index.html').write_text(template.replace('AUDIO_HERE',json.dumps(files,ensure_ascii=False)))
 inline={sentence:'data:audio/mpeg;base64,'+b64encode(Path(file).read_bytes()).decode() for sentence,file in files.items()}
 Path('Skok-'+open('VERSION').read().strip()+'.html').write_text(template.replace('AUDIO_HERE',json.dumps(inline,ensure_ascii=False)))

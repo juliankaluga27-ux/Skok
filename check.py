@@ -254,5 +254,44 @@ with sync_playwright() as pw:
  page.evaluate("course(1);start(0,4)");assert page.evaluate(L)==0 and page.evaluate('Q.length')==11 and 'jedenaście zadań bez' in page.locator('main').inner_text()
  page.evaluate("beginJump(2)");assert page.evaluate(L)==0 and page.evaluate('Q.length')==10
  page.evaluate("toggleListen();course(1);start(0,1)");assert page.evaluate('S.listen')==True and page.evaluate(L)>=2
+ # Kursy z AI: ukryte do włączenia, OpenRouter i Claude API przez podstawione odpowiedzi, klucz poza kopią
+ calls=[]
+ CSVAI='```csv\nkurs;rozdzial;lekcja;teoria;typ;polecenie;odpowiedz;opcja2;opcja3\nKosmos;Planety;Słońce;"Słońce to gwiazda.";wybor;Czym jest Słońce?;gwiazdą;planetą;księżycem\nKosmos;Planety;Słońce;;wpisz;Najbliższa gwiazda Ziemi?;Słońce;;\n```'
+ def ai_route(route):
+  r=route.request;calls.append((r.method,r.url,r.headers,r.post_data))
+  if 'openrouter.ai/api/v1/models' in r.url:route.fulfill(status=200,content_type='application/json',headers={'access-control-allow-origin':'*'},body=json.dumps({'data':[{'id':'z/model'},{'id':'a/model'}]}));return
+  if r.method=='OPTIONS':route.fulfill(status=204,headers={'access-control-allow-origin':'*','access-control-allow-headers':'*','access-control-allow-methods':'*'});return
+  if 'openrouter' in r.url:route.fulfill(status=200,content_type='application/json',headers={'access-control-allow-origin':'*'},body=json.dumps({'choices':[{'message':{'content':CSVAI}}]}));return
+  body=json.loads(r.post_data)
+  if 'zakazany' in body['messages'][0]['content']:route.fulfill(status=200,content_type='application/json',headers={'access-control-allow-origin':'*'},body=json.dumps({'stop_reason':'refusal','content':[]}));return
+  if r.headers.get('x-api-key')=='zly':route.fulfill(status=401,content_type='application/json',headers={'access-control-allow-origin':'*'},body=json.dumps({'error':{'message':'invalid x-api-key'}}));return
+  route.fulfill(status=200,content_type='application/json',headers={'access-control-allow-origin':'*'},body=json.dumps({'stop_reason':'end_turn','content':[{'type':'text','text':CSVAI.replace('Kosmos','Kosmos C')}]}))
+ page.route('https://openrouter.ai/**',ai_route);page.route('https://api.anthropic.com/**',ai_route)
+ page.goto(Path('index.html').resolve().as_uri());page.evaluate('localStorage.removeItem("skokCSV");library=[]')
+ page.evaluate('csvMenu()');assert page.locator('#aiKey').count()==0
+ page.evaluate('settings()');page.locator('[onclick="toggleAI()"]').click();assert page.evaluate('S.ai')==True
+ page.evaluate('csvMenu()')
+ page.get_by_text('Wczytaj listę modeli').click();page.wait_for_function("document.getElementById('aiMsg').textContent.indexOf('Wczytano')>=0")
+ assert page.locator('#aiModel option').count()==2
+ page.select_option('#aiModel','z/model');page.fill('#aiKey','sk-or-test');page.locator('#aiKey').dispatch_event('change');page.fill('#aiTopic','kosmos')
+ page.get_by_text('Utwórz kurs',exact=True).click()
+ page.wait_for_function("library.length===1")
+ m,u,h,b=calls[-1];b=json.loads(b)
+ assert u.endswith('/chat/completions') and h['authorization']=='Bearer sk-or-test' and b['model']=='z/model' and b['messages'][0]['role']=='system' and 'kurs;rozdzial;lekcja' in b['messages'][0]['content']
+ assert page.evaluate('S.c')==4 and 'Kosmos' in page.locator('main').inner_text()
+ page.evaluate('csvMenu()');page.select_option('#aiP','claude')
+ assert page.locator('#aiModel option').first.inner_text()=='claude-opus-5-5' and page.input_value('#aiKey')==''
+ page.fill('#aiKey','zly');page.fill('#aiTopic','planety');page.get_by_text('Utwórz kurs',exact=True).click()
+ page.wait_for_function("/401/.test(document.getElementById('aiMsg').textContent)")
+ page.fill('#aiKey','sk-ant-test');page.fill('#aiTopic','zakazany temat');page.get_by_text('Utwórz kurs',exact=True).click()
+ page.wait_for_function("/odmówił/.test(document.getElementById('aiMsg').textContent)")
+ page.fill('#aiTopic','planety');page.get_by_text('Utwórz kurs',exact=True).click()
+ page.wait_for_function("library.length===2")
+ m,u,h,b=[c for c in calls if c[0]=='POST'][-1];b=json.loads(b)
+ assert u.endswith('/v1/messages') and h['x-api-key']=='sk-ant-test' and h['anthropic-dangerous-direct-browser-access']=='true' and h['anthropic-beta']=='server-side-fallback-2026-07-01'
+ assert b['model']=='claude-opus-5-5' and b['fallbacks']=='default' and 'temperature' not in b and 'thinking' not in b and b['system'].startswith('Jesteś autorem')
+ assert 'Kosmos C' in page.evaluate('JSON.stringify(library)')
+ assert 'sk-ant-test' not in page.evaluate('backup()') and 'sk-or-test' not in page.evaluate('backup()') and 'sk-ant' not in page.evaluate('localStorage.skok1')
+ page.unroute('https://openrouter.ai/**');page.unroute('https://api.anthropic.com/**')
  print('Strażnik (zdarzenia, nagrody ok/limit/repeat, karta), Matematyka beta, migracja CSV, Literówka, moduły, przeskok wstecz, rytm i procent, zapis w pliku, kopia, pianino, wolna gra, poziom, audio, nowe zadania, ustawienia, test 7/10 i 8/10, zapis postępu, muzyka i CSV: OK')
  assert not errors,errors
