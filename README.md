@@ -1,4 +1,4 @@
-# Skok 3.6 beta
+# Skok 3.6.1 beta
 Każdy kurs jest podzielony na moduły po 100 lekcji. Angielski ma 100 lekcji i sprawdzianów w 20 rozdziałach (moduł Od A1 do B1), matematyka w becie 100 lekcji w 20 rozdziałach, a muzyka 98 lekcji z 13 piosenkami. Skok współpracuje ze Strażnikiem, który daje dodatkowe minuty na iPadzie za naukę.
 
 ## Zapis postępu
@@ -91,7 +91,7 @@ Na Linuksie z Pythonem 3 zainstaluj ziglang==0.13.0 i Pillow. Nagrania w katalog
 - `sh build.sh` tworzy IPA i wersję HTML,
 - `python package.py` podpisuje i tworzy cztery DEB oraz .tipa,
 - `python make_repo.py` tworzy w katalogu site repo APT, źródło aplikacji i stronę,
-- `python verify.py` (lief i unicorn) emuluje start aplikacji z zastępczymi wywołaniami UIKit, sprawdza podpisy, ścieżki i sumy kontrolne repo,
+- `python verify.py` (lief i unicorn) emuluje start aplikacji z zastępczymi wywołaniami UIKit, które jak prawdziwe biblioteki Apple niszczą rejestry ulotne (r9 na armv7, x9–x18 na arm64), sprawdza podpisy, ścieżki i sumy kontrolne repo,
 - `python check.py` (playwright, ścieżka do Chromium w zmiennej CHROME) testuje interfejs.
 
 Commit na main z `[cydia-release]` w opisie, tag `v*` albo ręczne uruchomienie z opcją release publikuje wydanie i stronę. Przed pierwszą publikacją włącz Pages: Settings → Pages → Source: GitHub Actions.

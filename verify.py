@@ -8,6 +8,7 @@ for ipa in glob.glob('Skok-*.ipa'):
  pc,sp,lr,r=(b.UC_ARM64_REG_PC,b.UC_ARM64_REG_SP,b.UC_ARM64_REG_LR,b.UC_ARM64_REG_X0) if wide else (a.UC_ARM_REG_PC,a.UC_ARM_REG_SP,a.UC_ARM_REG_LR,a.UC_ARM_REG_R0)
  vm.mem_map(0x100000,0x50000);vm.mem_write(0x100000,buf);vm.reg_write(sp,0x14f000)
  for i,x in enumerate(obj.bindings):vm.mem_write(0x108000+i*w,(0x120000+4*i).to_bytes(w,'little'))
+ VOLATILE=[getattr(b,'UC_ARM64_REG_X%d'%n) for n in range(1,19)] if wide else [a.UC_ARM_REG_R1,a.UC_ARM_REG_R2,a.UC_ARM_REG_R3,a.UC_ARM_REG_R9,a.UC_ARM_REG_R12]
  methods={};calls=[];straznik=[False];STRET=None if wide else 7;DLSYM=7 if wide else 8
  def read(p):return bytes(vm.mem_read(p,120)).split(b'\0')[0].decode()
  def hook(vm,addr,size,data):
@@ -20,6 +21,8 @@ for ipa in glob.glob('Skok-*.ipa'):
   if i==DLSYM:calls.append('dlsym:'+read(arg[1]));vm.reg_write(r,0);vm.reg_write(pc,vm.reg_read(lr));return
   if i==6:vm.emu_stop();return
   no=i==2 and calls[-1]=='isEqualToString:' and not yes
+  # Jak prawdziwe biblioteki Apple: wywołanie może zniszczyć rejestry ulotne (r9 na armv7, x9-x18 na arm64)
+  for reg in VOLATILE:vm.reg_write(reg,0xdead0000)
   vm.reg_write(r,arg[0] if i==1 else 1 if yes else 0 if no else 0x130000);vm.reg_write(pc,vm.reg_read(lr))
  vm.hook_add(u.UC_HOOK_CODE,hook,begin=0x120000,end=0x120040)
  vm.emu_start(0x104000,0x140000,count=10000)
