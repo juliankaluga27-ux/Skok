@@ -37,7 +37,7 @@ function csvMenu(){
  var h=btn('‹ Nauka','home(0)','bare')+'<h2>Moje kursy CSV</h2>';
  library.forEach(function(a,i){h+=btn(escapeText(a[0])+'  →','course('+(4+i)+')','choice')});
  h+='<div class="card"><h3>Dodaj kurs</h3><p>Wybierz plik UTF-8 lub wklej tabelę z nagłówkiem. Użyj średników lub przecinków.</p><input type="file" id="upload" onchange="readFile(this)"><textarea id="paste" rows="5" placeholder="Wklej CSV tutaj"></textarea><div id="msg" role="status"></div>'+btn('Importuj kursy','importText()','primary')+'</div>'+(S.ai?aiCard():'')+'<p>Kolumny w kolejności</p><div class="card">kurs;rozdzial;lekcja;teoria;typ;polecenie;odpowiedz;opcja2;opcja3</div><p>Typy zadań to wybor, wpisz i kolejnosc. Przy wyborze podaj dwa błędne warianty. Teorię wystarczy podać przy pierwszym zadaniu lekcji. Kursy przechowywane są lokalnie.</p>';
- show(h)
+ show(h);if(S.ai)aiAutoModels()
 }
 function readFile(input){if(!input.files.length)return;var reader=new FileReader(),el=document.getElementById('paste'),msg=document.getElementById('msg');reader.onload=function(){el.value=reader.result;msg.textContent='Plik wczytany. Wybierz Importuj kursy.'};reader.onerror=function(){msg.textContent='Nie można odczytać pliku. Wklej tekst.'};reader.readAsText(input.files[0],'UTF-8')}
 function addCourses(items){var newLib=library.slice(),first=4+library.length;

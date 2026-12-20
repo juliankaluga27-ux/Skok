@@ -1,4 +1,4 @@
-# Skok 3.7 beta
+# Skok 3.7.1 beta
 Angielski ma 150 lekcji i sprawdzianów w 30 rozdziałach, podzielonych na poziomy Pre A1, A1, A2 i B1. Matematyka w becie ma 100 lekcji w 20 rozdziałach, a muzyka 116 lekcji z 16 piosenkami. Pozostałe kursy dzielą się na moduły po 100 lekcji. Skok współpracuje ze Strażnikiem, który daje dodatkowe minuty na iPadzie za naukę.
 
 ## Zapis postępu
@@ -56,7 +56,8 @@ Kurs jest włączony od razu, a w Profil › Ustawienia można go ukryć przeł�
 
 ## Kursy z AI · eksperyment
 Po włączeniu w Profil › Ustawienia › Kursy z AI w Moich kursach CSV pojawia się karta Utwórz kurs z AI. Wybierz dostawcę, wpisz własny klucz API, model, temat i poziom, a Skok poprosi model o kurs w formacie CSV i zaimportuje go jak zwykły plik.
-- OpenRouter: wszystkie modele z listy openrouter.ai (Wczytaj listę modeli), klucz sk-or-….
+- OpenRouter: wszystkie modele tekstowe z openrouter.ai. Lista wczytuje się sama po otwarciu karty (bez klucza) i odświeża co tydzień albo przyciskiem Odśwież listę modeli. Popularne modele są na górze. Klucz sk-or-….
+- W polu Inny model można wpisać dowolne ID modelu, które ma pierwszeństwo przed listą.
 - Claude API (Anthropic): domyślnie claude-opus-5-5, do wyboru też Sonnet i Haiku albo pełna lista z /v1/models. Zapytania mają włączoną zapasową obsługę odmów po stronie serwera (fallbacks: default).
 - Prompt systemowy (AI_SYSTEM w ai.js) opisuje dokładnie format CSV Skoka, typy zadań i zasady treści dla dzieci.
 - Klucz API zostaje tylko w pamięci tej aplikacji na urządzeniu (localStorage skokAI). Nie trafia do skok-postep.json ani do kopii postępu. Temat kursu jest wysyłany bezpośrednio do wybranego dostawcy, a koszt nalicza Twoje konto u niego.

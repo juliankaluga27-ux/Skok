@@ -22,21 +22,26 @@ var AI_SYSTEM=[
 '- Łącznie najwyżej 1500 wierszy.'
 ].join('\n');
 var AI_CLAUDE=['claude-opus-5-5','claude-sonnet-5-5','claude-haiku-5-5'];
-function aiConf(){var c={};try{c=JSON.parse(localStorage.getItem('skokAI'))||{}}catch(e){}c.p=c.p==='claude'?'claude':'openrouter';c.keys=c.keys||{};c.model=c.model||{};c.models=c.models||{};return c}
+// Popularne modele OpenRouter na start (przed wczytaniem pełnej listy) i na górze pełnej listy
+var AI_OPENROUTER=['openrouter/auto','anthropic/claude-opus-5.5','anthropic/claude-sonnet-5.5','anthropic/claude-haiku-5.5','openai/gpt-6.2-astra','deepseek/deepseek-v4-pro','deepseek/deepseek-v4-flash','qwen/qwen4-max','mistralai/mistral-large-4-0','meta-llama/llama-4-maverick','x-ai/grok-4.7','openrouter/free','z-ai/glm-5.3:free'];
+function aiDefaults(p){return p==='claude'?AI_CLAUDE:AI_OPENROUTER}
+function aiOrder(p,ids){var top=aiDefaults(p).filter(function(m){return ids.indexOf(m)>=0}),rest=ids.filter(function(m){return top.indexOf(m)<0}).sort();return top.concat(rest)}
+function aiConf(){var c={};try{c=JSON.parse(localStorage.getItem('skokAI'))||{}}catch(e){}c.p=c.p==='claude'?'claude':'openrouter';c.keys=c.keys||{};c.model=c.model||{};c.models=c.models||{};c.at=c.at||{};c.custom=c.custom||{};return c}
 function aiStore(c){try{localStorage.setItem('skokAI',JSON.stringify(c))}catch(e){}}
 function aiField(id){var el=document.getElementById(id);return el?el.value:''}
 function aiKeep(){var c=aiConf();c.p=aiField('aiP')==='claude'?'claude':'openrouter';
  if(document.getElementById('aiKey'))c.keys[c.p]=aiField('aiKey').replace(/\s+/g,'');
- if(document.getElementById('aiModel'))c.model[c.p]=aiField('aiModel');aiStore(c);return c}
-function aiSwitch(){var c=aiConf();c.keys[c.p]=aiField('aiKey').replace(/\s+/g,'');c.model[c.p]=aiField('aiModel');c.p=aiField('aiP')==='claude'?'claude':'openrouter';aiStore(c);csvMenu()}
+ if(document.getElementById('aiModel'))c.model[c.p]=aiField('aiModel');if(document.getElementById('aiCustom'))c.custom[c.p]=aiField('aiCustom').replace(/\s+/g,'');aiStore(c);return c}
+function aiSwitch(){var c=aiConf();c.keys[c.p]=aiField('aiKey').replace(/\s+/g,'');c.model[c.p]=aiField('aiModel');c.custom[c.p]=aiField('aiCustom').replace(/\s+/g,'');c.p=aiField('aiP')==='claude'?'claude':'openrouter';aiStore(c);csvMenu()}
 function aiCard(){
- var c=aiConf(),list=c.models[c.p]||(c.p==='claude'?AI_CLAUDE:['openrouter/auto']),cur=c.model[c.p]||list[0];
+ var c=aiConf(),list=c.models[c.p]||aiDefaults(c.p),cur=c.model[c.p]||list[0];
  if(list.indexOf(cur)<0)cur=list[0];
  function opt(v,t,s){return '<option value="'+escapeText(v)+'"'+(s?' selected':'')+'>'+escapeText(t)+'</option>'}
  return '<div class="card"><h3>Utwórz kurs z AI · eksperyment</h3><p class="muted">Klucz zostaje tylko na tym urządzeniu. Temat trafia bezpośrednio do wybranego dostawcy, a koszt nalicza Twoje konto u niego.</p>'+
  '<label>Dostawca<select id="aiP" onchange="aiSwitch()">'+opt('openrouter','OpenRouter · wszystkie modele',c.p==='openrouter')+opt('claude','Claude API (Anthropic)',c.p==='claude')+'</select></label>'+
- '<label>Klucz API<input id="aiKey" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="'+(c.p==='claude'?'sk-ant-…':'sk-or-…')+'" value="'+escapeText(c.keys[c.p]||'')+'" onchange="aiKeep()"></label>'+
- '<label>Model<select id="aiModel" onchange="aiKeep()">'+list.map(function(m){return opt(m,m,m===cur)}).join('')+'</select></label>'+'<div>'+btn('Wczytaj listę modeli','aiModels()','bare')+'</div>'+
+ '<label>Klucz API<input id="aiKey" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="'+(c.p==='claude'?'sk-ant-…':'sk-or-…')+'" value="'+escapeText(c.keys[c.p]||'')+'" onchange="aiKeep();aiAutoModels()"></label>'+
+ '<label>Model<select id="aiModel" onchange="aiKeep()">'+aiOptions(list,cur)+'</select></label>'+'<div>'+btn('Odśwież listę modeli','aiModels()','bare')+'</div>'+
+ '<label>Inny model (ID, opcjonalnie)<input id="aiCustom" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="'+(c.p==='claude'?'np. claude-opus-5-5':'np. google/gemini-4-carbon')+'" value="'+escapeText(c.custom[c.p]||'')+'" onchange="aiKeep()"></label>'+
  '<label>Temat kursu<input id="aiTopic" maxlength="200" placeholder="np. hiszpański w podróży, układ słoneczny"></label>'+
  '<label>Poziom<select id="aiLevel">'+['Pre A1 · zupełny start','A1 · początkujący','A2 · podstawowy','B1 · średni','Dla dzieci 7–10 lat','Szkoła podstawowa','Liceum'].map(function(l,i){return opt(l,l,i===1)}).join('')+'</select></label>'+
  '<label>Rozmiar<select id="aiSize">'+opt('1','1 rozdział · 4 lekcje',true)+opt('2','2 rozdziały · 8 lekcji')+opt('3','3 rozdziały · 12 lekcji')+'</select></label>'+
@@ -59,9 +64,14 @@ function aiError(status,j){
  if(status===429)return 'Za dużo zapytań. Poczekaj chwilę i spróbuj ponownie.';
  return 'Błąd dostawcy ('+status+')'+(m?': '+m.slice(0,200):'.')
 }
-function aiModels(){
- var c=aiKeep(),msg=document.getElementById('aiMsg');msg.textContent='Wczytuję modele…';
- function got(list){if(!list.length){msg.textContent='Dostawca nie zwrócił modeli.';return}c.models[c.p]=list;aiStore(c);csvMenu();document.getElementById('aiMsg').textContent='Wczytano modeli: '+list.length+'.'}
+function aiOptions(list,cur){return list.map(function(m){return '<option value="'+escapeText(m)+'"'+(m===cur?' selected':'')+'>'+escapeText(m)+'</option>'}).join('')}
+// Lista modeli wczytuje się sama, gdy jej nie ma albo ma ponad tydzień (OpenRouter bez klucza, Claude z kluczem)
+function aiAutoModels(){var c=aiConf();if(!S.ai||!document.getElementById('aiModel'))return;
+ if((!c.models[c.p]||Date.now()-(c.at[c.p]||0)>6048e5)&&(c.p==='openrouter'||c.keys.claude))aiModels(true)}
+function aiModels(quiet){
+ var c=aiKeep(),msg=document.getElementById('aiMsg');if(!quiet||!msg.textContent)msg.textContent='Wczytuję modele…';
+ function got(list){if(!list.length){msg.textContent='Dostawca nie zwrócił modeli.';return}var now=aiConf();now.models[c.p]=list=aiOrder(c.p,list);now.at[c.p]=Date.now();aiStore(now);
+  var sel=document.getElementById('aiModel');if(sel&&aiConf().p===c.p){var cur=sel.value;sel.innerHTML=aiOptions(list,list.indexOf(cur)>=0?cur:list[0])}var m=document.getElementById('aiMsg');if(m)m.textContent='Modele: '+list.length+'.'}
  if(c.p==='claude'){
   if(!c.keys.claude){msg.textContent='Najpierw wpisz klucz API.';return}
   aiXHR('GET','https://api.anthropic.com/v1/models?limit=100',aiClaudeHeaders(c.keys.claude),null,function(s,j){
@@ -69,7 +79,7 @@ function aiModels(){
    got(j.data.map(function(m){return m.id}))},30000)
  }else aiXHR('GET','https://openrouter.ai/api/v1/models',{},null,function(s,j){
    if(s!==200||!j||!j.data){msg.textContent=aiError(s,j);return}
-   got(j.data.map(function(m){return m.id}).sort())},30000)
+   got(j.data.filter(function(m){var o=m.architecture&&m.architecture.output_modalities;return !o||o.indexOf('text')>=0}).map(function(m){return m.id}))},30000)
 }
 function aiPrompt(topic,level,size){
  return 'Temat kursu: '+topic+'\nPoziom: '+level+'\nRozmiar: '+size+' '+(size==1?'rozdział':'rozdziały')+', w każdym 4 lekcje po 6 zadań.\nNazwa kursu: krótka, po polsku, opisująca temat.'
@@ -80,7 +90,7 @@ function aiClean(t){
 }
 var aiBusy=null;
 function aiMake(){
- var c=aiKeep(),msg=document.getElementById('aiMsg'),topic=aiField('aiTopic').replace(/\s+/g,' ').trim(),key=c.keys[c.p],model=c.model[c.p]||(c.p==='claude'?AI_CLAUDE[0]:'openrouter/auto');
+ var c=aiKeep(),msg=document.getElementById('aiMsg'),topic=aiField('aiTopic').replace(/\s+/g,' ').trim(),key=c.keys[c.p],model=c.custom[c.p]||c.model[c.p]||aiDefaults(c.p)[0];
  if(aiBusy){msg.textContent='Kurs już powstaje…';return}
  if(!key){msg.textContent='Wpisz klucz API.';return}
  if(topic.length<3){msg.textContent='Wpisz temat kursu.';return}
