@@ -1,4 +1,4 @@
-# Skok 3.7.1 beta
+# Skok 3.7.2 beta
 Angielski ma 150 lekcji i sprawdzianów w 30 rozdziałach, podzielonych na poziomy Pre A1, A1, A2 i B1. Matematyka w becie ma 100 lekcji w 20 rozdziałach, a muzyka 116 lekcji z 16 piosenkami. Pozostałe kursy dzielą się na moduły po 100 lekcji. Skok współpracuje ze Strażnikiem, który daje dodatkowe minuty na iPadzie za naukę.
 
 ## Zapis postępu
@@ -59,7 +59,9 @@ Po włączeniu w Profil › Ustawienia › Kursy z AI w Moich kursach CSV pojawi
 - OpenRouter: wszystkie modele tekstowe z openrouter.ai. Lista wczytuje się sama po otwarciu karty (bez klucza) i odświeża co tydzień albo przyciskiem Odśwież listę modeli. Popularne modele są na górze. Klucz sk-or-….
 - W polu Inny model można wpisać dowolne ID modelu, które ma pierwszeństwo przed listą.
 - Claude API (Anthropic): domyślnie claude-opus-5-5, do wyboru też Sonnet i Haiku albo pełna lista z /v1/models. Zapytania mają włączoną zapasową obsługę odmów po stronie serwera (fallbacks: default).
-- Prompt systemowy (AI_SYSTEM w ai.js) opisuje dokładnie format CSV Skoka, typy zadań i zasady treści dla dzieci.
+- Prompt systemowy (AI_SYSTEM w ai.js) prosi model o kurs w formacie JSON z typami zadań wybor, wpisz i kolejnosc oraz zasadami treści dla dzieci. Skok poprawia typowe błędy odpowiedzi: CSV z brakującymi kolumnami, puste nazwy, blok kodu, uciętą odpowiedź (zostają pełne lekcje) i wybór bez dwóch różnych błędnych odpowiedzi (zamienia się w wpisywanie lub układanie).
+- Cel Naucz się kompletnie na sprawdzian (AI_EXAM w ai.js): podaj temat i opcjonalnie wklej zakres od nauczyciela lub notatki. AI rozdziela wszystkie zagadnienia na lekcje, każde z teorią i co najmniej dwoma zadaniami, i dodaje rozdział Sprawdzian próbny. Nazwa kursu zaczyna się od „Sprawdzian:”.
+- Darmowe modele: np. z-ai/glm-5.3:free, google/gemma-4-31b-it:free albo openrouter/free (potrzebny darmowy klucz OpenRouter). Gdy model ma mniejszy limit odpowiedzi, Skok ponawia zapytanie z mniejszym limitem.
 - Klucz API zostaje tylko w pamięci tej aplikacji na urządzeniu (localStorage skokAI). Nie trafia do skok-postep.json ani do kopii postępu. Temat kursu jest wysyłany bezpośrednio do wybranego dostawcy, a koszt nalicza Twoje konto u niego.
 - Gdy model zwróci niepoprawny plik, trafia on do pola tekstowego, gdzie można go poprawić i zaimportować ręcznie.
 

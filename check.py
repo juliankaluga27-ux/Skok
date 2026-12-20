@@ -288,7 +288,7 @@ with sync_playwright() as pw:
  page.get_by_text('Utwórz kurs',exact=True).click()
  page.wait_for_function("library.length===1")
  m,u,h,b=calls[-1];b=json.loads(b)
- assert u.endswith('/chat/completions') and h['authorization']=='Bearer sk-or-test' and b['model']=='z/model' and b['messages'][0]['role']=='system' and 'kurs;rozdzial;lekcja' in b['messages'][0]['content']
+ assert u.endswith('/chat/completions') and h['authorization']=='Bearer sk-or-test' and b['model']=='z/model' and b['messages'][0]['role']=='system' and '"rozdzialy"' in b['messages'][0]['content'] and 'SPRAWDZIANU' not in b['messages'][0]['content']
  assert page.evaluate('S.c')==4 and 'Kosmos' in page.locator('main').inner_text()
  page.evaluate('csvMenu()');page.select_option('#aiP','claude')
  assert page.locator('#aiModel option').first.inner_text()=='claude-opus-5-5' and page.input_value('#aiKey')==''
@@ -300,9 +300,37 @@ with sync_playwright() as pw:
  page.wait_for_function("library.length===2")
  m,u,h,b=[c for c in calls if c[0]=='POST'][-1];b=json.loads(b)
  assert u.endswith('/v1/messages') and h['x-api-key']=='sk-ant-test' and h['anthropic-dangerous-direct-browser-access']=='true' and h['anthropic-beta']=='server-side-fallback-2026-07-01'
- assert b['model']=='claude-sonnet-5-5' and b['fallbacks']=='default' and 'temperature' not in b and 'thinking' not in b and b['system'].startswith('Jesteś autorem')
+ assert b['model']=='claude-sonnet-5-5' and b['fallbacks']=='default' and 'temperature' not in b and 'thinking' not in b and b['system'].startswith('Jesteś doświadczonym nauczycielem') and b['max_tokens']==16000
  assert 'Kosmos C' in page.evaluate('JSON.stringify(library)')
  assert 'sk-ant-test' not in page.evaluate('backup()') and 'sk-or-test' not in page.evaluate('backup()') and 'sk-ant' not in page.evaluate('localStorage.skok1')
+ # Odpowiedzi AI z błędami: CSV z brakującymi kolumnami i pustymi nazwami, JSON w bloku kodu, ucięty JSON
+ bad='Oto kurs:\nkurs;rozdzial;lekcja;teoria;typ;polecenie;odpowiedz;opcja2;opcja3\nKosmos;Planety;Słońce;Słońce to gwiazda; jest gorące;wybor;Czym jest Słońce?;gwiazdą;planetą;księżycem\nKosmos;Planety;Słońce;;wpisz;Najbliższa gwiazda?;Słońce\n;;;;kolejnosc;Ułóż zdanie;Ziemia krąży wokół Słońca\n;;Księżyc;Księżyc krąży wokół Ziemi.;wybor;Wokół czego krąży Księżyc?;Ziemi;Ziemi\n'
+ r=page.evaluate('(function(t){return aiParse(t)})',bad)
+ ls=r[0][1][0][1]
+ assert r[0][0]=='Kosmos' and len(ls)==2 and ls[0][1]=='Słońce to gwiazda; jest gorące' and [z[4] for z in ls[0][2]]==['wybor','wpisz','kolejnosc'] and ls[1][2][0][4]=='wpisz',r
+ js={'kurs':'Ułamki','rozdzialy':[{'nazwa':'Podstawy','lekcje':[{'nazwa':'Co to ułamek','teoria':'Licznik i mianownik.','zadania':[{'typ':'wybór','polecenie':'1/2 to','odpowiedz':'połowa','bledne':['ćwierć','całość']},{'typ':'wpisz','polecenie':'Ile to 1/2 z 10?','odpowiedz':'5'},{'typ':'kolejnosc','polecenie':'Ułóż','odpowiedz':'Licznik jest nad kreską, a mianownik pod nią'}]}]}]}
+ r=page.evaluate('(function(t){return aiParse(t)})','```json\n'+json.dumps(js,ensure_ascii=False)+'\n```')
+ assert r[0][0]=='Ułamki' and [z[4] for z in r[0][1][0][1][0][2]]==['wybor','wpisz','kolejnosc'] and ',' not in r[0][1][0][1][0][2][2][1]
+ full=json.dumps({'kurs':'X','rozdzialy':[{'nazwa':'R','lekcje':[{'nazwa':'L1','teoria':'T','zadania':[{'typ':'wpisz','polecenie':'Q%d'%k,'odpowiedz':'a%d'%k} for k in range(6)]},{'nazwa':'L2','teoria':'T','zadania':[{'typ':'wpisz','polecenie':'Q','odpowiedz':'a'}]}]}]})
+ r=page.evaluate('(function(t){return aiParse(t)})',full[:full.index('L2')+3])
+ assert len(r[0][1][0][1])==1 and len(r[0][1][0][1][0][2])==6,'ucięty JSON odzyskuje pełne lekcje'
+ # Naucz się kompletnie na sprawdzian: prompt z zakresem, osobny tryb systemowy, większy limit, ponowienie po 400
+ posts=[]
+ def ex_route(route):
+  r=route.request
+  if r.method=='OPTIONS':route.fulfill(status=204,headers={'access-control-allow-origin':'*','access-control-allow-headers':'*','access-control-allow-methods':'*'});return
+  if r.method=='GET':route.fulfill(status=200,content_type='application/json',headers={'access-control-allow-origin':'*'},body=json.dumps({'data':[{'id':'z/model'}]}));return
+  b=json.loads(r.post_data);posts.append(b)
+  if b['max_tokens']>8000:route.fulfill(status=400,content_type='application/json',headers={'access-control-allow-origin':'*'},body=json.dumps({'error':{'message':'max_tokens too large'}}));return
+  route.fulfill(status=200,content_type='application/json',headers={'access-control-allow-origin':'*'},body=json.dumps({'choices':[{'finish_reason':'stop','message':{'content':json.dumps(js,ensure_ascii=False).replace('Ułamki','Sprawdzian: Ułamki')}}]}))
+ page.unroute('https://openrouter.ai/**');page.route('https://openrouter.ai/**',ex_route)
+ page.evaluate('csvMenu()');page.select_option('#aiP','openrouter');page.fill('#aiKey','sk-or-test');page.locator('#aiKey').dispatch_event('change')
+ assert not page.locator('#aiScope').is_visible()
+ page.select_option('#aiGoal','exam');assert page.locator('#aiScope').is_visible()
+ page.fill('#aiTopic','Matematyka: ułamki');page.fill('#aiScope','1. licznik i mianownik\n2. skracanie ułamków');page.get_by_text('Utwórz kurs',exact=True).click()
+ page.wait_for_function("library.some(function(c){return c[0]==='Sprawdzian: Ułamki'})")
+ assert [b['max_tokens'] for b in posts]==[32000,8000] and 'PRZYGOTOWANIE DO SPRAWDZIANU' in posts[0]['messages'][0]['content'] and 'skracanie ułamków' in posts[0]['messages'][1]['content'] and 'Sprawdzian próbny' in posts[0]['messages'][1]['content']
+ page.evaluate('csvMenu()');assert page.input_value('#aiGoal')=='exam' and page.locator('#aiScope').is_visible()
  page.unroute('https://openrouter.ai/**');page.unroute('https://api.anthropic.com/**')
  print('Strażnik (zdarzenia, nagrody ok/limit/repeat, karta), Matematyka beta, migracja CSV, Literówka, moduły, przeskok wstecz, rytm i procent, zapis w pliku, kopia, pianino, wolna gra, poziom, audio, nowe zadania, ustawienia, test 7/10 i 8/10, zapis postępu, muzyka i CSV: OK')
  assert not errors,errors
