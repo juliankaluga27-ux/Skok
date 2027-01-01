@@ -58,7 +58,7 @@ function jumpIntro(i){
 }
 function beginJump(i){
  S.c=1;
- placement=true;straznikRun++;skipListen=false;I=i;J=4;P=0;fails=0;miss={};
+ placement=true;reviewing=false;jumpErrors=[];straznikRun++;skipListen=false;I=i;J=4;P=0;fails=0;miss={};
  var lessons=D[1][i][1].slice(0,4);
  var groups=lessons.map(function(l){return mix(l[2].slice(0,5))});
  Q=[];
@@ -78,6 +78,7 @@ function finishJump(){
   // zaliczenie rozdziału zalicza też wszystkie wcześniejsze
   for(var k=0;k<=I;k++)S.passed[k]=true;
   if(D[1][I+1])S.resume=I+1;
+  jumpErrors.forEach(addReview);
   save();
  }
  var ev=passed?straznikReport('skok',score,10,true,20):null;

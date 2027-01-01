@@ -28,7 +28,7 @@ jobs:
       - name: Build Cydia/Sileo/Zebra repo and KSign/ESign/AltStore source
         run: python make_repo.py
       - run: python verify.py
-      - run: CHROME="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')" python check.py
+      - run: CHROME="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')" sh -c 'python check.py && python check_powtorki.py'
       - uses: actions/upload-artifact@v4
         with:
           name: Skok-packages

@@ -26,7 +26,7 @@ function parseCSV(raw){
  });return incoming
 }
 function refresh(){
- names.length=D.length=4;
+ names.length=D.length=4;reviewIndex=null;
  library.forEach(function(pair){names.push(escapeText(pair[0])+' · CSV');D.push(pair[1].map(function(u){return [escapeText(u[0]),u[1].map(function(l){return [escapeText(l[0]),escapeText(l[1]),l[2]]})]}))});
  if(!D[S.c])S.c=1
 }
@@ -69,7 +69,7 @@ function textTask(a){
  if(mode=='kolejnosc'){
  words=mix(answerText.split(' '));chosen=[];return '<h2>Ułóż z podanych słów</h2><p>'+escapeText(q)+'</p><div id="words"></div>'}
  if(mode=='wpisz'||mode=='luka')return '<h2>'+(mode=='luka'?'Uzupełnij lukę':S.c==1?'Przetłumacz na angielski':'Wpisz odpowiedź')+'</h2><p>'+escapeText(q)+'</p><form onsubmit="typed();return false"><input id="entry" autocomplete="off" autocorrect="off" spellcheck="false" '+(S.c===3?'inputmode="decimal" ':'')+'placeholder="Twoja odpowiedź"><button class="primary">Sprawdź</button></form>';
- options=S.c==1?[a[1]].concat(Q.filter(function(b){return b[1]!=a[1]}).slice(0,2).map(function(b){return b[1]})):a.slice(1,4);
+ options=S.c==1?[a[1]].concat(taskPool().filter(function(b){return b[1]!=a[1]}).slice(0,2).map(function(b){return b[1]})):a.slice(1,4);
  return '<h2>'+escapeText(q)+'</h2>'+mix(options).map(function(x,b){return btn(escapeText(x),'answer('+b+',this)','choice')}).join('')
 }
 function coach(){guideAt=0;guideSet=mix([0,1,2,3,4]);match()}
@@ -119,7 +119,7 @@ function gap(sentence){
 }
 function others(a,pick){
  var seen=[pick(a).toLowerCase()],out=[];
- Q.forEach(function(b){var v=pick(b);if(out.length<2&&seen.indexOf(v.toLowerCase())<0){seen.push(v.toLowerCase());out.push(v)}});
+ taskPool().forEach(function(b){var v=pick(b);if(out.length<2&&seen.indexOf(v.toLowerCase())<0){seen.push(v.toLowerCase());out.push(v)}});
  return out;
 }
 function choices(){return options.map(function(x,b){return btn(escapeText(x),'answer('+b+',this)','choice')}).join('')}
